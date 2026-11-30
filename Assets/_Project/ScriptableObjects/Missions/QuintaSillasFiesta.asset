@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fcb98d5b0ec847248640e855d77ca143, type: 3}
+  m_Name: QuintaSillasFiesta
+  m_EditorClassIdentifier: AquiNoPasoNada.Editor::AquiNoPasoNada.Editor.QuintaChairLayoutSettings
+  chairScale: {x: 1.4, y: 1.4, z: 1.4}
+  chairsPerStack: 5
+  stackPositions:
+  - {x: -10.25, y: 0, z: -2.65}
+  - {x: -10.25, y: 0, z: -1.3}
+  - {x: -10.25, y: 0, z: 2.35}
+  - {x: -8.95, y: 0, z: 3.6}
+  stackYaw: 90
+  stackStep: {x: 0, y: 0.11, z: -0.012}
+  placementPadding: {x: 0.06, y: 0.06, z: 0.06}
+  heldScale: 0.82
+  heldPosition: {x: 0.55, y: -0.95, z: 1.15}
+  heldRotation: {x: 8, y: 180, z: -14}

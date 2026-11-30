@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c7f9bb644241472db2256f7648aded55, type: 3}
+  m_Name: FibrasTrapeador
+  m_EditorClassIdentifier: AquiNoPasoNada.Runtime::AquiNoPasoNada.Tools.MopFiberSettings
+  strands: 48
+  nodes: 9
+  length: 0.32
+  radius: 0.01
+  gravity: 9.81
+  damping: 2.2
+  friction: 0.65
+  bending: 0.7
+  iterations: 6
+  fixedStep: 0.011111111
+  maximumSteps: 4
+  resetDistance: 0.65
+  maximumSpeed: 3
+  carriedMotionFollow: 0.9
+  carriedDamping: 14
+  carriedMaximumSpeed: 0.65

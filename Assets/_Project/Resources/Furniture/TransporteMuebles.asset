@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 905795fef0fe4a92bfcb08c588bd93ed, type: 3}
+  m_Name: TransporteMuebles
+  m_EditorClassIdentifier: AquiNoPasoNada.Runtime::AquiNoPasoNada.Furniture.FurnitureHandlingSettings
+  destinationMaterial: {fileID: 2100000, guid: 003c1ce79f8f15b489aaff16b0731612, type: 2}
+  placementDistance: 3
+  aimPadding: 0.25
+  aimScreenMargin: 0.18
+  validDestinationColor: {r: 0.1, g: 1, b: 0.4, a: 0.48}
+  invalidDestinationColor: {r: 1, g: 0.12, b: 0.06, a: 0.5}
+  guidanceColor: {r: 0.08, g: 0.78, b: 1, a: 1}
+  guidanceMaterial: {fileID: 2100000, guid: 24964daf554b0734b9378852074f4ce2, type: 2}
+  guidanceWidth: 0.065
+  mass: 4
+  dropDistance: 1.1
+  dropHeight: 0.65
+  dropLift: 0.35
+  clearance: 0.05
+  forwardSpeed: 0.35
+  angularSpeed: 0.4
+  linearDamping: 0.25
+  angularDamping: 1.5
+  recoveryDepth: 4

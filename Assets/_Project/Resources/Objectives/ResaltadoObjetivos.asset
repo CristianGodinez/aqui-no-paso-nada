@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c621b4f886b844629af97080c0c9e910, type: 3}
+  m_Name: ResaltadoObjetivos
+  m_EditorClassIdentifier: AquiNoPasoNada.Runtime::AquiNoPasoNada.Missions.ObjectiveHighlightSettings
+  duration: 3
+  cooldown: 8
+  distance: 60
+  pulseFrequency: 1.4
+  fewRemainingThreshold: 2
+  overlayMaterial: {fileID: 2100000, guid: 0d6db3c58c54d094fa0c767c7cbd3f6c, type: 2}
+  trashColor: {r: 1, g: 0.82, b: 0.08, a: 1}
+  stainColor: {r: 0.05, g: 0.92, b: 1, a: 1}
+  furnitureColor: {r: 1, g: 0.37, b: 0.05, a: 1}
+  extraColor: {r: 1, g: 0.12, b: 0.78, a: 1}

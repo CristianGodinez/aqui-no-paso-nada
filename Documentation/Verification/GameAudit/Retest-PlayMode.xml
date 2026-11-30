@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="utf-8"?>
+<test-run id="2" testcasecount="9" result="Passed" total="9" passed="9" failed="0" inconclusive="0" skipped="0" asserts="0" engine-version="3.5.0.0" clr-version="4.0.30319.42000" start-time="2026-11-30 18:04:01Z" end-time="2026-11-30 18:04:27Z" duration="25.8208102">
+  <test-suite type="TestSuite" id="1295" name="AquiNoPasoNada_Auditoria_20261130" fullname="AquiNoPasoNada_Auditoria_20261130" runstate="Runnable" testcasecount="244" result="Passed" start-time="2026-11-30 18:04:01Z" end-time="2026-11-30 18:04:27Z" duration="25.820810" total="9" passed="9" failed="0" inconclusive="0" skipped="0" asserts="0">
+    <properties>
+      <property name="platform" value="PlayMode" />
+    </properties>
+    <test-suite type="Assembly" id="1584" name="AquiNoPasoNada.PlayModeTests.dll" fullname="C:/Proyectos/AquiNoPasoNada/Logs/Hito4CVerification/Library/ScriptAssemblies/AquiNoPasoNada.PlayModeTests.dll" runstate="Runnable" testcasecount="244" result="Passed" start-time="2026-11-30 18:04:01Z" end-time="2026-11-30 18:04:27Z" duration="25.808635" total="9" passed="9" failed="0" inconclusive="0" skipped="0" asserts="0">
+      <properties>
+        <property name="_PID" value="2744" />
+        <property name="_APPDOMAIN" value="Unity Child Domain" />
+        <property name="platform" value="PlayMode" />
+        <property name="EditorOnly" value="False" />
+      </properties>
+      <test-suite type="TestSuite" id="1585" name="AquiNoPasoNada" fullname="AquiNoPasoNada" runstate="Runnable" testcasecount="244" result="Passed" start-time="2026-11-30 18:04:01Z" end-time="2026-11-30 18:04:27Z" duration="25.805097" total="9" passed="9" failed="0" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <test-suite type="TestSuite" id="1586" name="Tests" fullname="AquiNoPasoNada.Tests" runstate="Runnable" testcasecount="244" result="Passed" start-time="2026-11-30 18:04:01Z" end-time="2026-11-30 18:04:27Z" duration="25.801735" total="9" passed="9" failed="0" inconclusive="0" skipped="0" asserts="0">
+          <properties />
+          <test-suite type="TestFixture" id="1296" name="CampaignFlowTests" fullname="AquiNoPasoNada.Tests.CampaignFlowTests" classname="AquiNoPasoNada.Tests.CampaignFlowTests" runstate="Runnable" testcasecount="8" result="Passed" start-time="2026-11-30 18:04:01Z" end-time="2026-11-30 18:04:04Z" duration="2.977952" total="2" passed="2" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-case id="1301" name="PurchasedMopPersistsAndActuallyRemovesTwentyFivePercentMore" fullname="AquiNoPasoNada.Tests.CampaignFlowTests.PurchasedMopPersistsAndActuallyRemovesTwentyFivePercentMore" methodname="PurchasedMopPersistsAndActuallyRemovesTwentyFivePercentMore" classname="AquiNoPasoNada.Tests.CampaignFlowTests" runstate="Runnable" seed="1613473898" result="Passed" start-time="2026-11-30 18:04:01Z" end-time="2026-11-30 18:04:03Z" duration="2.064460" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <output><![CDATA[There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+]]></output>
+            </test-case>
+            <test-case id="1300" name="PurchasedSpongePersistsWithBalancedSpeedRadiusAndHud" fullname="AquiNoPasoNada.Tests.CampaignFlowTests.PurchasedSpongePersistsWithBalancedSpeedRadiusAndHud" methodname="PurchasedSpongePersistsWithBalancedSpeedRadiusAndHud" classname="AquiNoPasoNada.Tests.CampaignFlowTests" runstate="Runnable" seed="1042310075" result="Passed" start-time="2026-11-30 18:04:03Z" end-time="2026-11-30 18:04:04Z" duration="0.887128" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <output><![CDATA[There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+]]></output>
+            </test-case>
+          </test-suite>
+          <test-suite type="TestFixture" id="1305" name="CarnitaCampaignTests" fullname="AquiNoPasoNada.Tests.CarnitaCampaignTests" classname="AquiNoPasoNada.Tests.CarnitaCampaignTests" runstate="Runnable" testcasecount="11" result="Passed" start-time="2026-11-30 18:04:04Z" end-time="2026-11-30 18:04:08Z" duration="3.967990" total="1" passed="1" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-case id="1309" name="GroundedChairPresentationAndColliderPersistWithoutChangingCheckpointSignature" fullname="AquiNoPasoNada.Tests.CarnitaCampaignTests.GroundedChairPresentationAndColliderPersistWithoutChangingCheckpointSignature" methodname="GroundedChairPresentationAndColliderPersistWithoutChangingCheckpointSignature" classname="AquiNoPasoNada.Tests.CarnitaCampaignTests" runstate="Runnable" seed="1353005582" result="Passed" start-time="2026-11-30 18:04:04Z" end-time="2026-11-30 18:04:08Z" duration="3.964536" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+          </test-suite>
+          <test-suite type="ParameterizedFixture" id="1459" name="Hito5CSensationTests" fullname="AquiNoPasoNada.Tests.Hito5CSensationTests" runstate="Runnable" testcasecount="42" result="Passed" start-time="2026-11-30 18:04:08Z" end-time="2026-11-30 18:04:27Z" duration="18.846351" total="6" passed="6" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-suite type="TestFixture" id="1414" name="Hito5CSensationTests(&quot;contrato-01&quot;)" fullname="AquiNoPasoNada.Tests.Hito5CSensationTests(&quot;contrato-01&quot;)" classname="AquiNoPasoNada.Tests.Hito5CSensationTests" runstate="Runnable" testcasecount="14" result="Passed" start-time="2026-11-30 18:04:08Z" end-time="2026-11-30 18:04:14Z" duration="6.193530" total="2" passed="2" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1425" name="IdleMopRemainsClearOfTablesWithoutCleaningThem" fullname="AquiNoPasoNada.Tests.Hito5CSensationTests(&quot;contrato-01&quot;).IdleMopRemainsClearOfTablesWithoutCleaningThem" methodname="IdleMopRemainsClearOfTablesWithoutCleaningThem" classname="AquiNoPasoNada.Tests.Hito5CSensationTests" runstate="Runnable" seed="1631609560" result="Passed" start-time="2026-11-30 18:04:08Z" end-time="2026-11-30 18:04:10Z" duration="2.306161" asserts="0">
+                <properties>
+                  <property name="_JOINTYPE" value="UnityCombinatorial" />
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1427" name="RealContactPauseToolsPickupPlacementAndPartialCheckpoint" fullname="AquiNoPasoNada.Tests.Hito5CSensationTests(&quot;contrato-01&quot;).RealContactPauseToolsPickupPlacementAndPartialCheckpoint" methodname="RealContactPauseToolsPickupPlacementAndPartialCheckpoint" classname="AquiNoPasoNada.Tests.Hito5CSensationTests" runstate="Runnable" seed="984726091" result="Passed" start-time="2026-11-30 18:04:10Z" end-time="2026-11-30 18:04:14Z" duration="3.883763" asserts="0">
+                <properties>
+                  <property name="_JOINTYPE" value="UnityCombinatorial" />
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+                <output><![CDATA[contrato-01: esponja/trapeador por contacto real, E, Esc durante frotado, máscara parcial exacta y mueble persistente; sin audio reactivado al cargar.
+]]></output>
+              </test-case>
+            </test-suite>
+            <test-suite type="TestFixture" id="1429" name="Hito5CSensationTests(&quot;contrato-02&quot;)" fullname="AquiNoPasoNada.Tests.Hito5CSensationTests(&quot;contrato-02&quot;)" classname="AquiNoPasoNada.Tests.Hito5CSensationTests" runstate="Runnable" testcasecount="14" result="Passed" start-time="2026-11-30 18:04:14Z" end-time="2026-11-30 18:04:20Z" duration="5.989364" total="2" passed="2" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1440" name="IdleMopRemainsClearOfTablesWithoutCleaningThem" fullname="AquiNoPasoNada.Tests.Hito5CSensationTests(&quot;contrato-02&quot;).IdleMopRemainsClearOfTablesWithoutCleaningThem" methodname="IdleMopRemainsClearOfTablesWithoutCleaningThem" classname="AquiNoPasoNada.Tests.Hito5CSensationTests" runstate="Runnable" seed="502352051" result="Passed" start-time="2026-11-30 18:04:14Z" end-time="2026-11-30 18:04:16Z" duration="1.985107" asserts="0">
+                <properties>
+                  <property name="_JOINTYPE" value="UnityCombinatorial" />
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1442" name="RealContactPauseToolsPickupPlacementAndPartialCheckpoint" fullname="AquiNoPasoNada.Tests.Hito5CSensationTests(&quot;contrato-02&quot;).RealContactPauseToolsPickupPlacementAndPartialCheckpoint" methodname="RealContactPauseToolsPickupPlacementAndPartialCheckpoint" classname="AquiNoPasoNada.Tests.Hito5CSensationTests" runstate="Runnable" seed="850603435" result="Passed" start-time="2026-11-30 18:04:16Z" end-time="2026-11-30 18:04:20Z" duration="4.000981" asserts="0">
+                <properties>
+                  <property name="_JOINTYPE" value="UnityCombinatorial" />
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+                <output><![CDATA[contrato-02: esponja/trapeador por contacto real, E, Esc durante frotado, máscara parcial exacta y mueble persistente; sin audio reactivado al cargar.
+]]></output>
+              </test-case>
+            </test-suite>
+            <test-suite type="TestFixture" id="1444" name="Hito5CSensationTests(&quot;contrato-03&quot;)" fullname="AquiNoPasoNada.Tests.Hito5CSensationTests(&quot;contrato-03&quot;)" classname="AquiNoPasoNada.Tests.Hito5CSensationTests" runstate="Runnable" testcasecount="14" result="Passed" start-time="2026-11-30 18:04:20Z" end-time="2026-11-30 18:04:27Z" duration="6.660866" total="2" passed="2" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1455" name="IdleMopRemainsClearOfTablesWithoutCleaningThem" fullname="AquiNoPasoNada.Tests.Hito5CSensationTests(&quot;contrato-03&quot;).IdleMopRemainsClearOfTablesWithoutCleaningThem" methodname="IdleMopRemainsClearOfTablesWithoutCleaningThem" classname="AquiNoPasoNada.Tests.Hito5CSensationTests" runstate="Runnable" seed="689227434" result="Passed" start-time="2026-11-30 18:04:20Z" end-time="2026-11-30 18:04:22Z" duration="2.093123" asserts="0">
+                <properties>
+                  <property name="_JOINTYPE" value="UnityCombinatorial" />
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1457" name="RealContactPauseToolsPickupPlacementAndPartialCheckpoint" fullname="AquiNoPasoNada.Tests.Hito5CSensationTests(&quot;contrato-03&quot;).RealContactPauseToolsPickupPlacementAndPartialCheckpoint" methodname="RealContactPauseToolsPickupPlacementAndPartialCheckpoint" classname="AquiNoPasoNada.Tests.Hito5CSensationTests" runstate="Runnable" seed="1651886822" result="Passed" start-time="2026-11-30 18:04:22Z" end-time="2026-11-30 18:04:27Z" duration="4.564556" asserts="0">
+                <properties>
+                  <property name="_JOINTYPE" value="UnityCombinatorial" />
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+                <output><![CDATA[contrato-03: esponja/trapeador por contacto real, E, Esc durante frotado, máscara parcial exacta y mueble persistente; sin audio reactivado al cargar.
+Saving results to: C:/Users/crist/AppData/LocalLow/CodexValidation/AquiNoPasoNada_Auditoria_20261130\TestResults.xml
+]]></output>
+              </test-case>
+            </test-suite>
+          </test-suite>
+        </test-suite>
+      </test-suite>
+    </test-suite>
+  </test-suite>
+</test-run>

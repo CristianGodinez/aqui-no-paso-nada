@@ -1,0 +1,77 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8d8956402bf0b944789eab04d87e13d8, type: 3}
+  m_Name: CatalogoSinRastro
+  m_EditorClassIdentifier: AquiNoPasoNada.Runtime::AquiNoPasoNada.Campaign.CampaignCatalog
+  contracts:
+  - {fileID: 11400000, guid: 8736869f305b83845a299de6c8a195f6, type: 2}
+  - {fileID: 11400000, guid: 4962fedd574b0f24f9820d3d8adcf860, type: 2}
+  - {fileID: 11400000, guid: 650a47f7e183c4a40aa27d1c71175ca6, type: 2}
+  upgrades:
+  - {fileID: 11400000, guid: 081ff94d790d44643a47e9fec37e0a1d, type: 2}
+  - {fileID: 11400000, guid: ba34e243f7244354ca72ec2d5f4b5cd2, type: 2}
+  - {fileID: 11400000, guid: 23973efb4c087d243b03b03923c154ca, type: 2}
+  - {fileID: 11400000, guid: 7b2358c59dbbf3b43bf6d0c003fb40a3, type: 2}
+  - {fileID: 11400000, guid: c9fc10f1a41a27b4ea1f79595b125fc4, type: 2}
+  - {fileID: 11400000, guid: 3f5f33565f5df7c4fb8fd6ff54b625a4, type: 2}
+  - {fileID: 11400000, guid: bffe1e0ee6c2f2f40be26035b12a1ed3, type: 2}
+  - {fileID: 11400000, guid: 8a479903fe0700844beb3ecb34a0a6fd, type: 2}
+  - {fileID: 11400000, guid: b9a891f527f67b14e8569840a838d463, type: 2}
+  - {fileID: 11400000, guid: d60e6ab1a08dfd14391f36286581e9bc, type: 2}
+  - {fileID: 11400000, guid: 18301bf33cc7cf646be9818ddf8cd7a4, type: 2}
+  - {fileID: 11400000, guid: a2ba06fda5b7955428e0facb8b5187b9, type: 2}
+  - {fileID: 11400000, guid: 69cb041a61f02d64fb55ebec6c13b70d, type: 2}
+  - {fileID: 11400000, guid: 9efd61da045f187418c3b3b244bb1b02, type: 2}
+  - {fileID: 11400000, guid: 396c3c619c663914abc5ddbdd8cb03f6, type: 2}
+  messages:
+  - Identifier: chayo-inicio
+    Sender: "Do\xF1a Chayo"
+    Body: "Mijo, bienvenido a SinRastro. T\xFA limpias; nosotros fingimos que nunca vimos nada."
+    RequiredContract: 
+  - Identifier: beto-encargo
+    Sender: Beto
+    Body: Mi jefa ya viene. Si encuentras mi USB de la tesis, la credencial o el celular, van $50 extra por cada uno.
+    RequiredContract: 
+  - Identifier: beto-gracias
+    Sender: Beto
+    Body: "Qued\xF3 de lujo. Si preguntan, aqu\xED no pas\xF3 ni madres. Ahora s\xED puedo culpar al perro."
+    RequiredContract: contrato-01
+  - Identifier: chayo-siguiente
+    Sender: "Do\xF1a Chayo"
+    Body: "Buen jale. To\xF1o ya mand\xF3 la direcci\xF3n de la carnita. Puedes aceptar su contrato y llevar tus mejoras."
+    RequiredContract: contrato-01
+  - Identifier: tono-encargo
+    Sender: "To\xF1o"
+    Body: "\xC9ramos seis. Llegaron unos primos y luego otros cuarenta. Recupera mis cinco cosas: van $50 por cada una."
+    RequiredContract: contrato-01
+  - Identifier: tono-gracias
+    Sender: "To\xF1o"
+    Body: "No s\xE9 qu\xE9 chingados pas\xF3 aqu\xED, pero qued\xF3 mejor que antes. Las pr\xF3ximas seis personas vienen con acta de nacimiento."
+    RequiredContract: contrato-02
+  - Identifier: chayo-cierre
+    Sender: "Do\xF1a Chayo"
+    Body: "Dos jales, cero preguntas. Ya eres experto nacional en borrar pedas. Marisol ya dej\xF3 las llaves del sal\xF3n: falta Los XV de la destrucci\xF3n para cerrar la campa\xF1a."
+    RequiredContract: contrato-02
+  - Identifier: marisol-encargo
+    Sender: Marisol
+    Body: "Mijo, dijeron que ser\xEDa elegante y encontraron un zapato junto al pastel. La tiara, el zapato, la USB, el micr\xF3fono y el ramo pagan $100 cada uno. Que el due\xF1o no se entere."
+    RequiredContract: contrato-02
+  - Identifier: marisol-gracias
+    Sender: Marisol
+    Body: "El sal\xF3n qued\xF3 impecable. Diremos que fue una fiesta \xEDntima, aunque la intimidad se la acabaron a las once. Valentina recuper\xF3 hasta el zapato."
+    RequiredContract: contrato-03
+  - Identifier: chayo-final
+    Sender: "Do\xF1a Chayo"
+    Body: "Tres desastres y ni una pregunta. Tu empresa ya tiene reputaci\xF3n: te recomiendan hasta los que juran que nunca hicieron fiesta. Aqu\xED no pas\xF3 nada, mijo. Nada que no pudieras limpiar."
+    RequiredContract: contrato-03
+  homeScene: Assets/_Project/Scenes/Hito4A_SinRastro.unity
+  plannedContractCount: 3

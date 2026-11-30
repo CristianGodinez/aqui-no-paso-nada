@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2e61ba60acc1417aa15d554070702d0a, type: 3}
+  m_Name: LosXVDeLaDestruccion
+  m_EditorClassIdentifier: AquiNoPasoNada.Runtime::AquiNoPasoNada.Missions.MissionDefinition
+  identifier: contrato-03
+  title: "Los XV de la destrucci\xF3n"
+  client: Marisol
+  description: "Rescata recepci\xF3n, banquetes, pista, escenario, cocina y jard\xEDn antes de que llegue el due\xF1o del sal\xF3n."
+  scenePath: Assets/_Project/Scenes/Hito4C_LosXVDeLaDestruccion.unity
+  theoreticalPayment: 1600
+  categoryWeights: {x: 0.4, y: 0.4, z: 0.2}
+  tutorialEnabled: 0
+  introduction: "Marisol: Deb\xEDa ser una fiesta elegante. Encontraron un zapato junto al pastel y al DJ durmiendo con el micr\xF3fono. Recupera las cinco cosas antes de terminar: $100 extra por cada una."
+  midpointMessage: "Marisol: Ya va a la mitad. Mi cu\xF1ado dice que \xE9l no bail\xF3 sobre la mesa. La mesa se niega a declarar. Que el due\xF1o no vea c\xF3mo amaneci\xF3 esto."
+  completionMessage: "Impecable. Ahora s\xED podemos decir que fue una reuni\xF3n tranquila. Si preguntan por el zapato del pastel, era decoraci\xF3n conceptual."

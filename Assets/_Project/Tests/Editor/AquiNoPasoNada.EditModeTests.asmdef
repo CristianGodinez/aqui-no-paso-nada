@@ -1,0 +1,7 @@
+{
+  "name": "AquiNoPasoNada.EditModeTests",
+  "references": ["AquiNoPasoNada.Runtime", "AquiNoPasoNada.Editor", "Unity.TextMeshPro", "Unity.ugui"],
+  "includePlatforms": ["Editor"],
+  "optionalUnityReferences": ["TestAssemblies"],
+  "autoReferenced": false
+}

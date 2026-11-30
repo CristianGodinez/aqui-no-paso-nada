@@ -1,0 +1,48 @@
+carnita-silla-1 / Silla de plástico 1 · separación del suelo visible: 0.0010, 0.0010, 0.0010, 0.0010 m
+carnita-silla-1 / Silueta silla 1 · separación del suelo visible: 0.0010, 0.0010, 0.0010, 0.0010 m
+carnita-silla-10 / Silla Meshy 10 · separación del suelo visible: 0.0120, 0.0010, 0.0010, 0.0120 m
+carnita-silla-10 / Silueta silla 10 · separación del suelo visible: 0.0010, 0.0010, 0.0010, 0.0010 m
+carnita-silla-11 / Silla Meshy 11 · separación del suelo visible: 0.0120, 0.0120, 0.0010, 0.0010 m
+carnita-silla-11 / Silueta silla 11 · separación del suelo visible: 0.0010, 0.0010, 0.0010, 0.0010 m
+carnita-silla-12 / Silla Meshy 12 · separación del suelo visible: 0.0010, 0.0120, 0.0120, 0.0010 m
+carnita-silla-12 / Silueta silla 12 · separación del suelo visible: 0.0010, 0.0010, 0.0010, 0.0010 m
+carnita-silla-13 / Silla Meshy 13 · separación del suelo visible: 0.0120, 0.0120, 0.0010, 0.0120 m
+carnita-silla-13 / Silueta silla 13 · separación del suelo visible: 0.0010, 0.0010, 0.0010, 0.0010 m
+carnita-silla-14 / Silla Meshy 14 · separación del suelo visible: 0.0010, 0.0010, 0.0010, 0.0010 m
+carnita-silla-14 / Silueta silla 14 · separación del suelo visible: 0.0010, 0.0010, 0.0010, 0.0010 m
+carnita-silla-15 / Silla Meshy 15 · separación del suelo visible: 0.0090, 0.0090, 0.0010, 0.0090 m
+carnita-silla-15 / Silueta silla 15 · separación del suelo visible: 0.0010, 0.0010, 0.0010, 0.0010 m
+carnita-silla-16 / Silla Meshy 16 · separación del suelo visible: 0.0010, 0.0010, 0.0010, 0.0010 m
+carnita-silla-16 / Silueta silla 16 · separación del suelo visible: 0.0010, 0.0010, 0.0010, 0.0010 m
+carnita-silla-17 / Silla Meshy 17 · separación del suelo visible: 0.0010, 0.0010, 0.0010, 0.0010 m
+carnita-silla-17 / Silueta silla 17 · separación del suelo visible: 0.0010, 0.0010, 0.0010, 0.0010 m
+carnita-silla-18 / Silla Meshy 18 · separación del suelo visible: 0.0010, 0.0010, 0.0010, 0.0010 m
+carnita-silla-18 / Silueta silla 18 · separación del suelo visible: 0.0010, 0.0010, 0.0010, 0.0010 m
+carnita-silla-19 / Silla Meshy 19 · separación del suelo visible: 0.0010, 0.0010, 0.0010, 0.0010 m
+carnita-silla-19 / Silueta silla 19 · separación del suelo visible: 0.0010, 0.0010, 0.0010, 0.0010 m
+carnita-silla-2 / Silla de plástico 2 · separación del suelo visible: 0.0010, 0.0010, 0.0010, 0.0010 m
+carnita-silla-2 / Silueta silla 2 · separación del suelo visible: 0.0010, 0.0010, 0.0010, 0.0010 m
+carnita-silla-20 / Silla Meshy 20 · separación del suelo visible: 0.0010, 0.0010, 0.0010, 0.0010 m
+carnita-silla-20 / Silueta silla 20 · separación del suelo visible: 0.0010, 0.0010, 0.0010, 0.0010 m
+carnita-silla-21 / Silla Meshy 21 · separación del suelo visible: 0.0010, 0.0010, 0.0010, 0.0010 m
+carnita-silla-21 / Silueta silla 21 · separación del suelo visible: 0.0010, 0.0010, 0.0010, 0.0010 m
+carnita-silla-22 / Silla Meshy 22 · separación del suelo visible: 0.0010, 0.0010, 0.0010, 0.0010 m
+carnita-silla-22 / Silueta silla 22 · separación del suelo visible: 0.0010, 0.0010, 0.0010, 0.0010 m
+carnita-silla-23 / Silla Meshy 23 · separación del suelo visible: 0.0010, 0.0010, 0.0010, 0.0010 m
+carnita-silla-23 / Silueta silla 23 · separación del suelo visible: 0.0010, 0.0010, 0.0010, 0.0010 m
+carnita-silla-24 / Silla Meshy 24 · separación del suelo visible: 0.0010, 0.0010, 0.0010, 0.0010 m
+carnita-silla-24 / Silueta silla 24 · separación del suelo visible: 0.0010, 0.0010, 0.0010, 0.0010 m
+carnita-silla-3 / Silla de plástico 3 · separación del suelo visible: 0.0010, 0.0010, 0.0010, 0.0010 m
+carnita-silla-3 / Silueta silla 3 · separación del suelo visible: 0.0010, 0.0010, 0.0010, 0.0010 m
+carnita-silla-4 / Silla de plástico 4 · separación del suelo visible: 0.0010, 0.0010, 0.0010, 0.0010 m
+carnita-silla-4 / Silueta silla 4 · separación del suelo visible: 0.0010, 0.0010, 0.0010, 0.0010 m
+carnita-silla-5 / Silla Meshy 05 · separación del suelo visible: 0.0010, 0.0010, 0.0010, 0.0010 m
+carnita-silla-5 / Silueta silla 5 · separación del suelo visible: 0.0010, 0.0010, 0.0010, 0.0010 m
+carnita-silla-6 / Silla Meshy 06 · separación del suelo visible: 0.0010, 0.0010, 0.0010, 0.0010 m
+carnita-silla-6 / Silueta silla 6 · separación del suelo visible: 0.0010, 0.0010, 0.0010, 0.0010 m
+carnita-silla-7 / Silla Meshy 07 · separación del suelo visible: 0.0010, 0.0010, 0.0010, 0.0010 m
+carnita-silla-7 / Silueta silla 7 · separación del suelo visible: 0.0010, 0.0010, 0.0010, 0.0010 m
+carnita-silla-8 / Silla Meshy 08 · separación del suelo visible: 0.0010, 0.0010, 0.0010, 0.0010 m
+carnita-silla-8 / Silueta silla 8 · separación del suelo visible: 0.0010, 0.0010, 0.0010, 0.0010 m
+carnita-silla-9 / Silla Meshy 09 · separación del suelo visible: 0.0120, 0.0120, 0.0010, 0.0010 m
+carnita-silla-9 / Silueta silla 9 · separación del suelo visible: 0.0010, 0.0010, 0.0010, 0.0010 m

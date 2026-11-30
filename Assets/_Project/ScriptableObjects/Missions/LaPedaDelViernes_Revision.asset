@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2e61ba60acc1417aa15d554070702d0a, type: 3}
+  m_Name: LaPedaDelViernes_Revision
+  m_EditorClassIdentifier: AquiNoPasoNada.Runtime::AquiNoPasoNada.Missions.MissionDefinition
+  identifier: contrato-01
+  title: La peda del viernes
+  client: Beto
+  description: "El departamento qued\xF3 hecho un desastre despu\xE9s de una fiesta. Limpia antes de que vuelvan los padres de Beto."
+  scenePath: Assets/_Project/Scenes/Hito3_5_LaPedaDelViernes.unity
+  theoreticalPayment: 350
+  categoryWeights: {x: 0.4, y: 0.4, z: 0.2}
+  tutorialEnabled: 1
+  introduction: "Mi jefa vuelve hoy. \xC9ramos cinco... luego aparecieron como treinta. Que no quede ni una pinche prueba."
+  midpointMessage: "Encontr\xE9 mis llaves: estaban adentro del congelador. La silla en la cocina sigue siendo informaci\xF3n clasificada."
+  completionMessage: "Qued\xF3 de lujo. Si preguntan, aqu\xED no pas\xF3 ni madres. \xA1Te debo una!"

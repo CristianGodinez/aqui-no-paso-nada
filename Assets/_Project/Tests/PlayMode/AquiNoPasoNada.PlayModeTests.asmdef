@@ -1,0 +1,6 @@
+{
+  "name": "AquiNoPasoNada.PlayModeTests",
+  "references": ["AquiNoPasoNada.Runtime", "Unity.InputSystem", "Unity.InputSystem.TestFramework", "Unity.TextMeshPro", "Unity.ugui", "Unity.Collections"],
+  "optionalUnityReferences": ["TestAssemblies"],
+  "autoReferenced": false
+}

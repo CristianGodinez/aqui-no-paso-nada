@@ -1,0 +1,1 @@
+PASS: SinRastro y pausa caben completos en 720p, 1080p, 4:3 y ultrapanorámico.

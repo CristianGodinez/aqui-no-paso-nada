@@ -1,0 +1,1653 @@
+{
+  "criterion": "Resultado más reciente por caso, conservando los XML originales de cada ejecución.",
+  "distinctCases": 411,
+  "passed": 404,
+  "skipped": 7,
+  "unresolvedFailures": 0,
+  "cases": {
+    "AquiNoPasoNada.Tests.CameraTargetingTests.AimAssistanceCannotSelectThroughObstacle": {
+      "result": "Passed",
+      "run": "Final-EditMode"
+    },
+    "AquiNoPasoNada.Tests.CameraTargetingTests.CenterTargetTakesPriorityOverNearbyTarget": {
+      "result": "Passed",
+      "run": "Final-EditMode"
+    },
+    "AquiNoPasoNada.Tests.CameraTargetingTests.SlightMissCanSelectTargetWithoutRequiringExactCenterRay": {
+      "result": "Passed",
+      "run": "Final-EditMode"
+    },
+    "AquiNoPasoNada.Tests.CameraTargetingTests.TargetsOutsideToleranceRangeOrLayerAreRejected": {
+      "result": "Passed",
+      "run": "Final-EditMode"
+    },
+    "AquiNoPasoNada.Tests.CampaignEconomyTests.BonusesAreDistinctValidatedCappedAndLockedToFirstCompletion": {
+      "result": "Passed",
+      "run": "Final-EditMode"
+    },
+    "AquiNoPasoNada.Tests.CampaignEconomyTests.ClaimAndRepeatedCompletionCannotPayTwice": {
+      "result": "Passed",
+      "run": "Final-EditMode"
+    },
+    "AquiNoPasoNada.Tests.CampaignEconomyTests.CompletionPersistsUnlockAndPendingPaymentBeforeClaim": {
+      "result": "Passed",
+      "run": "Final-EditMode"
+    },
+    "AquiNoPasoNada.Tests.CampaignEconomyTests.CorruptedPrimaryRecoversPreviousConsistentTransactionFromBackup": {
+      "result": "Passed",
+      "run": "Final-EditMode"
+    },
+    "AquiNoPasoNada.Tests.CampaignEconomyTests.FailedPersistenceRollsBackCompletionClaimAndPurchase": {
+      "result": "Passed",
+      "run": "Final-EditMode"
+    },
+    "AquiNoPasoNada.Tests.CampaignEconomyTests.FutureSaveIsNotOverwrittenByNormalOperations": {
+      "result": "Passed",
+      "run": "Final-EditMode"
+    },
+    "AquiNoPasoNada.Tests.CampaignEconomyTests.InvalidFilesGiveRecoverableFreshProfileWithoutOverwritingUntilExplicitAction": {
+      "result": "Passed",
+      "run": "Final-EditMode"
+    },
+    "AquiNoPasoNada.Tests.CampaignEconomyTests.MalformedCollectionsAndNegativeMoneyAreNormalized": {
+      "result": "Passed",
+      "run": "Final-EditMode"
+    },
+    "AquiNoPasoNada.Tests.CampaignEconomyTests.MissingSaveStartsAtZeroWithOnlyOfficialContractPlayable": {
+      "result": "Passed",
+      "run": "Final-EditMode"
+    },
+    "AquiNoPasoNada.Tests.CampaignEconomyTests.MopCanBeBoughtWithBonusesAndInsufficientFundsAreRejected": {
+      "result": "Passed",
+      "run": "Final-EditMode"
+    },
+    "AquiNoPasoNada.Tests.CampaignEconomyTests.NewGameClearsAllProgressAndPersistsCleanState": {
+      "result": "Passed",
+      "run": "Final-EditMode"
+    },
+    "AquiNoPasoNada.Tests.CampaignEconomyTests.NoBonusCompletionStillFinishesAndPaysBase": {
+      "result": "Passed",
+      "run": "Final-EditMode"
+    },
+    "AquiNoPasoNada.Tests.CampaignEconomyTests.SavedUnlockCannotBypassAnUnfinishedPrerequisite": {
+      "result": "Passed",
+      "run": "Final-EditMode"
+    },
+    "AquiNoPasoNada.Tests.CampaignEconomyTests.SaveReloadRestoresMoneyOwnershipMessagesBonusesAndPaymentHistory": {
+      "result": "Passed",
+      "run": "Final-EditMode"
+    },
+    "AquiNoPasoNada.Tests.CampaignEconomyTests.ShopAndUnknownOperationsCannotChangeFreshBalance": {
+      "result": "Passed",
+      "run": "Final-EditMode"
+    },
+    "AquiNoPasoNada.Tests.CampaignEconomyTests.SpongePurchaseDeductsOnceAndOnlyImprovesSponge": {
+      "result": "Passed",
+      "run": "Final-EditMode"
+    },
+    "AquiNoPasoNada.Tests.CampaignEconomyTests.VersionOneMigratesCompletedContractsAsAlreadyPaid": {
+      "result": "Passed",
+      "run": "Final-EditMode"
+    },
+    "AquiNoPasoNada.Tests.CampaignSceneTests.OfficialApartmentKeepsMandatoryCountsAndOnlyAddsThreeSeparateOptionalItems": {
+      "result": "Passed",
+      "run": "Final-EditMode"
+    },
+    "AquiNoPasoNada.Tests.CampaignSceneTests.SinRastroHasFourSectionsAndOfficialBuildEntry": {
+      "result": "Passed",
+      "run": "Final-EditMode"
+    },
+    "AquiNoPasoNada.Tests.CarnitaSceneTests.AllFortyNineTargetsAndFourDestinationsHaveConnectedApproaches": {
+      "result": "Passed",
+      "run": "Final-EditMode"
+    },
+    "AquiNoPasoNada.Tests.CarnitaSceneTests.OpeningExistingPatioDoesNotRewriteAnySceneOrMetadata": {
+      "result": "Passed",
+      "run": "Final-EditMode"
+    },
+    "AquiNoPasoNada.Tests.CarnitaSceneTests.PatioHasExactCountsIndependentDataAndApprovedToolBalance": {
+      "result": "Passed",
+      "run": "Final-EditMode"
+    },
+    "AquiNoPasoNada.Tests.CarnitaSceneTests.PlacedChairsKeepAllFourZonesAndRemainingGoalsAccessible": {
+      "result": "Passed",
+      "run": "Final-EditMode"
+    },
+    "AquiNoPasoNada.Tests.CheckpointStorageTests.DensityCompressionPreservesEveryFloatExactlyAndRejectsTruncation": {
+      "result": "Passed",
+      "run": "Final-EditMode"
+    },
+    "AquiNoPasoNada.Tests.CheckpointStorageTests.FailedWriteKeepsTheLastCheckpointAndFutureVersionIsProtected": {
+      "result": "Passed",
+      "run": "Final-EditMode"
+    },
+    "AquiNoPasoNada.Tests.CheckpointStorageTests.SeparateContractsRetainTheirOwnCheckpointsAndBackup": {
+      "result": "Passed",
+      "run": "Final-EditMode"
+    },
+    "AquiNoPasoNada.Tests.CleaningSystemTests.CleaningAtSameContactIsIndependentOfFrameRate": {
+      "result": "Passed",
+      "run": "Final-EditMode"
+    },
+    "AquiNoPasoNada.Tests.CleaningSystemTests.CompletionCountsOnceAndDisablesVisualAndCollider": {
+      "result": "Passed",
+      "run": "Final-EditMode"
+    },
+    "AquiNoPasoNada.Tests.CleaningSystemTests.Hito2CopiesApprovedPlayerValuesAndDoesNotOverwriteHito1": {
+      "result": "Passed",
+      "run": "Final-EditMode"
+    },
+    "AquiNoPasoNada.Tests.CleaningSystemTests.Hito2RestoresMasksAndCountersBetweenSessions": {
+      "result": "Passed",
+      "run": "Final-EditMode"
+    },
+    "AquiNoPasoNada.Tests.CleaningSystemTests.LocalBrushRemovesContactAreaWithoutFadingDistantDirt": {
+      "result": "Passed",
+      "run": "Final-EditMode"
+    },
+    "AquiNoPasoNada.Tests.CleaningSystemTests.SpeedMultiplierAcceleratesCleaningAndInvalidInputDoesNotAdvance": {
+      "result": "Passed",
+      "run": "Final-EditMode"
+    },
+    "AquiNoPasoNada.Tests.CleaningSystemTests.SurfaceAcceptsOnlyRequiredTool(Furniture,Sponge,True)": {
+      "result": "Passed",
+      "run": "Final-EditMode"
+    },
+    "AquiNoPasoNada.Tests.CleaningSystemTests.SurfaceAcceptsOnlyRequiredTool(Furniture,Mop,False)": {
+      "result": "Passed",
+      "run": "Final-EditMode"
+    },
+    "AquiNoPasoNada.Tests.CleaningSystemTests.SurfaceAcceptsOnlyRequiredTool(Floor,Mop,True)": {
+      "result": "Passed",
+      "run": "Final-EditMode"
+    },
+    "AquiNoPasoNada.Tests.CleaningSystemTests.SurfaceAcceptsOnlyRequiredTool(Floor,Sponge,False)": {
+      "result": "Passed",
+      "run": "Final-EditMode"
+    },
+    "AquiNoPasoNada.Tests.CleaningSystemTests.SurfaceAcceptsOnlyRequiredTool(Floor,TrashBag,False)": {
+      "result": "Passed",
+      "run": "Final-EditMode"
+    },
+    "AquiNoPasoNada.Tests.ColoniaArtTests.ImportedPropsShareOptimizedMeshesAndUrpMaterials(\"Ventilador\",14000)": {
+      "result": "Passed",
+      "run": "Final-EditMode"
+    },
+    "AquiNoPasoNada.Tests.ColoniaArtTests.ImportedPropsShareOptimizedMeshesAndUrpMaterials(\"CajaRefrescos\",10818)": {
+      "result": "Passed",
+      "run": "Final-EditMode"
+    },
+    "AquiNoPasoNada.Tests.ColoniaArtTests.ImportedPropsShareOptimizedMeshesAndUrpMaterials(\"Botanas\",32000)": {
+      "result": "Passed",
+      "run": "Final-EditMode"
+    },
+    "AquiNoPasoNada.Tests.ColoniaArtTests.ImportedPropsShareOptimizedMeshesAndUrpMaterials(\"Vocho\",42000)": {
+      "result": "Passed",
+      "run": "Final-EditMode"
+    },
+    "AquiNoPasoNada.Tests.ColoniaArtTests.ImportedPropsShareOptimizedMeshesAndUrpMaterials(\"Lavadero\",16000)": {
+      "result": "Passed",
+      "run": "Final-EditMode"
+    },
+    "AquiNoPasoNada.Tests.ColoniaArtTests.ImportedPropsShareOptimizedMeshesAndUrpMaterials(\"Block\",2000)": {
+      "result": "Passed",
+      "run": "Final-EditMode"
+    },
+    "AquiNoPasoNada.Tests.ColoniaArtTests.SalonDecorativeSignsRemainHiddenAfterTheRequestedCleanup": {
+      "result": "Passed",
+      "run": "Final-EditMode"
+    },
+    "AquiNoPasoNada.Tests.ColoniaArtTests.ScenesKeepCountsAndReuseThreeExistingTrashGroups(\"Hito3_5_LaPedaDelViernes\",16,7,2)": {
+      "result": "Passed",
+      "run": "Final-EditMode"
+    },
+    "AquiNoPasoNada.Tests.ColoniaArtTests.ScenesKeepCountsAndReuseThreeExistingTrashGroups(\"Hito4B_RevisionQuinta\",28,12,24)": {
+      "result": "Passed",
+      "run": "Final-EditMode"
+    },
+    "AquiNoPasoNada.Tests.ColoniaArtTests.ScenesKeepCountsAndReuseThreeExistingTrashGroups(\"Hito4C_LosXVDeLaDestruccion\",143,19,88)": {
+      "result": "Passed",
+      "run": "Final-EditMode"
+    },
+    "AquiNoPasoNada.Tests.ColoniaArtTests.VochoDoesNotIntersectAnObjectiveAndOldCarHasNoVisibleMeshOrCollider": {
+      "result": "Passed",
+      "run": "Final-EditMode"
+    },
+    "AquiNoPasoNada.Tests.FurnitureHandlingTests.DestinationMaterialIsIncludedAndDrawsThroughGeometryWithoutWritingDepth": {
+      "result": "Passed",
+      "run": "Final-EditMode"
+    },
+    "AquiNoPasoNada.Tests.FurnitureHandlingTests.NearbyScreenAimWorksAcrossAspectRatiosAndRejectsFarOrBehind(1.777778f)": {
+      "result": "Passed",
+      "run": "Final-EditMode"
+    },
+    "AquiNoPasoNada.Tests.FurnitureHandlingTests.NearbyScreenAimWorksAcrossAspectRatiosAndRejectsFarOrBehind(1.333333f)": {
+      "result": "Passed",
+      "run": "Final-EditMode"
+    },
+    "AquiNoPasoNada.Tests.FurnitureHandlingTests.NearbyScreenAimWorksAcrossAspectRatiosAndRejectsFarOrBehind(2.333333f)": {
+      "result": "Passed",
+      "run": "Final-EditMode"
+    },
+    "AquiNoPasoNada.Tests.FurnitureHandlingTests.SharedPlacementRangeIsThreeMetersWithScreenAssistance": {
+      "result": "Passed",
+      "run": "Final-EditMode"
+    },
+    "AquiNoPasoNada.Tests.GripGeometryTests.ActualLimbMeshesHavePositiveOverlapAcrossTheWholeBody(1.8f,0.0f,0.0f,0.0f)": {
+      "result": "Passed",
+      "run": "Final-EditMode"
+    },
+    "AquiNoPasoNada.Tests.GripGeometryTests.ActualLimbMeshesHavePositiveOverlapAcrossTheWholeBody(1.8f,1.57f,1.0f,0.0f)": {
+      "result": "Passed",
+      "run": "Final-EditMode"
+    },
+    "AquiNoPasoNada.Tests.GripGeometryTests.ActualLimbMeshesHavePositiveOverlapAcrossTheWholeBody(1.8f,4.71f,1.5f,0.0f)": {
+      "result": "Passed",
+      "run": "Final-EditMode"
+    },
+    "AquiNoPasoNada.Tests.GripGeometryTests.ActualLimbMeshesHavePositiveOverlapAcrossTheWholeBody(1.05f,1.2f,0.5f,0.0f)": {
+      "result": "Passed",
+      "run": "Final-EditMode"
+    },
+    "AquiNoPasoNada.Tests.GripGeometryTests.ActualLimbMeshesHavePositiveOverlapAcrossTheWholeBody(1.8f,2.4f,0.4f,1.0f)": {
+      "result": "Passed",
+      "run": "Final-EditMode"
+    },
+    "AquiNoPasoNada.Tests.GripGeometryTests.OpenBagAndMopUseSharedMeshesWithoutPhysicsOrFirstPersonShadows": {
+      "result": "Passed",
+      "run": "Final-EditMode"
+    },
+    "AquiNoPasoNada.Tests.GripGeometryTests.ShaftRemainsInsideTheHeadConnectorWhenFramingShrinksNearWalls(0.126f)": {
+      "result": "Passed",
+      "run": "Final-EditMode"
+    },
+    "AquiNoPasoNada.Tests.GripGeometryTests.ShaftRemainsInsideTheHeadConnectorWhenFramingShrinksNearWalls(0.4f)": {
+      "result": "Passed",
+      "run": "Final-EditMode"
+    },
+    "AquiNoPasoNada.Tests.GripGeometryTests.ShaftRemainsInsideTheHeadConnectorWhenFramingShrinksNearWalls(0.7f)": {
+      "result": "Passed",
+      "run": "Final-EditMode"
+    },
+    "AquiNoPasoNada.Tests.GripGeometryTests.ShaftRemainsInsideTheHeadConnectorWhenFramingShrinksNearWalls(1.0f)": {
+      "result": "Passed",
+      "run": "Final-EditMode"
+    },
+    "AquiNoPasoNada.Tests.Hito5AArtTests.ApartmentWindowsHaveRealVisualOpeningsAndRetainPhysicalBoundaries": {
+      "result": "Passed",
+      "run": "Final-EditMode"
+    },
+    "AquiNoPasoNada.Tests.Hito5AArtTests.BottlePreservesGeneratedGeometryAndOriginalLabelWithSeparateGlassMaterial": {
+      "result": "Passed",
+      "run": "Final-EditMode"
+    },
+    "AquiNoPasoNada.Tests.Hito5AArtTests.EveryBottleSharesResourcesAndKeepsObjectiveRegistries(\"Hito3_5_LaPedaDelViernes\",16,7,2,4)": {
+      "result": "Passed",
+      "run": "Final-EditMode"
+    },
+    "AquiNoPasoNada.Tests.Hito5AArtTests.EveryBottleSharesResourcesAndKeepsObjectiveRegistries(\"Hito4B_RevisionQuinta\",28,12,24,6)": {
+      "result": "Passed",
+      "run": "Final-EditMode"
+    },
+    "AquiNoPasoNada.Tests.Hito5AArtTests.EveryBottleSharesResourcesAndKeepsObjectiveRegistries(\"Hito4C_LosXVDeLaDestruccion\",143,19,88,9)": {
+      "result": "Passed",
+      "run": "Final-EditMode"
+    },
+    "AquiNoPasoNada.Tests.Hito5AArtTests.FutureBottleFactoryUsesTheOfficialModelInsteadOfPrimitiveParts": {
+      "result": "Passed",
+      "run": "Final-EditMode"
+    },
+    "AquiNoPasoNada.Tests.Hito5CAssetTests.ImprovedBodyHasSmoothMeshesAndOnlyShadowRenderers": {
+      "result": "Passed",
+      "run": "Final-EditMode"
+    },
+    "AquiNoPasoNada.Tests.Hito5CAssetTests.ResponsesKeepDifferentRhythmsAndDistinctUploadedSounds": {
+      "result": "Passed",
+      "run": "Final-EditMode"
+    },
+    "AquiNoPasoNada.Tests.Hito5CAssetTests.VolumeChannelAppliesEffectsToBothExistingSourcesWithoutCompounding": {
+      "result": "Passed",
+      "run": "Final-EditMode"
+    },
+    "AquiNoPasoNada.Tests.LataMeshyArtTests.AllCanVisualsAreReplacedAndSupported(\"Hito4B_RevisionQuinta\",10,28,12,24)": {
+      "result": "Passed",
+      "run": "Final-EditMode"
+    },
+    "AquiNoPasoNada.Tests.LataMeshyArtTests.AllCanVisualsAreReplacedAndSupported(\"Hito3_5_LaPedaDelViernes\",8,16,7,2)": {
+      "result": "Passed",
+      "run": "Final-EditMode"
+    },
+    "AquiNoPasoNada.Tests.LataMeshyArtTests.AllCanVisualsAreReplacedAndSupported(\"Hito4C_LosXVDeLaDestruccion\",16,143,19,88)": {
+      "result": "Passed",
+      "run": "Final-EditMode"
+    },
+    "AquiNoPasoNada.Tests.LataMeshyArtTests.CampaignBuildersUseTheSharedModel(\"CarnitaPropBuilder\",\"Trash\",1)": {
+      "result": "Passed",
+      "run": "Final-EditMode"
+    },
+    "AquiNoPasoNada.Tests.LataMeshyArtTests.CampaignBuildersUseTheSharedModel(\"CarnitaPropBuilder\",\"Trash\",2)": {
+      "result": "Passed",
+      "run": "Final-EditMode"
+    },
+    "AquiNoPasoNada.Tests.LataMeshyArtTests.CampaignBuildersUseTheSharedModel(\"RevisedObjectivesBuilder\",\"Can\",0)": {
+      "result": "Passed",
+      "run": "Final-EditMode"
+    },
+    "AquiNoPasoNada.Tests.LataMeshyArtTests.CampaignBuildersUseTheSharedModel(\"RevisedObjectivesBuilder\",\"Cup\",0)": {
+      "result": "Passed",
+      "run": "Final-EditMode"
+    },
+    "AquiNoPasoNada.Tests.LataMeshyArtTests.OriginalMeshLabelAndProportionsAreShared": {
+      "result": "Passed",
+      "run": "Final-EditMode"
+    },
+    "AquiNoPasoNada.Tests.MissionProgressTests.DifferentCountsAndMissingCategoriesRemainCorrect": {
+      "result": "Passed",
+      "run": "Final-EditMode"
+    },
+    "AquiNoPasoNada.Tests.MissionProgressTests.EmptyMissionDoesNotCompleteAndInvalidCountsAreClamped": {
+      "result": "Passed",
+      "run": "Final-EditMode"
+    },
+    "AquiNoPasoNada.Tests.MissionProgressTests.MissionUsesWeightedCompletedCategories(16,0,0,0.4d)": {
+      "result": "Passed",
+      "run": "Final-EditMode"
+    },
+    "AquiNoPasoNada.Tests.MissionProgressTests.MissionUsesWeightedCompletedCategories(16,7,0,0.8d)": {
+      "result": "Passed",
+      "run": "Final-EditMode"
+    },
+    "AquiNoPasoNada.Tests.MissionProgressTests.MissionUsesWeightedCompletedCategories(16,7,1,0.9d)": {
+      "result": "Passed",
+      "run": "Final-EditMode"
+    },
+    "AquiNoPasoNada.Tests.MissionProgressTests.MissionUsesWeightedCompletedCategories(16,7,2,1.0d)": {
+      "result": "Passed",
+      "run": "Final-EditMode"
+    },
+    "AquiNoPasoNada.Tests.MissionProgressTests.RoundedPercentageCannotFinishBeforeLastRequiredObjective": {
+      "result": "Passed",
+      "run": "Final-EditMode"
+    },
+    "AquiNoPasoNada.Tests.MissionProgressTests.ZeroWeightsUseSafeActiveCategoryFallback": {
+      "result": "Passed",
+      "run": "Final-EditMode"
+    },
+    "AquiNoPasoNada.Tests.MissionSceneTests.EveryMandatoryObjectiveCanBeReachedFromEntrance": {
+      "result": "Passed",
+      "run": "Final-EditMode"
+    },
+    "AquiNoPasoNada.Tests.MissionSceneTests.MissionContainsRequiredCountsAndComponents": {
+      "result": "Passed",
+      "run": "Final-EditMode"
+    },
+    "AquiNoPasoNada.Tests.MissionSceneTests.MissionPreservesApprovedPlayerAndGeneratorDoesNotOverwriteScenes": {
+      "result": "Passed",
+      "run": "Final-EditMode"
+    },
+    "AquiNoPasoNada.Tests.MonoblocChairTests.ChairsAndDestinationsRestOnTheVisibleFloor": {
+      "result": "Passed",
+      "run": "Final-EditMode"
+    },
+    "AquiNoPasoNada.Tests.MonoblocChairTests.MeshySeatIsApproximatelyFortyFourCentimetersAndFourFeetReachTheBase": {
+      "result": "Passed",
+      "run": "Final-EditMode"
+    },
+    "AquiNoPasoNada.Tests.MonoblocChairTests.NewAndLegacyEditorCommandsKeepTheFixedSceneAndHistoricalScenesIntact": {
+      "result": "Passed",
+      "run": "Final-EditMode"
+    },
+    "AquiNoPasoNada.Tests.MonoblocChairTests.NoLegacyChairOrBakedChairGeometryRemainsInTheOfficialScene": {
+      "result": "Passed",
+      "run": "Final-EditMode"
+    },
+    "AquiNoPasoNada.Tests.MonoblocChairTests.OfficialContractHasFourNativePrefabInstancesAndMatchingCollisionFreeMarkers": {
+      "result": "Passed",
+      "run": "Final-EditMode"
+    },
+    "AquiNoPasoNada.Tests.MonoblocChairTests.TransportablePrefabUsesOnlyTheSuppliedMeshyFbxAndOneSimpleCollider": {
+      "result": "Passed",
+      "run": "Final-EditMode"
+    },
+    "AquiNoPasoNada.Tests.MopFiberPhysicsTests.FibersRestOnTheFloorAndBendAgainstFurnitureWithoutAddingBodies": {
+      "result": "Passed",
+      "run": "Final-EditMode"
+    },
+    "AquiNoPasoNada.Tests.MopFiberPhysicsTests.ReleasedCottonFallsAndRetainsInertiaWhenTheClampMoves": {
+      "result": "Passed",
+      "run": "Final-EditMode"
+    },
+    "AquiNoPasoNada.Tests.MopFiberPhysicsTests.ReusableCottonHasDenseBraidsAndAProperlyConnectedBlueFerrule": {
+      "result": "Passed",
+      "run": "Final-EditMode"
+    },
+    "AquiNoPasoNada.Tests.ObjectiveHighlightTests.CancellationDoesNotResetCooldownAndReloadedPulseStartsAvailable": {
+      "result": "Passed",
+      "run": "Final-EditMode"
+    },
+    "AquiNoPasoNada.Tests.ObjectiveHighlightTests.PulseLastsThreeSecondsAndCanBeReusedEightSecondsAfterActivation": {
+      "result": "Passed",
+      "run": "Final-EditMode"
+    },
+    "AquiNoPasoNada.Tests.ObjectiveHighlightTests.SharedSettingsUseFourDifferentColorsAndAIncludedUrpMaterial": {
+      "result": "Passed",
+      "run": "Final-EditMode"
+    },
+    "AquiNoPasoNada.Tests.OpenBagGeometryTests.MouthHasNoCapAndInteriorHasAnIndependentMaterial": {
+      "result": "Passed",
+      "run": "Final-EditMode"
+    },
+    "AquiNoPasoNada.Tests.PartyPropArtTests.BagsRestOnTablesWithTheirColliderAndOriginalGoalCounts(\"Hito3_5_LaPedaDelViernes\",16,7,2)": {
+      "result": "Passed",
+      "run": "Final-EditMode"
+    },
+    "AquiNoPasoNada.Tests.PartyPropArtTests.BagsRestOnTablesWithTheirColliderAndOriginalGoalCounts(\"Hito4B_RevisionQuinta\",28,12,24)": {
+      "result": "Passed",
+      "run": "Final-EditMode"
+    },
+    "AquiNoPasoNada.Tests.PartyPropArtTests.BagsRestOnTablesWithTheirColliderAndOriginalGoalCounts(\"Hito4C_LosXVDeLaDestruccion\",143,19,88)": {
+      "result": "Passed",
+      "run": "Final-EditMode"
+    },
+    "AquiNoPasoNada.Tests.PartyPropArtTests.PresentationAnchorDefaultsToTheHistoricalRootAndCanBeMovedIndependently": {
+      "result": "Passed",
+      "run": "Final-EditMode"
+    },
+    "AquiNoPasoNada.Tests.PartyPropArtTests.TablewareHasAnOpenGlassAndNonCubicalCakeInEveryExistingPlateGroup": {
+      "result": "Passed",
+      "run": "Final-EditMode"
+    },
+    "AquiNoPasoNada.Tests.PresentationCleanupTests.ScenesKeepObjectivesAndRemoveDecorationWithSharedBeetles(\"Hito3_5_LaPedaDelViernes\",16,7,2,1)": {
+      "result": "Passed",
+      "run": "Final-EditMode"
+    },
+    "AquiNoPasoNada.Tests.PresentationCleanupTests.ScenesKeepObjectivesAndRemoveDecorationWithSharedBeetles(\"Hito4B_RevisionQuinta\",28,12,24,1)": {
+      "result": "Passed",
+      "run": "Final-EditMode"
+    },
+    "AquiNoPasoNada.Tests.PresentationCleanupTests.ScenesKeepObjectivesAndRemoveDecorationWithSharedBeetles(\"Hito4C_LosXVDeLaDestruccion\",143,19,88,2)": {
+      "result": "Passed",
+      "run": "Final-EditMode"
+    },
+    "AquiNoPasoNada.Tests.PresentationCleanupTests.UploadedCompletionSoundLeavesPickupAndImpactSoundsUnchanged": {
+      "result": "Passed",
+      "run": "Final-EditMode"
+    },
+    "AquiNoPasoNada.Tests.PrototypeSceneTests.BottleIsPrefabAndMaterialsUseUrp": {
+      "result": "Passed",
+      "run": "Final-EditMode"
+    },
+    "AquiNoPasoNada.Tests.PrototypeSceneTests.CounterRejectsDuplicateAndUnregisteredPickups": {
+      "result": "Passed",
+      "run": "Final-EditMode"
+    },
+    "AquiNoPasoNada.Tests.PrototypeSceneTests.DirectPlayModeStartupAndSecondSessionResetProgress": {
+      "result": "Passed",
+      "run": "Final-EditMode"
+    },
+    "AquiNoPasoNada.Tests.PrototypeSceneTests.GeneratorReopensWithoutOverwritingExistingScene": {
+      "result": "Passed",
+      "run": "Final-EditMode"
+    },
+    "AquiNoPasoNada.Tests.PrototypeSceneTests.SceneContainsConfiguredPlayerBottleAndHud": {
+      "result": "Passed",
+      "run": "Final-EditMode"
+    },
+    "AquiNoPasoNada.Tests.QuintaSceneTests.AllGoalsAndFiveZonesRemainConnectedBeforeAndAfterPlacingChairs": {
+      "result": "Passed",
+      "run": "Final-EditMode"
+    },
+    "AquiNoPasoNada.Tests.QuintaSceneTests.ExteriorGroundSkyAndNeighborhoodPreventAnExposedLevelEdge": {
+      "result": "Passed",
+      "run": "Final-EditMode"
+    },
+    "AquiNoPasoNada.Tests.QuintaSceneTests.OpeningRevisionPreservesScenesMetadataAndHistoricalDefinitions": {
+      "result": "Passed",
+      "run": "Final-EditMode"
+    },
+    "AquiNoPasoNada.Tests.QuintaSceneTests.RevisionKeepsEveryObjectiveIdentifierAndUsesAnIndependentMission": {
+      "result": "Passed",
+      "run": "Final-EditMode"
+    },
+    "AquiNoPasoNada.Tests.RevisionSceneTests.AllObjectivesAndChairDestinationsAreReachableFromEntry": {
+      "result": "Passed",
+      "run": "Final-EditMode"
+    },
+    "AquiNoPasoNada.Tests.RevisionSceneTests.OpenGeneratorPreservesExistingScenesAndMetadata": {
+      "result": "Passed",
+      "run": "Final-EditMode"
+    },
+    "AquiNoPasoNada.Tests.RevisionSceneTests.PlacedChairsLeaveConnectedRoutesBetweenAllZones": {
+      "result": "Passed",
+      "run": "Final-EditMode"
+    },
+    "AquiNoPasoNada.Tests.RevisionSceneTests.RevisionKeepsCountsPlayerSettingsAndIndependentMissionData": {
+      "result": "Passed",
+      "run": "Final-EditMode"
+    },
+    "AquiNoPasoNada.Tests.SecondContractEconomyTests.ApprovedExistingSavesUnlockPatioAndKeepSpongeWithoutReset(1)": {
+      "result": "Passed",
+      "run": "Final-EditMode"
+    },
+    "AquiNoPasoNada.Tests.SecondContractEconomyTests.ApprovedExistingSavesUnlockPatioAndKeepSpongeWithoutReset(2)": {
+      "result": "Passed",
+      "run": "Final-EditMode"
+    },
+    "AquiNoPasoNada.Tests.SecondContractEconomyTests.PreviouslyPaidSecondContractRemainsPaidAndPlayableInThreeLevelPlan": {
+      "result": "Passed",
+      "run": "Final-EditMode"
+    },
+    "AquiNoPasoNada.Tests.SecondContractEconomyTests.SecondPaymentIsPersistentAndCannotBeClaimedAgain(0,850)": {
+      "result": "Passed",
+      "run": "Final-EditMode"
+    },
+    "AquiNoPasoNada.Tests.SecondContractEconomyTests.SecondPaymentIsPersistentAndCannotBeClaimedAgain(1,900)": {
+      "result": "Passed",
+      "run": "Final-EditMode"
+    },
+    "AquiNoPasoNada.Tests.SecondContractEconomyTests.SecondPaymentIsPersistentAndCannotBeClaimedAgain(5,1100)": {
+      "result": "Passed",
+      "run": "Final-EditMode"
+    },
+    "AquiNoPasoNada.Tests.ThirdContractEconomyTests.EarlierPendingBonusesKeepTheirOriginalValueAfterThirdIsRegistered": {
+      "result": "Passed",
+      "run": "Final-EditMode"
+    },
+    "AquiNoPasoNada.Tests.ThirdContractEconomyTests.LegacyTwoCompletedContractsImmediatelyUnlockThirdWithoutLosingPurchases(1)": {
+      "result": "Passed",
+      "run": "Final-EditMode"
+    },
+    "AquiNoPasoNada.Tests.ThirdContractEconomyTests.LegacyTwoCompletedContractsImmediatelyUnlockThirdWithoutLosingPurchases(2)": {
+      "result": "Passed",
+      "run": "Final-EditMode"
+    },
+    "AquiNoPasoNada.Tests.ThirdContractEconomyTests.NewGameLocksThirdUntilSecondCompletedAndKeepsEarlierBonusPrices": {
+      "result": "Passed",
+      "run": "Final-EditMode"
+    },
+    "AquiNoPasoNada.Tests.ThirdContractEconomyTests.ThirdRewardPersistsAndDuplicateExtrasOrReplayNeverPayTwice(0,1600)": {
+      "result": "Passed",
+      "run": "Final-EditMode"
+    },
+    "AquiNoPasoNada.Tests.ThirdContractEconomyTests.ThirdRewardPersistsAndDuplicateExtrasOrReplayNeverPayTwice(1,1700)": {
+      "result": "Passed",
+      "run": "Final-EditMode"
+    },
+    "AquiNoPasoNada.Tests.ThirdContractEconomyTests.ThirdRewardPersistsAndDuplicateExtrasOrReplayNeverPayTwice(5,2100)": {
+      "result": "Passed",
+      "run": "Final-EditMode"
+    },
+    "AquiNoPasoNada.Tests.TitleSceneTests.ContinuationManifestMatchesTheOfficialScene(\"contrato-01\")": {
+      "result": "Passed",
+      "run": "Final-EditMode"
+    },
+    "AquiNoPasoNada.Tests.TitleSceneTests.ContinuationManifestMatchesTheOfficialScene(\"contrato-02\")": {
+      "result": "Passed",
+      "run": "Final-EditMode"
+    },
+    "AquiNoPasoNada.Tests.TitleSceneTests.ContinuationManifestMatchesTheOfficialScene(\"contrato-03\")": {
+      "result": "Passed",
+      "run": "Final-EditMode"
+    },
+    "AquiNoPasoNada.Tests.TitleSceneTests.TitleIsFirstAndHasOnlyPresentationComponents": {
+      "result": "Passed",
+      "run": "Final-EditMode"
+    },
+    "AquiNoPasoNada.Tests.TreeTablewareArtTests.LargerDishesHaveMixedCupStatesDirectionsAndAccuratePerPartHitboxes": {
+      "result": "Passed",
+      "run": "Final-EditMode"
+    },
+    "AquiNoPasoNada.Tests.TreeTablewareArtTests.TreeInstancesReplaceAllArchivedLocationsWithoutOldSphereCanopies(\"Hito3_5_LaPedaDelViernes\")": {
+      "result": "Passed",
+      "run": "Final-EditMode"
+    },
+    "AquiNoPasoNada.Tests.TreeTablewareArtTests.TreeInstancesReplaceAllArchivedLocationsWithoutOldSphereCanopies(\"Hito4B_RevisionQuinta\")": {
+      "result": "Passed",
+      "run": "Final-EditMode"
+    },
+    "AquiNoPasoNada.Tests.TreeTablewareArtTests.TreeInstancesReplaceAllArchivedLocationsWithoutOldSphereCanopies(\"Hito4C_LosXVDeLaDestruccion\")": {
+      "result": "Passed",
+      "run": "Final-EditMode"
+    },
+    "AquiNoPasoNada.Tests.TreeTablewareArtTests.TreeUsesOriginalSharedFbxAndUrpWithGroundPivot": {
+      "result": "Passed",
+      "run": "Final-EditMode"
+    },
+    "AquiNoPasoNada.Tests.UpgradeProgressionTests.CampaignFundsAllBranchesRegardlessOfPurchaseOrder(0,False)": {
+      "result": "Passed",
+      "run": "Final-EditMode"
+    },
+    "AquiNoPasoNada.Tests.UpgradeProgressionTests.CampaignFundsAllBranchesRegardlessOfPurchaseOrder(1,False)": {
+      "result": "Passed",
+      "run": "Final-EditMode"
+    },
+    "AquiNoPasoNada.Tests.UpgradeProgressionTests.CampaignFundsAllBranchesRegardlessOfPurchaseOrder(2,False)": {
+      "result": "Passed",
+      "run": "Final-EditMode"
+    },
+    "AquiNoPasoNada.Tests.UpgradeProgressionTests.CampaignFundsAllBranchesRegardlessOfPurchaseOrder(2,True)": {
+      "result": "Passed",
+      "run": "Final-EditMode"
+    },
+    "AquiNoPasoNada.Tests.UpgradeProgressionTests.EachBranchRequiresEarlierTiersAndPersistsExactlyOnce(Sponge,700)": {
+      "result": "Passed",
+      "run": "Final-EditMode"
+    },
+    "AquiNoPasoNada.Tests.UpgradeProgressionTests.EachBranchRequiresEarlierTiersAndPersistsExactlyOnce(Mop,850)": {
+      "result": "Passed",
+      "run": "Final-EditMode"
+    },
+    "AquiNoPasoNada.Tests.UpgradeProgressionTests.EachBranchRequiresEarlierTiersAndPersistsExactlyOnce(Bag,400)": {
+      "result": "Passed",
+      "run": "Final-EditMode"
+    },
+    "AquiNoPasoNada.Tests.UpgradeProgressionTests.EachBranchRequiresEarlierTiersAndPersistsExactlyOnce(Gloves,450)": {
+      "result": "Passed",
+      "run": "Final-EditMode"
+    },
+    "AquiNoPasoNada.Tests.UpgradeProgressionTests.EachBranchRequiresEarlierTiersAndPersistsExactlyOnce(Detector,400)": {
+      "result": "Passed",
+      "run": "Final-EditMode"
+    },
+    "AquiNoPasoNada.Tests.UpgradeProgressionTests.InsufficientBalanceAndFailedDiskDoNotMutatePurchases": {
+      "result": "Passed",
+      "run": "Final-EditMode"
+    },
+    "AquiNoPasoNada.Tests.UsabilityRevisionTests.BothWhiteBoardsAndTheirFourLegsAreRemovedWithoutRemovingObjectives": {
+      "result": "Passed",
+      "run": "Final-EditMode"
+    },
+    "AquiNoPasoNada.Tests.UsabilityRevisionTests.ChairClearanceUsesActualMeshyColliderInsteadOfOversizedLegacyBox": {
+      "result": "Passed",
+      "run": "Final-EditMode"
+    },
+    "AquiNoPasoNada.Tests.UsabilityRevisionTests.FrictionClipsAreLongNonTonalTexturesWithPreservedCompletionSound(\"Sponge\",13.7f)": {
+      "result": "Passed",
+      "run": "Final-EditMode"
+    },
+    "AquiNoPasoNada.Tests.UsabilityRevisionTests.FrictionClipsAreLongNonTonalTexturesWithPreservedCompletionSound(\"Mop\",15.3f)": {
+      "result": "Passed",
+      "run": "Final-EditMode"
+    },
+    "AquiNoPasoNada.Tests.UsabilityRevisionTests.RouteToADestinationBesideAWallEndsOnItsVisibleSide": {
+      "result": "Passed",
+      "run": "Final-EditMode"
+    },
+    "AquiNoPasoNada.Tests.UsabilityRevisionTests.TerraceAndConcreteMeetWithoutCoplanarOverlap": {
+      "result": "Passed",
+      "run": "Final-EditMode"
+    },
+    "AquiNoPasoNada.Tests.UsabilityRevisionTests.WalkableRouteGoesAroundAWallAndDoesNotDrawAnImpossibleShortcut": {
+      "result": "Passed",
+      "run": "Final-EditMode"
+    },
+    "AquiNoPasoNada.Tests.WetMopResponseTests.WetCarriedCottonHasLessDeflectionDuringWalkingAndYaw": {
+      "result": "Passed",
+      "run": "Final-EditMode"
+    },
+    "AquiNoPasoNada.Tests.WetMopResponseTests.WetCarryParametersDoNotChangeTheApprovedCleaningSimulation": {
+      "result": "Passed",
+      "run": "Final-EditMode"
+    },
+    "AquiNoPasoNada.Tests.WetMopResponseTests.WiderHandleKeepsItsLengthAndTheFerruleFitsAroundIt": {
+      "result": "Passed",
+      "run": "Final-EditMode"
+    },
+    "AquiNoPasoNada.Tests.XvChaosTests.AddedStainTintsPreserveTheApprovedTransparentShader": {
+      "result": "Passed",
+      "run": "Final-EditMode"
+    },
+    "AquiNoPasoNada.Tests.XvChaosTests.DressingCanBeAppliedAgainWithoutDuplicatingOrRewritingScene": {
+      "result": "Passed",
+      "run": "Final-EditMode"
+    },
+    "AquiNoPasoNada.Tests.XvChaosTests.EveryDisorderedChairIsAnActualObjectiveWithAUniqueDestination": {
+      "result": "Passed",
+      "run": "Final-EditMode"
+    },
+    "AquiNoPasoNada.Tests.XvChaosTests.EveryLooseDecorationBelongsToACollectibleAndStaticBatchesHaveNoGhostCopies": {
+      "result": "Passed",
+      "run": "Final-EditMode"
+    },
+    "AquiNoPasoNada.Tests.XvChaosTests.ExtraDebrisBelongsToExistingTrashAndAddsNoCollidersOrObjectives": {
+      "result": "Passed",
+      "run": "Final-EditMode"
+    },
+    "AquiNoPasoNada.Tests.XvChaosTests.FixedGeometryLeavesEveryChairDestinationClear": {
+      "result": "Passed",
+      "run": "Final-EditMode"
+    },
+    "AquiNoPasoNada.Tests.XvFloorTests.ApplyingCorrectionAgainPreservesSceneMeshMetadataAndPhysics": {
+      "result": "Passed",
+      "run": "Final-EditMode"
+    },
+    "AquiNoPasoNada.Tests.XvFloorTests.AreaCheckDetectsThePreviousFullCubeOverlap": {
+      "result": "Passed",
+      "run": "Final-EditMode"
+    },
+    "AquiNoPasoNada.Tests.XvFloorTests.VisibleConcreteDoesNotOverlapHallTilesAndSupportHeightIsUnchanged": {
+      "result": "Passed",
+      "run": "Final-EditMode"
+    },
+    "AquiNoPasoNada.Tests.XvSceneTests.AllTargetsRemainReachableAfterEveryChairIsPutInItsPlace": {
+      "result": "Passed",
+      "run": "Final-EditMode"
+    },
+    "AquiNoPasoNada.Tests.XvSceneTests.ExactTargetsAndBanquetModelsBelongToTheOfficialThirdContract": {
+      "result": "Passed",
+      "run": "Final-EditMode"
+    },
+    "AquiNoPasoNada.Tests.XvSceneTests.FullSizeHallHasSixConnectedZonesAndContinuousExterior": {
+      "result": "Passed",
+      "run": "Final-EditMode"
+    },
+    "AquiNoPasoNada.Tests.XvSceneTests.OpeningGeneratorAgainDoesNotOverwriteExistingSceneOrFurniture": {
+      "result": "Passed",
+      "run": "Final-EditMode"
+    },
+    "AquiNoPasoNada.Tests.CampaignFlowTests.AppSectionsAndLockedSecondContractKeepFreshCampaignAtHome": {
+      "result": "Passed",
+      "run": "Final-PlayMode"
+    },
+    "AquiNoPasoNada.Tests.CampaignFlowTests.CompleteClaimReturnPurchaseAndRepeatUseOfficialMissionWithoutExtraPayment": {
+      "result": "Passed",
+      "run": "Final-PlayMode"
+    },
+    "AquiNoPasoNada.Tests.CampaignFlowTests.NewGameConfirmationCanCancelAndThenResetPersistedProgress": {
+      "result": "Passed",
+      "run": "Final-PlayMode"
+    },
+    "AquiNoPasoNada.Tests.CampaignFlowTests.OptionalPickupsAndPendingRewardSurviveClosingBeforeClaim": {
+      "result": "Passed",
+      "run": "Final-PlayMode"
+    },
+    "AquiNoPasoNada.Tests.CampaignFlowTests.PurchasedMopPersistsAndActuallyRemovesTwentyFivePercentMore": {
+      "result": "Passed",
+      "run": "Retest-PlayMode"
+    },
+    "AquiNoPasoNada.Tests.CampaignFlowTests.PurchasedSpongePersistsWithBalancedSpeedRadiusAndHud": {
+      "result": "Passed",
+      "run": "Retest-PlayMode"
+    },
+    "AquiNoPasoNada.Tests.CampaignFlowTests.ReinforcedSpongeStillRequiresSweepingEverySurfaceStain": {
+      "result": "Passed",
+      "run": "Final-PlayMode"
+    },
+    "AquiNoPasoNada.Tests.CampaignFlowTests.WriteFailureShowsMessageAndDoesNotStartAnUnsavedNewGame": {
+      "result": "Passed",
+      "run": "Final-PlayMode"
+    },
+    "AquiNoPasoNada.Tests.CarnitaCampaignTests.DropKeepsTheWorldSizeAndStackCapacityWhileHeldChairIsLarger": {
+      "result": "Passed",
+      "run": "Final-PlayMode"
+    },
+    "AquiNoPasoNada.Tests.CarnitaCampaignTests.ExistingCampaignEntersPatioAndRestartRestoresGoalsAndApprovedUpgrade": {
+      "result": "Passed",
+      "run": "Final-PlayMode"
+    },
+    "AquiNoPasoNada.Tests.CarnitaCampaignTests.FullPatioUsesInteractorSweepsAndGuidedTransportThenPaysOnceAndRepeats": {
+      "result": "Passed",
+      "run": "Final-PlayMode"
+    },
+    "AquiNoPasoNada.Tests.CarnitaCampaignTests.GroundedChairPresentationAndColliderPersistWithoutChangingCheckpointSignature": {
+      "result": "Passed",
+      "run": "Retest-PlayMode"
+    },
+    "AquiNoPasoNada.Tests.CarnitaCampaignTests.HistoricalPatioRemainsPlayableOutsideCampaignWithoutChangingSavedMoney": {
+      "result": "Passed",
+      "run": "Final-PlayMode"
+    },
+    "AquiNoPasoNada.Tests.CarnitaCampaignTests.MeshyChairsDropAndPlaceWithEWithMatchingMarkersAndSingleCounts": {
+      "result": "Passed",
+      "run": "Final-PlayMode"
+    },
+    "AquiNoPasoNada.Tests.CarnitaCampaignTests.NoExtrasStillCompletesAndPendingBasePaymentSurvivesColdReload": {
+      "result": "Passed",
+      "run": "Final-PlayMode"
+    },
+    "AquiNoPasoNada.Tests.CarnitaCampaignTests.RestartClearsStacksAndFourFurnitureNeverCompletesTheNewObjective": {
+      "result": "Passed",
+      "run": "Final-PlayMode"
+    },
+    "AquiNoPasoNada.Tests.CarnitaCampaignTests.StackGroupsAcceptReverseOrderAndAdvanceFiveNestedSlots": {
+      "result": "Passed",
+      "run": "Final-PlayMode"
+    },
+    "AquiNoPasoNada.Tests.CarnitaCampaignTests.StackIgnoresOnlyItsOwnPlacedChairsAndStillRejectsObjectsAndWalls": {
+      "result": "Passed",
+      "run": "Final-PlayMode"
+    },
+    "AquiNoPasoNada.Tests.CarnitaCampaignTests.TwelveMasksStayBoundedWhileMeasuringLocalBrushCpuCost": {
+      "result": "Passed",
+      "run": "Final-PlayMode"
+    },
+    "AquiNoPasoNada.Tests.CleaningGameplayTests.BottleCanBeCollectedWithSlightMissNearItsVisibleEdge": {
+      "result": "Passed",
+      "run": "Final-PlayMode"
+    },
+    "AquiNoPasoNada.Tests.CleaningGameplayTests.BottleCanOnlyBeCollectedWithBag": {
+      "result": "Passed",
+      "run": "Final-PlayMode"
+    },
+    "AquiNoPasoNada.Tests.CleaningGameplayTests.CrosshairGlyphIsCenteredOnCameraViewport": {
+      "result": "Passed",
+      "run": "Final-PlayMode"
+    },
+    "AquiNoPasoNada.Tests.CleaningGameplayTests.DepletedContactExplainsThatRemainingDirtIsElsewhere": {
+      "result": "Passed",
+      "run": "Final-PlayMode"
+    },
+    "AquiNoPasoNada.Tests.CleaningGameplayTests.DistantStainShowsApproachHintAndCannotBeCleaned": {
+      "result": "Passed",
+      "run": "Final-PlayMode"
+    },
+    "AquiNoPasoNada.Tests.CleaningGameplayTests.HeldClickCleansLocallyAndReleaseStopsProgress": {
+      "result": "Passed",
+      "run": "Final-PlayMode"
+    },
+    "AquiNoPasoNada.Tests.CleaningGameplayTests.MopCleansFloorAndObstacleBlocksCleaning": {
+      "result": "Passed",
+      "run": "Final-PlayMode"
+    },
+    "AquiNoPasoNada.Tests.CleaningGameplayTests.NumberKeysSelectThreeToolsAndUpdateHud": {
+      "result": "Passed",
+      "run": "Final-PlayMode"
+    },
+    "AquiNoPasoNada.Tests.CleaningGameplayTests.WrongToolAndLookingAwayDoNotAdvanceCleaning": {
+      "result": "Passed",
+      "run": "Final-PlayMode"
+    },
+    "AquiNoPasoNada.Tests.ColoniaReviewTests.ReviewColoniaArtHudAndPreviousCheckpoints": {
+      "result": "Skipped",
+      "run": "Final-PlayMode"
+    },
+    "AquiNoPasoNada.Tests.ColoniaReviewTests.BagChainUsesTheMovedVisualPositionAndOneConfirmation": {
+      "result": "Passed",
+      "run": "Final-PlayMode"
+    },
+    "AquiNoPasoNada.Tests.ColoniaReviewTests.MeshyTreeAndVariedDishesPreservePreviousCheckpointsAndPartPickup": {
+      "result": "Skipped",
+      "run": "Final-PlayMode"
+    },
+    "AquiNoPasoNada.Tests.ColoniaReviewTests.RevisedPropsKeepPreviousCheckpointsAndCanBeCollectedAtTheirVisiblePositions": {
+      "result": "Skipped",
+      "run": "Final-PlayMode"
+    },
+    "AquiNoPasoNada.Tests.FurnitureReleaseTests(\"Assets/_Project/Scenes/Hito3_5_LaPeda...\").AimingAtFreeBackrestIsImmediatelyStableWhenOnlyTheCenterLineIsBlocked": {
+      "result": "Passed",
+      "run": "Final-PlayMode"
+    },
+    "AquiNoPasoNada.Tests.FurnitureReleaseTests(\"Assets/_Project/Scenes/Hito3_5_LaPeda...\").AimingNearSilhouetteEdgeDoesNotRequireItsExactCenter": {
+      "result": "Passed",
+      "run": "Final-PlayMode"
+    },
+    "AquiNoPasoNada.Tests.FurnitureReleaseTests(\"Assets/_Project/Scenes/Hito3_5_LaPeda...\").BlueTrailAppearsOnPickupAndHidesOnPauseDropAndPlacement": {
+      "result": "Passed",
+      "run": "Final-PlayMode"
+    },
+    "AquiNoPasoNada.Tests.FurnitureReleaseTests(\"Assets/_Project/Scenes/Hito3_5_LaPeda...\").CrosshairFarFromTheSilhouetteDoesNotPlaceEvenInsideThreeMeters": {
+      "result": "Passed",
+      "run": "Final-PlayMode"
+    },
+    "AquiNoPasoNada.Tests.FurnitureReleaseTests(\"Assets/_Project/Scenes/Hito3_5_LaPeda...\").DestinationTurnsRedAndGreenWithTheActualPlacementDecision": {
+      "result": "Passed",
+      "run": "Final-PlayMode"
+    },
+    "AquiNoPasoNada.Tests.FurnitureReleaseTests(\"Assets/_Project/Scenes/Hito3_5_LaPeda...\").EDropUsesGravityPreservesScaleAndCanBePickedUpWithoutMomentum": {
+      "result": "Passed",
+      "run": "Final-PlayMode"
+    },
+    "AquiNoPasoNada.Tests.FurnitureReleaseTests(\"Assets/_Project/Scenes/Hito3_5_LaPeda...\").EnteringDestinationNeverPlacesUntilEAndMarkerUsesAlwaysDepth": {
+      "result": "Passed",
+      "run": "Final-PlayMode"
+    },
+    "AquiNoPasoNada.Tests.FurnitureReleaseTests(\"Assets/_Project/Scenes/Hito3_5_LaPeda...\").EPlacesFromThreeMetersOnlyAfterAimingAndConfirming": {
+      "result": "Passed",
+      "run": "Final-PlayMode"
+    },
+    "AquiNoPasoNada.Tests.FurnitureReleaseTests(\"Assets/_Project/Scenes/Hito3_5_LaPeda...\").EveryFurnitureObjectiveGetsAWalkableGuidanceRouteFromTheLevelEntrance": {
+      "result": "Passed",
+      "run": "Final-PlayMode"
+    },
+    "AquiNoPasoNada.Tests.FurnitureReleaseTests(\"Assets/_Project/Scenes/Hito3_5_LaPeda...\").FallenBelowSupportRecoversAtReleasePointAndRestartResetsPhysics": {
+      "result": "Passed",
+      "run": "Final-PlayMode"
+    },
+    "AquiNoPasoNada.Tests.FurnitureReleaseTests(\"Assets/_Project/Scenes/Hito3_5_LaPeda...\").IdlePlayerWithActiveFpsHasAStablePlacementHintWithoutMovingTheMouse": {
+      "result": "Passed",
+      "run": "Final-PlayMode"
+    },
+    "AquiNoPasoNada.Tests.FurnitureReleaseTests(\"Assets/_Project/Scenes/Hito3_5_LaPeda...\").NearbyAssistanceNeverPlacesThroughACompleteWall": {
+      "result": "Passed",
+      "run": "Final-PlayMode"
+    },
+    "AquiNoPasoNada.Tests.FurnitureReleaseTests(\"Assets/_Project/Scenes/Hito3_5_LaPeda...\").NearbyCrosshairPlacesFromThreeMetersWithoutIntersectingTheSilhouette": {
+      "result": "Passed",
+      "run": "Final-PlayMode"
+    },
+    "AquiNoPasoNada.Tests.FurnitureReleaseTests(\"Assets/_Project/Scenes/Hito3_5_LaPeda...\").NoFreeDropSpaceKeepsFurnitureHeldWithoutAddingProgress": {
+      "result": "Passed",
+      "run": "Final-PlayMode"
+    },
+    "AquiNoPasoNada.Tests.FurnitureReleaseTests(\"Assets/_Project/Scenes/Hito3_5_LaPeda...\").OutOfRangeOrLookingAwayCannotPlaceAndEDoesNotAdvanceProgress": {
+      "result": "Passed",
+      "run": "Final-PlayMode"
+    },
+    "AquiNoPasoNada.Tests.FurnitureReleaseTests(\"Assets/_Project/Scenes/Hito3_5_LaPeda...\").RemovingAnObstacleUpdatesReadinessWithoutWaitingForThePhysicsStep": {
+      "result": "Passed",
+      "run": "Final-PlayMode"
+    },
+    "AquiNoPasoNada.Tests.FurnitureReleaseTests(\"Assets/_Project/Scenes/Hito3_5_LaPeda...\").SmallObstacleOnTheAimedBackrestAllowsAnotherVisiblePartOfTheDestination": {
+      "result": "Passed",
+      "run": "Final-PlayMode"
+    },
+    "AquiNoPasoNada.Tests.FurnitureReleaseTests(\"Assets/_Project/Scenes/Hito3_5_LaPeda...\").VisibleSilhouetteBehindWallStillRequiresAnUnobstructedDestination": {
+      "result": "Passed",
+      "run": "Final-PlayMode"
+    },
+    "AquiNoPasoNada.Tests.FurnitureReleaseTests(\"Assets/_Project/Scenes/Hito4B_Revisio...\").AimingAtFreeBackrestIsImmediatelyStableWhenOnlyTheCenterLineIsBlocked": {
+      "result": "Passed",
+      "run": "Final-PlayMode"
+    },
+    "AquiNoPasoNada.Tests.FurnitureReleaseTests(\"Assets/_Project/Scenes/Hito4B_Revisio...\").AimingNearSilhouetteEdgeDoesNotRequireItsExactCenter": {
+      "result": "Passed",
+      "run": "Final-PlayMode"
+    },
+    "AquiNoPasoNada.Tests.FurnitureReleaseTests(\"Assets/_Project/Scenes/Hito4B_Revisio...\").BlueTrailAppearsOnPickupAndHidesOnPauseDropAndPlacement": {
+      "result": "Passed",
+      "run": "Final-PlayMode"
+    },
+    "AquiNoPasoNada.Tests.FurnitureReleaseTests(\"Assets/_Project/Scenes/Hito4B_Revisio...\").CrosshairFarFromTheSilhouetteDoesNotPlaceEvenInsideThreeMeters": {
+      "result": "Passed",
+      "run": "Final-PlayMode"
+    },
+    "AquiNoPasoNada.Tests.FurnitureReleaseTests(\"Assets/_Project/Scenes/Hito4B_Revisio...\").DestinationTurnsRedAndGreenWithTheActualPlacementDecision": {
+      "result": "Passed",
+      "run": "Final-PlayMode"
+    },
+    "AquiNoPasoNada.Tests.FurnitureReleaseTests(\"Assets/_Project/Scenes/Hito4B_Revisio...\").EDropUsesGravityPreservesScaleAndCanBePickedUpWithoutMomentum": {
+      "result": "Passed",
+      "run": "Final-PlayMode"
+    },
+    "AquiNoPasoNada.Tests.FurnitureReleaseTests(\"Assets/_Project/Scenes/Hito4B_Revisio...\").EnteringDestinationNeverPlacesUntilEAndMarkerUsesAlwaysDepth": {
+      "result": "Passed",
+      "run": "Final-PlayMode"
+    },
+    "AquiNoPasoNada.Tests.FurnitureReleaseTests(\"Assets/_Project/Scenes/Hito4B_Revisio...\").EPlacesFromThreeMetersOnlyAfterAimingAndConfirming": {
+      "result": "Passed",
+      "run": "Final-PlayMode"
+    },
+    "AquiNoPasoNada.Tests.FurnitureReleaseTests(\"Assets/_Project/Scenes/Hito4B_Revisio...\").EveryFurnitureObjectiveGetsAWalkableGuidanceRouteFromTheLevelEntrance": {
+      "result": "Passed",
+      "run": "Final-PlayMode"
+    },
+    "AquiNoPasoNada.Tests.FurnitureReleaseTests(\"Assets/_Project/Scenes/Hito4B_Revisio...\").FallenBelowSupportRecoversAtReleasePointAndRestartResetsPhysics": {
+      "result": "Passed",
+      "run": "Final-PlayMode"
+    },
+    "AquiNoPasoNada.Tests.FurnitureReleaseTests(\"Assets/_Project/Scenes/Hito4B_Revisio...\").IdlePlayerWithActiveFpsHasAStablePlacementHintWithoutMovingTheMouse": {
+      "result": "Passed",
+      "run": "Final-PlayMode"
+    },
+    "AquiNoPasoNada.Tests.FurnitureReleaseTests(\"Assets/_Project/Scenes/Hito4B_Revisio...\").NearbyAssistanceNeverPlacesThroughACompleteWall": {
+      "result": "Passed",
+      "run": "Final-PlayMode"
+    },
+    "AquiNoPasoNada.Tests.FurnitureReleaseTests(\"Assets/_Project/Scenes/Hito4B_Revisio...\").NearbyCrosshairPlacesFromThreeMetersWithoutIntersectingTheSilhouette": {
+      "result": "Passed",
+      "run": "Final-PlayMode"
+    },
+    "AquiNoPasoNada.Tests.FurnitureReleaseTests(\"Assets/_Project/Scenes/Hito4B_Revisio...\").NoFreeDropSpaceKeepsFurnitureHeldWithoutAddingProgress": {
+      "result": "Passed",
+      "run": "Final-PlayMode"
+    },
+    "AquiNoPasoNada.Tests.FurnitureReleaseTests(\"Assets/_Project/Scenes/Hito4B_Revisio...\").OutOfRangeOrLookingAwayCannotPlaceAndEDoesNotAdvanceProgress": {
+      "result": "Passed",
+      "run": "Final-PlayMode"
+    },
+    "AquiNoPasoNada.Tests.FurnitureReleaseTests(\"Assets/_Project/Scenes/Hito4B_Revisio...\").RemovingAnObstacleUpdatesReadinessWithoutWaitingForThePhysicsStep": {
+      "result": "Passed",
+      "run": "Final-PlayMode"
+    },
+    "AquiNoPasoNada.Tests.FurnitureReleaseTests(\"Assets/_Project/Scenes/Hito4B_Revisio...\").SmallObstacleOnTheAimedBackrestAllowsAnotherVisiblePartOfTheDestination": {
+      "result": "Passed",
+      "run": "Final-PlayMode"
+    },
+    "AquiNoPasoNada.Tests.FurnitureReleaseTests(\"Assets/_Project/Scenes/Hito4B_Revisio...\").VisibleSilhouetteBehindWallStillRequiresAnUnobstructedDestination": {
+      "result": "Passed",
+      "run": "Final-PlayMode"
+    },
+    "AquiNoPasoNada.Tests.FurnitureReleaseTests(\"Assets/_Project/Scenes/Hito4C_LosXVDe...\").AimingAtFreeBackrestIsImmediatelyStableWhenOnlyTheCenterLineIsBlocked": {
+      "result": "Passed",
+      "run": "Final-PlayMode"
+    },
+    "AquiNoPasoNada.Tests.FurnitureReleaseTests(\"Assets/_Project/Scenes/Hito4C_LosXVDe...\").AimingNearSilhouetteEdgeDoesNotRequireItsExactCenter": {
+      "result": "Passed",
+      "run": "Final-PlayMode"
+    },
+    "AquiNoPasoNada.Tests.FurnitureReleaseTests(\"Assets/_Project/Scenes/Hito4C_LosXVDe...\").BlueTrailAppearsOnPickupAndHidesOnPauseDropAndPlacement": {
+      "result": "Passed",
+      "run": "Final-PlayMode"
+    },
+    "AquiNoPasoNada.Tests.FurnitureReleaseTests(\"Assets/_Project/Scenes/Hito4C_LosXVDe...\").CrosshairFarFromTheSilhouetteDoesNotPlaceEvenInsideThreeMeters": {
+      "result": "Passed",
+      "run": "Final-PlayMode"
+    },
+    "AquiNoPasoNada.Tests.FurnitureReleaseTests(\"Assets/_Project/Scenes/Hito4C_LosXVDe...\").DestinationTurnsRedAndGreenWithTheActualPlacementDecision": {
+      "result": "Passed",
+      "run": "Final-PlayMode"
+    },
+    "AquiNoPasoNada.Tests.FurnitureReleaseTests(\"Assets/_Project/Scenes/Hito4C_LosXVDe...\").EDropUsesGravityPreservesScaleAndCanBePickedUpWithoutMomentum": {
+      "result": "Passed",
+      "run": "Final-PlayMode"
+    },
+    "AquiNoPasoNada.Tests.FurnitureReleaseTests(\"Assets/_Project/Scenes/Hito4C_LosXVDe...\").EnteringDestinationNeverPlacesUntilEAndMarkerUsesAlwaysDepth": {
+      "result": "Passed",
+      "run": "Final-PlayMode"
+    },
+    "AquiNoPasoNada.Tests.FurnitureReleaseTests(\"Assets/_Project/Scenes/Hito4C_LosXVDe...\").EPlacesFromThreeMetersOnlyAfterAimingAndConfirming": {
+      "result": "Passed",
+      "run": "Final-PlayMode"
+    },
+    "AquiNoPasoNada.Tests.FurnitureReleaseTests(\"Assets/_Project/Scenes/Hito4C_LosXVDe...\").EveryFurnitureObjectiveGetsAWalkableGuidanceRouteFromTheLevelEntrance": {
+      "result": "Passed",
+      "run": "Final-PlayMode"
+    },
+    "AquiNoPasoNada.Tests.FurnitureReleaseTests(\"Assets/_Project/Scenes/Hito4C_LosXVDe...\").FallenBelowSupportRecoversAtReleasePointAndRestartResetsPhysics": {
+      "result": "Passed",
+      "run": "Final-PlayMode"
+    },
+    "AquiNoPasoNada.Tests.FurnitureReleaseTests(\"Assets/_Project/Scenes/Hito4C_LosXVDe...\").IdlePlayerWithActiveFpsHasAStablePlacementHintWithoutMovingTheMouse": {
+      "result": "Passed",
+      "run": "Final-PlayMode"
+    },
+    "AquiNoPasoNada.Tests.FurnitureReleaseTests(\"Assets/_Project/Scenes/Hito4C_LosXVDe...\").NearbyAssistanceNeverPlacesThroughACompleteWall": {
+      "result": "Passed",
+      "run": "Final-PlayMode"
+    },
+    "AquiNoPasoNada.Tests.FurnitureReleaseTests(\"Assets/_Project/Scenes/Hito4C_LosXVDe...\").NearbyCrosshairPlacesFromThreeMetersWithoutIntersectingTheSilhouette": {
+      "result": "Passed",
+      "run": "Final-PlayMode"
+    },
+    "AquiNoPasoNada.Tests.FurnitureReleaseTests(\"Assets/_Project/Scenes/Hito4C_LosXVDe...\").NoFreeDropSpaceKeepsFurnitureHeldWithoutAddingProgress": {
+      "result": "Passed",
+      "run": "Final-PlayMode"
+    },
+    "AquiNoPasoNada.Tests.FurnitureReleaseTests(\"Assets/_Project/Scenes/Hito4C_LosXVDe...\").OutOfRangeOrLookingAwayCannotPlaceAndEDoesNotAdvanceProgress": {
+      "result": "Passed",
+      "run": "Final-PlayMode"
+    },
+    "AquiNoPasoNada.Tests.FurnitureReleaseTests(\"Assets/_Project/Scenes/Hito4C_LosXVDe...\").RemovingAnObstacleUpdatesReadinessWithoutWaitingForThePhysicsStep": {
+      "result": "Passed",
+      "run": "Final-PlayMode"
+    },
+    "AquiNoPasoNada.Tests.FurnitureReleaseTests(\"Assets/_Project/Scenes/Hito4C_LosXVDe...\").SmallObstacleOnTheAimedBackrestAllowsAnotherVisiblePartOfTheDestination": {
+      "result": "Passed",
+      "run": "Final-PlayMode"
+    },
+    "AquiNoPasoNada.Tests.FurnitureReleaseTests(\"Assets/_Project/Scenes/Hito4C_LosXVDe...\").VisibleSilhouetteBehindWallStillRequiresAnUnobstructedDestination": {
+      "result": "Passed",
+      "run": "Final-PlayMode"
+    },
+    "AquiNoPasoNada.Tests.GameAuditInterfaceTests.ANewCompanyCanReturnFromProfileManagementWithoutResettingOrSaving": {
+      "result": "Passed",
+      "run": "Final-PlayMode"
+    },
+    "AquiNoPasoNada.Tests.GameAuditInterfaceTests.CurrentMissionEntrancesToolsObjectivesAndHelpRenderAtBothResolutions": {
+      "result": "Passed",
+      "run": "Final-PlayMode"
+    },
+    "AquiNoPasoNada.Tests.GameAuditInterfaceTests.EscapeClosesHelpAtHomeAndInPauseWithoutResumingThroughTheDialog": {
+      "result": "Passed",
+      "run": "Final-PlayMode"
+    },
+    "AquiNoPasoNada.Tests.GameAuditInterfaceTests.HomeAndPauseKeepTheirEntireInterfaceInsideEverySupportedAspect": {
+      "result": "Passed",
+      "run": "Final-PlayMode"
+    },
+    "AquiNoPasoNada.Tests.Hito5ACompatibilityTests(\"contrato-01\").LoadCheckpointCreatedBeforeVisualChanges": {
+      "result": "Skipped",
+      "run": "Final-PlayMode"
+    },
+    "AquiNoPasoNada.Tests.Hito5ACompatibilityTests(\"contrato-02\").LoadCheckpointCreatedBeforeVisualChanges": {
+      "result": "Skipped",
+      "run": "Final-PlayMode"
+    },
+    "AquiNoPasoNada.Tests.Hito5ACompatibilityTests(\"contrato-03\").LoadCheckpointCreatedBeforeVisualChanges": {
+      "result": "Skipped",
+      "run": "Final-PlayMode"
+    },
+    "AquiNoPasoNada.Tests.Hito5AVisualTests(\"contrato-01\",16,7,2).BottleScaleHighlightPickupAndPlayerWindowViews": {
+      "result": "Passed",
+      "run": "Final-PlayMode"
+    },
+    "AquiNoPasoNada.Tests.Hito5AVisualTests(\"contrato-02\",28,12,24).BottleScaleHighlightPickupAndPlayerWindowViews": {
+      "result": "Passed",
+      "run": "Final-PlayMode"
+    },
+    "AquiNoPasoNada.Tests.Hito5AVisualTests(\"contrato-03\",143,19,88).BottleScaleHighlightPickupAndPlayerWindowViews": {
+      "result": "Passed",
+      "run": "Final-PlayMode"
+    },
+    "AquiNoPasoNada.Tests.Hito5CSensationTests(\"contrato-01\").CapturePresentationAfterCleanup": {
+      "result": "Passed",
+      "run": "Final-PlayMode"
+    },
+    "AquiNoPasoNada.Tests.Hito5CSensationTests(\"contrato-01\").CompletionDropImpactOptionsAndRestartDoNotReplayEffects": {
+      "result": "Passed",
+      "run": "Final-PlayMode"
+    },
+    "AquiNoPasoNada.Tests.Hito5CSensationTests(\"contrato-01\").CottonPhysicsDrapesOnContactAndFreezesDuringPause": {
+      "result": "Passed",
+      "run": "Final-PlayMode"
+    },
+    "AquiNoPasoNada.Tests.Hito5CSensationTests(\"contrato-01\").GroupedPickupStackAndShadowInTheOfficialScene": {
+      "result": "Passed",
+      "run": "Final-PlayMode"
+    },
+    "AquiNoPasoNada.Tests.Hito5CSensationTests(\"contrato-01\").HandlessToolsKeepOffscreenHandleAndIndependentGrippedShadow": {
+      "result": "Passed",
+      "run": "Final-PlayMode"
+    },
+    "AquiNoPasoNada.Tests.Hito5CSensationTests(\"contrato-01\").IdleMopRemainsClearOfTablesWithoutCleaningThem": {
+      "result": "Passed",
+      "run": "Retest-PlayMode"
+    },
+    "AquiNoPasoNada.Tests.Hito5CSensationTests(\"contrato-01\").LongFrictionSoundsVaryTheirEntryAndDoNotRestartForBriefContactGaps": {
+      "result": "Passed",
+      "run": "Final-PlayMode"
+    },
+    "AquiNoPasoNada.Tests.Hito5CSensationTests(\"contrato-01\").RealContactPauseToolsPickupPlacementAndPartialCheckpoint": {
+      "result": "Passed",
+      "run": "Retest-PlayMode"
+    },
+    "AquiNoPasoNada.Tests.Hito5CSensationTests(\"contrato-01\").UploadedBagPickupSoundReplacesPreviousClipAndRespectsOptionsPauseAndRestore": {
+      "result": "Passed",
+      "run": "Final-PlayMode"
+    },
+    "AquiNoPasoNada.Tests.Hito5CSensationTests(\"contrato-01\").UploadedCompletionSoundPlaysOnceForCleaningAndPlacementAndStaysSilentAfterRestore": {
+      "result": "Passed",
+      "run": "Final-PlayMode"
+    },
+    "AquiNoPasoNada.Tests.Hito5CSensationTests(\"contrato-02\").CapturePresentationAfterCleanup": {
+      "result": "Passed",
+      "run": "Final-PlayMode"
+    },
+    "AquiNoPasoNada.Tests.Hito5CSensationTests(\"contrato-02\").CompletionDropImpactOptionsAndRestartDoNotReplayEffects": {
+      "result": "Passed",
+      "run": "Final-PlayMode"
+    },
+    "AquiNoPasoNada.Tests.Hito5CSensationTests(\"contrato-02\").CottonPhysicsDrapesOnContactAndFreezesDuringPause": {
+      "result": "Passed",
+      "run": "Final-PlayMode"
+    },
+    "AquiNoPasoNada.Tests.Hito5CSensationTests(\"contrato-02\").GroupedPickupStackAndShadowInTheOfficialScene": {
+      "result": "Passed",
+      "run": "Final-PlayMode"
+    },
+    "AquiNoPasoNada.Tests.Hito5CSensationTests(\"contrato-02\").HandlessToolsKeepOffscreenHandleAndIndependentGrippedShadow": {
+      "result": "Passed",
+      "run": "Final-PlayMode"
+    },
+    "AquiNoPasoNada.Tests.Hito5CSensationTests(\"contrato-02\").IdleMopRemainsClearOfTablesWithoutCleaningThem": {
+      "result": "Passed",
+      "run": "Retest-PlayMode"
+    },
+    "AquiNoPasoNada.Tests.Hito5CSensationTests(\"contrato-02\").LongFrictionSoundsVaryTheirEntryAndDoNotRestartForBriefContactGaps": {
+      "result": "Passed",
+      "run": "Final-PlayMode"
+    },
+    "AquiNoPasoNada.Tests.Hito5CSensationTests(\"contrato-02\").RealContactPauseToolsPickupPlacementAndPartialCheckpoint": {
+      "result": "Passed",
+      "run": "Retest-PlayMode"
+    },
+    "AquiNoPasoNada.Tests.Hito5CSensationTests(\"contrato-02\").UploadedBagPickupSoundReplacesPreviousClipAndRespectsOptionsPauseAndRestore": {
+      "result": "Passed",
+      "run": "Final-PlayMode"
+    },
+    "AquiNoPasoNada.Tests.Hito5CSensationTests(\"contrato-02\").UploadedCompletionSoundPlaysOnceForCleaningAndPlacementAndStaysSilentAfterRestore": {
+      "result": "Passed",
+      "run": "Final-PlayMode"
+    },
+    "AquiNoPasoNada.Tests.Hito5CSensationTests(\"contrato-03\").CapturePresentationAfterCleanup": {
+      "result": "Passed",
+      "run": "Final-PlayMode"
+    },
+    "AquiNoPasoNada.Tests.Hito5CSensationTests(\"contrato-03\").CompletionDropImpactOptionsAndRestartDoNotReplayEffects": {
+      "result": "Passed",
+      "run": "Final-PlayMode"
+    },
+    "AquiNoPasoNada.Tests.Hito5CSensationTests(\"contrato-03\").CottonPhysicsDrapesOnContactAndFreezesDuringPause": {
+      "result": "Passed",
+      "run": "Final-PlayMode"
+    },
+    "AquiNoPasoNada.Tests.Hito5CSensationTests(\"contrato-03\").GroupedPickupStackAndShadowInTheOfficialScene": {
+      "result": "Passed",
+      "run": "Final-PlayMode"
+    },
+    "AquiNoPasoNada.Tests.Hito5CSensationTests(\"contrato-03\").HandlessToolsKeepOffscreenHandleAndIndependentGrippedShadow": {
+      "result": "Passed",
+      "run": "Final-PlayMode"
+    },
+    "AquiNoPasoNada.Tests.Hito5CSensationTests(\"contrato-03\").IdleMopRemainsClearOfTablesWithoutCleaningThem": {
+      "result": "Passed",
+      "run": "Retest-PlayMode"
+    },
+    "AquiNoPasoNada.Tests.Hito5CSensationTests(\"contrato-03\").LongFrictionSoundsVaryTheirEntryAndDoNotRestartForBriefContactGaps": {
+      "result": "Passed",
+      "run": "Final-PlayMode"
+    },
+    "AquiNoPasoNada.Tests.Hito5CSensationTests(\"contrato-03\").RealContactPauseToolsPickupPlacementAndPartialCheckpoint": {
+      "result": "Passed",
+      "run": "Retest-PlayMode"
+    },
+    "AquiNoPasoNada.Tests.Hito5CSensationTests(\"contrato-03\").UploadedBagPickupSoundReplacesPreviousClipAndRespectsOptionsPauseAndRestore": {
+      "result": "Passed",
+      "run": "Final-PlayMode"
+    },
+    "AquiNoPasoNada.Tests.Hito5CSensationTests(\"contrato-03\").UploadedCompletionSoundPlaysOnceForCleaningAndPlacementAndStaysSilentAfterRestore": {
+      "result": "Passed",
+      "run": "Final-PlayMode"
+    },
+    "AquiNoPasoNada.Tests.LataMeshyPlayTests.InspectLabelSides": {
+      "result": "Passed",
+      "run": "Final-PlayMode"
+    },
+    "AquiNoPasoNada.Tests.LataMeshyPlayTests.QuintaThenOtherContractsKeepCansPickupHighlightAndSavedAbsence": {
+      "result": "Passed",
+      "run": "Final-PlayMode"
+    },
+    "AquiNoPasoNada.Tests.MissionCheckpointTests(\"contrato-01\").CarriedFurnitureAndPartialStackRestoreWithoutDoubleCounting": {
+      "result": "Passed",
+      "run": "Final-PlayMode"
+    },
+    "AquiNoPasoNada.Tests.MissionCheckpointTests(\"contrato-01\").ExactWorldSurvivesUnloadIncludingPartialMasksExtrasAndDroppedFurniture": {
+      "result": "Passed",
+      "run": "Final-PlayMode"
+    },
+    "AquiNoPasoNada.Tests.MissionCheckpointTests(\"contrato-01\").IncompatibleCheckpointDoesNotTouchWorldOrCollectedObjects": {
+      "result": "Passed",
+      "run": "Final-PlayMode"
+    },
+    "AquiNoPasoNada.Tests.MissionCheckpointTests(\"contrato-02\").CarriedFurnitureAndPartialStackRestoreWithoutDoubleCounting": {
+      "result": "Passed",
+      "run": "Final-PlayMode"
+    },
+    "AquiNoPasoNada.Tests.MissionCheckpointTests(\"contrato-02\").ExactWorldSurvivesUnloadIncludingPartialMasksExtrasAndDroppedFurniture": {
+      "result": "Passed",
+      "run": "Final-PlayMode"
+    },
+    "AquiNoPasoNada.Tests.MissionCheckpointTests(\"contrato-02\").IncompatibleCheckpointDoesNotTouchWorldOrCollectedObjects": {
+      "result": "Passed",
+      "run": "Final-PlayMode"
+    },
+    "AquiNoPasoNada.Tests.MissionCheckpointTests(\"contrato-03\").CarriedFurnitureAndPartialStackRestoreWithoutDoubleCounting": {
+      "result": "Passed",
+      "run": "Final-PlayMode"
+    },
+    "AquiNoPasoNada.Tests.MissionCheckpointTests(\"contrato-03\").ExactWorldSurvivesUnloadIncludingPartialMasksExtrasAndDroppedFurniture": {
+      "result": "Passed",
+      "run": "Final-PlayMode"
+    },
+    "AquiNoPasoNada.Tests.MissionCheckpointTests(\"contrato-03\").IncompatibleCheckpointDoesNotTouchWorldOrCollectedObjects": {
+      "result": "Passed",
+      "run": "Final-PlayMode"
+    },
+    "AquiNoPasoNada.Tests.MissionGameplayTests(\"Assets/_Project/Scenes/Hito3_5_LaPeda...\").CarryingBlocksSecondChairToolsTrashAndSprint": {
+      "result": "Passed",
+      "run": "Final-PlayMode"
+    },
+    "AquiNoPasoNada.Tests.MissionGameplayTests(\"Assets/_Project/Scenes/Hito3_5_LaPeda...\").ChairPlacesOnlyAfterEAtItsOwnClearDestination": {
+      "result": "Passed",
+      "run": "Final-PlayMode"
+    },
+    "AquiNoPasoNada.Tests.MissionGameplayTests(\"Assets/_Project/Scenes/Hito3_5_LaPeda...\").ECanPickUpAndDropWithoutImmediatelyPickingAgain": {
+      "result": "Passed",
+      "run": "Final-PlayMode"
+    },
+    "AquiNoPasoNada.Tests.MissionGameplayTests(\"Assets/_Project/Scenes/Hito3_5_LaPeda...\").LastRequiredObjectiveCompletesOnceShowsResultsAndSafeHome": {
+      "result": "Passed",
+      "run": "Final-PlayMode"
+    },
+    "AquiNoPasoNada.Tests.MissionGameplayTests(\"Assets/_Project/Scenes/Hito3_5_LaPeda...\").OccupiedDestinationAndWallPreventPlacement": {
+      "result": "Passed",
+      "run": "Final-PlayMode"
+    },
+    "AquiNoPasoNada.Tests.MissionGameplayTests(\"Assets/_Project/Scenes/Hito3_5_LaPeda...\").RestartDuringCarryRestoresAllObjectives": {
+      "result": "Passed",
+      "run": "Final-PlayMode"
+    },
+    "AquiNoPasoNada.Tests.MissionGameplayTests(\"Assets/_Project/Scenes/Hito3_5_LaPeda...\").ShiftDoesNotIncreaseMovementSpeedWhileCarrying": {
+      "result": "Passed",
+      "run": "Final-PlayMode"
+    },
+    "AquiNoPasoNada.Tests.MissionGameplayTests(\"Assets/_Project/Scenes/Hito3_5_LaPeda...\").TabTutorialAndClientMessagesAreAvailableWithoutModalInterruptions": {
+      "result": "Passed",
+      "run": "Final-PlayMode"
+    },
+    "AquiNoPasoNada.Tests.MissionGameplayTests(\"Assets/_Project/Scenes/Hito3_LaPedaDe...\").CarryingBlocksSecondChairToolsTrashAndSprint": {
+      "result": "Passed",
+      "run": "Final-PlayMode"
+    },
+    "AquiNoPasoNada.Tests.MissionGameplayTests(\"Assets/_Project/Scenes/Hito3_LaPedaDe...\").ChairPlacesOnlyAfterEAtItsOwnClearDestination": {
+      "result": "Passed",
+      "run": "Final-PlayMode"
+    },
+    "AquiNoPasoNada.Tests.MissionGameplayTests(\"Assets/_Project/Scenes/Hito3_LaPedaDe...\").ECanPickUpAndDropWithoutImmediatelyPickingAgain": {
+      "result": "Passed",
+      "run": "Final-PlayMode"
+    },
+    "AquiNoPasoNada.Tests.MissionGameplayTests(\"Assets/_Project/Scenes/Hito3_LaPedaDe...\").LastRequiredObjectiveCompletesOnceShowsResultsAndSafeHome": {
+      "result": "Passed",
+      "run": "Final-PlayMode"
+    },
+    "AquiNoPasoNada.Tests.MissionGameplayTests(\"Assets/_Project/Scenes/Hito3_LaPedaDe...\").OccupiedDestinationAndWallPreventPlacement": {
+      "result": "Passed",
+      "run": "Final-PlayMode"
+    },
+    "AquiNoPasoNada.Tests.MissionGameplayTests(\"Assets/_Project/Scenes/Hito3_LaPedaDe...\").RestartDuringCarryRestoresAllObjectives": {
+      "result": "Passed",
+      "run": "Final-PlayMode"
+    },
+    "AquiNoPasoNada.Tests.MissionGameplayTests(\"Assets/_Project/Scenes/Hito3_LaPedaDe...\").ShiftDoesNotIncreaseMovementSpeedWhileCarrying": {
+      "result": "Passed",
+      "run": "Final-PlayMode"
+    },
+    "AquiNoPasoNada.Tests.MissionGameplayTests(\"Assets/_Project/Scenes/Hito3_LaPedaDe...\").TabTutorialAndClientMessagesAreAvailableWithoutModalInterruptions": {
+      "result": "Passed",
+      "run": "Final-PlayMode"
+    },
+    "AquiNoPasoNada.Tests.MissionPauseTests(\"contrato-01\").AutosaveUsesGameTimeAndBackgroundWriteAndRestoresAnotherContract": {
+      "result": "Passed",
+      "run": "Final-PlayMode"
+    },
+    "AquiNoPasoNada.Tests.MissionPauseTests(\"contrato-01\").CarriedFurnitureSurvivesPauseAndRestartRequiresConfirmation": {
+      "result": "Passed",
+      "run": "Final-PlayMode"
+    },
+    "AquiNoPasoNada.Tests.MissionPauseTests(\"contrato-01\").ConfirmedRestartResetsWorldButRetainsCompanyAndOldProfileCheckpoints": {
+      "result": "Passed",
+      "run": "Final-PlayMode"
+    },
+    "AquiNoPasoNada.Tests.MissionPauseTests(\"contrato-01\").EscapeFreezesPhysicsToolsAndDetectorAndDoesNotDuplicateMenus": {
+      "result": "Passed",
+      "run": "Final-PlayMode"
+    },
+    "AquiNoPasoNada.Tests.MissionPauseTests(\"contrato-01\").FailedSavePreventsSwitchAndQuitAndRetryPreservesCompany": {
+      "result": "Passed",
+      "run": "Final-PlayMode"
+    },
+    "AquiNoPasoNada.Tests.MissionPauseTests(\"contrato-01\").FiveBranchesApplyImmediatelyAndCleaningRemainsLocalized": {
+      "result": "Passed",
+      "run": "Final-PlayMode"
+    },
+    "AquiNoPasoNada.Tests.MissionPauseTests(\"contrato-01\").FutureCheckpointIsProtectedAndExplicitBackupRecoveryCanSaveAgain": {
+      "result": "Passed",
+      "run": "Final-PlayMode"
+    },
+    "AquiNoPasoNada.Tests.MissionPauseTests(\"contrato-01\").OptionsPersistAndSavingHomeKeepsTheCheckpoint": {
+      "result": "Passed",
+      "run": "Final-PlayMode"
+    },
+    "AquiNoPasoNada.Tests.MissionPauseTests(\"contrato-01\").ShopOnlyChargesAfterConfirmationAndAppliesTheUpgradeInPlace": {
+      "result": "Passed",
+      "run": "Final-PlayMode"
+    },
+    "AquiNoPasoNada.Tests.MissionPauseTests(\"contrato-01\").TrashChainRespectsWallsGroupsAndMaximum": {
+      "result": "Passed",
+      "run": "Final-PlayMode"
+    },
+    "AquiNoPasoNada.Tests.MissionPauseTests(\"contrato-02\").AutosaveUsesGameTimeAndBackgroundWriteAndRestoresAnotherContract": {
+      "result": "Passed",
+      "run": "Final-PlayMode"
+    },
+    "AquiNoPasoNada.Tests.MissionPauseTests(\"contrato-02\").CarriedFurnitureSurvivesPauseAndRestartRequiresConfirmation": {
+      "result": "Passed",
+      "run": "Final-PlayMode"
+    },
+    "AquiNoPasoNada.Tests.MissionPauseTests(\"contrato-02\").ConfirmedRestartResetsWorldButRetainsCompanyAndOldProfileCheckpoints": {
+      "result": "Passed",
+      "run": "Final-PlayMode"
+    },
+    "AquiNoPasoNada.Tests.MissionPauseTests(\"contrato-02\").EscapeFreezesPhysicsToolsAndDetectorAndDoesNotDuplicateMenus": {
+      "result": "Passed",
+      "run": "Final-PlayMode"
+    },
+    "AquiNoPasoNada.Tests.MissionPauseTests(\"contrato-02\").FailedSavePreventsSwitchAndQuitAndRetryPreservesCompany": {
+      "result": "Passed",
+      "run": "Final-PlayMode"
+    },
+    "AquiNoPasoNada.Tests.MissionPauseTests(\"contrato-02\").FiveBranchesApplyImmediatelyAndCleaningRemainsLocalized": {
+      "result": "Passed",
+      "run": "Final-PlayMode"
+    },
+    "AquiNoPasoNada.Tests.MissionPauseTests(\"contrato-02\").FutureCheckpointIsProtectedAndExplicitBackupRecoveryCanSaveAgain": {
+      "result": "Passed",
+      "run": "Final-PlayMode"
+    },
+    "AquiNoPasoNada.Tests.MissionPauseTests(\"contrato-02\").OptionsPersistAndSavingHomeKeepsTheCheckpoint": {
+      "result": "Passed",
+      "run": "Final-PlayMode"
+    },
+    "AquiNoPasoNada.Tests.MissionPauseTests(\"contrato-02\").ShopOnlyChargesAfterConfirmationAndAppliesTheUpgradeInPlace": {
+      "result": "Passed",
+      "run": "Final-PlayMode"
+    },
+    "AquiNoPasoNada.Tests.MissionPauseTests(\"contrato-02\").TrashChainRespectsWallsGroupsAndMaximum": {
+      "result": "Passed",
+      "run": "Final-PlayMode"
+    },
+    "AquiNoPasoNada.Tests.MissionPauseTests(\"contrato-03\").AutosaveUsesGameTimeAndBackgroundWriteAndRestoresAnotherContract": {
+      "result": "Passed",
+      "run": "Final-PlayMode"
+    },
+    "AquiNoPasoNada.Tests.MissionPauseTests(\"contrato-03\").CarriedFurnitureSurvivesPauseAndRestartRequiresConfirmation": {
+      "result": "Passed",
+      "run": "Final-PlayMode"
+    },
+    "AquiNoPasoNada.Tests.MissionPauseTests(\"contrato-03\").ConfirmedRestartResetsWorldButRetainsCompanyAndOldProfileCheckpoints": {
+      "result": "Passed",
+      "run": "Final-PlayMode"
+    },
+    "AquiNoPasoNada.Tests.MissionPauseTests(\"contrato-03\").EscapeFreezesPhysicsToolsAndDetectorAndDoesNotDuplicateMenus": {
+      "result": "Passed",
+      "run": "Final-PlayMode"
+    },
+    "AquiNoPasoNada.Tests.MissionPauseTests(\"contrato-03\").FailedSavePreventsSwitchAndQuitAndRetryPreservesCompany": {
+      "result": "Passed",
+      "run": "Final-PlayMode"
+    },
+    "AquiNoPasoNada.Tests.MissionPauseTests(\"contrato-03\").FiveBranchesApplyImmediatelyAndCleaningRemainsLocalized": {
+      "result": "Passed",
+      "run": "Final-PlayMode"
+    },
+    "AquiNoPasoNada.Tests.MissionPauseTests(\"contrato-03\").FutureCheckpointIsProtectedAndExplicitBackupRecoveryCanSaveAgain": {
+      "result": "Passed",
+      "run": "Final-PlayMode"
+    },
+    "AquiNoPasoNada.Tests.MissionPauseTests(\"contrato-03\").OptionsPersistAndSavingHomeKeepsTheCheckpoint": {
+      "result": "Passed",
+      "run": "Final-PlayMode"
+    },
+    "AquiNoPasoNada.Tests.MissionPauseTests(\"contrato-03\").ShopOnlyChargesAfterConfirmationAndAppliesTheUpgradeInPlace": {
+      "result": "Passed",
+      "run": "Final-PlayMode"
+    },
+    "AquiNoPasoNada.Tests.MissionPauseTests(\"contrato-03\").TrashChainRespectsWallsGroupsAndMaximum": {
+      "result": "Passed",
+      "run": "Final-PlayMode"
+    },
+    "AquiNoPasoNada.Tests.ObjectiveHighlightPlayTests.CompletedTargetsDisappearImmediatelyAndPartialStainsKeepTheirMask": {
+      "result": "Passed",
+      "run": "Final-PlayMode"
+    },
+    "AquiNoPasoNada.Tests.ObjectiveHighlightPlayTests.DurationCooldownAndBlockedControlsAreEnforced": {
+      "result": "Passed",
+      "run": "Final-PlayMode"
+    },
+    "AquiNoPasoNada.Tests.ObjectiveHighlightPlayTests.FewRemainingHudAndCompletionStillUseActualMissionState": {
+      "result": "Passed",
+      "run": "Final-PlayMode"
+    },
+    "AquiNoPasoNada.Tests.ObjectiveHighlightPlayTests.RWorksInEveryContractWithoutDecorationsOrSaveChanges": {
+      "result": "Passed",
+      "run": "Final-PlayMode"
+    },
+    "AquiNoPasoNada.Tests.PlayerMobilityTests.CarryingAllowsJumpAndCrouchAndKeepsOtherRestrictions": {
+      "result": "Passed",
+      "run": "Final-PlayMode"
+    },
+    "AquiNoPasoNada.Tests.PlayerMobilityTests.CeilingStopsJumpAndPlayerLands": {
+      "result": "Passed",
+      "run": "Final-PlayMode"
+    },
+    "AquiNoPasoNada.Tests.PlayerMobilityTests.CrouchLimitsSpeedEvenWithShift": {
+      "result": "Passed",
+      "run": "Final-PlayMode"
+    },
+    "AquiNoPasoNada.Tests.PlayerMobilityTests.CrouchLowersBodyAndCameraWithoutMovingFeetThenRestores": {
+      "result": "Passed",
+      "run": "Final-PlayMode"
+    },
+    "AquiNoPasoNada.Tests.PlayerMobilityTests.JumpReachesExpectedHeightAndHoldingDoesNotRepeat": {
+      "result": "Passed",
+      "run": "Final-PlayMode"
+    },
+    "AquiNoPasoNada.Tests.PlayerMobilityTests.MissionCleaningUsesDoubleSpeedAndStillRequiresCorrectTool": {
+      "result": "Passed",
+      "run": "Final-PlayMode"
+    },
+    "AquiNoPasoNada.Tests.PlayerMobilityTests.ReleasedCaptureAndCompletedMissionBlockJumpAndCrouch": {
+      "result": "Passed",
+      "run": "Final-PlayMode"
+    },
+    "AquiNoPasoNada.Tests.PlayerMobilityTests.SecondPressInAirCannotDoubleJump": {
+      "result": "Passed",
+      "run": "Final-PlayMode"
+    },
+    "AquiNoPasoNada.Tests.PlayerMobilityTests.StandingIsBlockedUntilPlayerLeavesLowCeiling": {
+      "result": "Passed",
+      "run": "Final-PlayMode"
+    },
+    "AquiNoPasoNada.Tests.PlayerShadowTests.BodyOnlyCastsShadowsAndNeverAddsPhysicsOrCameraObstructions": {
+      "result": "Passed",
+      "run": "Final-PlayMode"
+    },
+    "AquiNoPasoNada.Tests.PlayerShadowTests.CrouchKeepsFeetGroundedAndHeadMatchesCapsuleWithoutFollowingCameraPitch": {
+      "result": "Passed",
+      "run": "Final-PlayMode"
+    },
+    "AquiNoPasoNada.Tests.PlayerShadowTests.OfficialFirstContractAlsoGetsOneShadowAndOldBodyIsDestroyedOnSceneChange": {
+      "result": "Passed",
+      "run": "Final-PlayMode"
+    },
+    "AquiNoPasoNada.Tests.PlayerShadowTests.WalkingMovesTheLegsAndJumpLiftsTheWholeShadowBody": {
+      "result": "Passed",
+      "run": "Final-PlayMode"
+    },
+    "AquiNoPasoNada.Tests.PrototypeGameplayTests.ECollectsBottleOnceAndUpdatesHud": {
+      "result": "Passed",
+      "run": "Final-PlayMode"
+    },
+    "AquiNoPasoNada.Tests.PrototypeGameplayTests.EscapeBlocksMovementAndInteractionUntilClick": {
+      "result": "Skipped",
+      "run": "Final-PlayMode"
+    },
+    "AquiNoPasoNada.Tests.PrototypeGameplayTests.InteractionRejectsDistanceAndObstacles": {
+      "result": "Passed",
+      "run": "Final-PlayMode"
+    },
+    "AquiNoPasoNada.Tests.PrototypeGameplayTests.KeyboardMovementCollidesWithTableAndStaysOnFloor": {
+      "result": "Passed",
+      "run": "Final-PlayMode"
+    },
+    "AquiNoPasoNada.Tests.PrototypeGameplayTests.MouseRotatesCameraAndClampsPitch": {
+      "result": "Passed",
+      "run": "Final-PlayMode"
+    },
+    "AquiNoPasoNada.Tests.RevisionCleaningTests.AllSevenStainsCanBeCleanedBySweepingFromClearStandingPositions": {
+      "result": "Passed",
+      "run": "Final-PlayMode"
+    },
+    "AquiNoPasoNada.Tests.RevisionCleaningTests.EveryRepositionedTrashCanBeCollectedThroughTheInteractor": {
+      "result": "Passed",
+      "run": "Final-PlayMode"
+    },
+    "AquiNoPasoNada.Tests.SinRastroDesignTests(1280,720).EscapeSharesDesignAndContractSwitchRestoresWorld": {
+      "result": "Passed",
+      "run": "Final-PlayMode"
+    },
+    "AquiNoPasoNada.Tests.SinRastroDesignTests(1280,720).HomeContractsShopAndPurchaseUseReadableRealData": {
+      "result": "Passed",
+      "run": "Final-PlayMode"
+    },
+    "AquiNoPasoNada.Tests.SinRastroDesignTests(1280,720).InsufficientFundsRemainBrowsableAndCannotCharge": {
+      "result": "Passed",
+      "run": "Final-PlayMode"
+    },
+    "AquiNoPasoNada.Tests.SinRastroDesignTests(1920,1080).EscapeSharesDesignAndContractSwitchRestoresWorld": {
+      "result": "Passed",
+      "run": "Final-PlayMode"
+    },
+    "AquiNoPasoNada.Tests.SinRastroDesignTests(1920,1080).HomeContractsShopAndPurchaseUseReadableRealData": {
+      "result": "Passed",
+      "run": "Final-PlayMode"
+    },
+    "AquiNoPasoNada.Tests.SinRastroDesignTests(1920,1080).InsufficientFundsRemainBrowsableAndCannotCharge": {
+      "result": "Passed",
+      "run": "Final-PlayMode"
+    },
+    "AquiNoPasoNada.Tests.TitleScreenTests.ExistingCompanyAndPaymentHistoryStayUnchanged": {
+      "result": "Passed",
+      "run": "Final-PlayMode"
+    },
+    "AquiNoPasoNada.Tests.TitleScreenTests.ExitUsesSafeEditorHookAndRestoresCursor": {
+      "result": "Passed",
+      "run": "Final-PlayMode"
+    },
+    "AquiNoPasoNada.Tests.TitleScreenTests.FreshInstallMouseOptionsAndPlay": {
+      "result": "Passed",
+      "run": "Final-PlayMode"
+    },
+    "AquiNoPasoNada.Tests.TitleScreenTests.InvalidAndFutureCheckpointsAreNotOfferedOrRewritten": {
+      "result": "Passed",
+      "run": "Final-PlayMode"
+    },
+    "AquiNoPasoNada.Tests.TitleScreenTests.MultiplePendingMissionsLeadToSinRastroWithoutChoosingOrWriting": {
+      "result": "Passed",
+      "run": "Final-PlayMode"
+    },
+    "AquiNoPasoNada.Tests.TitleScreenTests.OneCheckpointContinuesDirectlyWithoutDuplicatePayments": {
+      "result": "Passed",
+      "run": "Final-PlayMode"
+    },
+    "AquiNoPasoNada.Tests.TitleScreenTests.OptionsPersistAcrossNewSessionAndAudioHonorsBothChannels": {
+      "result": "Passed",
+      "run": "Final-PlayMode"
+    },
+    "AquiNoPasoNada.Tests.TitleScreenTests.VisualsAndButtonBoundsAt7201080AndOtherAspects": {
+      "result": "Passed",
+      "run": "Final-PlayMode"
+    },
+    "AquiNoPasoNada.Tests.XvCampaignTests.ApprovedFpsWalksFromParkingIntoTheHallAndClimbsStageRampWithoutJumping": {
+      "result": "Passed",
+      "run": "Final-PlayMode"
+    },
+    "AquiNoPasoNada.Tests.XvCampaignTests.BaseRewardSurvivesReturnAndReloadAndReplayCannotAddAnyMoney": {
+      "result": "Passed",
+      "run": "Final-PlayMode"
+    },
+    "AquiNoPasoNada.Tests.XvCampaignTests.CancelAndRestartRestoreAllChairsMasksExtrasAndAllCounters": {
+      "result": "Passed",
+      "run": "Final-PlayMode"
+    },
+    "AquiNoPasoNada.Tests.XvCampaignTests.FullContractUsesEveryTargetLocalizedBrushAndReturnsToCompletedCampaign": {
+      "result": "Passed",
+      "run": "Final-PlayMode"
+    },
+    "AquiNoPasoNada.Tests.XvCampaignTests.NineteenMasksReuseTexturesAndKeepPurchasedToolMultipliers": {
+      "result": "Passed",
+      "run": "Final-PlayMode"
+    }
+  }
+}

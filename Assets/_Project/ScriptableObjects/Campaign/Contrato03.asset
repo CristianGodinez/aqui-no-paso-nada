@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ec7aafdd3f8335b4ea69ae532065040d, type: 3}
+  m_Name: Contrato03
+  m_EditorClassIdentifier: AquiNoPasoNada.Runtime::AquiNoPasoNada.Campaign.ContractDefinition
+  identifier: contrato-03
+  title: "Los XV de la destrucci\xF3n"
+  client: Marisol
+  description: 'Una fiesta fuera de control: 143 grupos de residuos y vajilla usada, 19 manchas y 88 sillas por acomodar. Todo el desorden se recoge, se limpia o se devuelve a su lugar.'
+  baseReward: 1600
+  bonusReward: 100
+  scenePath: Assets/_Project/Scenes/Hito4C_LosXVDeLaDestruccion.unity
+  initiallyUnlocked: 0
+  prerequisite: contrato-02
+  maximumBonuses: 5
+  bonusIdentifiers:
+  - tiara
+  - zapato
+  - usb-fotografo
+  - microfono
+  - ramo

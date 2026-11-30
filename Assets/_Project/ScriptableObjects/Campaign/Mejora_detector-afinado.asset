@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 137a99b8b59be0d419ca18ee7ad89f4e, type: 3}
+  m_Name: Mejora_detector-afinado
+  m_EditorClassIdentifier: AquiNoPasoNada.Runtime::AquiNoPasoNada.Campaign.UpgradeDefinition
+  identifier: detector-afinado
+  title: Detector afinado
+  tool: 0
+  price: 100
+  speedMultiplier: 1
+  radiusMultiplier: 1
+  prerequisite: 
+  branch: 4
+  level: 1
+  previousUpgrade: 
+  description: "Ojo de halc\xF3n \xB7 M\xE1s tiempo para encontrar el desorden."
+  effects:
+    pickupRange: 2.5
+    pickupCount: 1
+    chainRadius: 0.8
+    placementRange: 3
+    aimScreenMargin: 0.12
+    carrySpeed: 1
+    highlightDuration: 4
+    highlightCooldown: 8
+    highlightDistance: 70

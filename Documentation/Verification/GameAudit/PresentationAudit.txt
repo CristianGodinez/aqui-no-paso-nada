@@ -1,0 +1,48 @@
+Silla de plástico 1 · (-8.700, 0.012, -3.700) · holgura 0.0010..0.0010
+Silueta silla 1 · (-5.500, 0.012, -2.350) · holgura 0.0010..0.0010
+Silla Meshy 10 · (-8.100, 0.012, -4.800) · holgura 0.0010..0.0120
+Silueta silla 10 · (-10.250, 0.012, -1.300) · holgura 0.0010..0.0120
+Silla Meshy 23 · (-2.000, 0.011, -8.800) · holgura 0.0000..0.0000
+Silueta silla 23 · (-8.950, 0.012, 3.600) · holgura 0.0010..0.0010
+Silla de plástico 3 · (8.500, 0.001, -4.600) · holgura 0.0010..0.0010
+Silueta silla 3 · (-7.800, 0.012, 5.400) · holgura 0.0010..0.0010
+Silla Meshy 05 · (-4.500, 0.012, -2.900) · holgura 0.0010..0.0010
+Silueta silla 5 · (-10.250, 0.012, -2.650) · holgura 0.0010..0.0120
+Silla de plástico 4 · (-8.700, 0.011, -6.000) · holgura 0.0000..0.0000
+Silueta silla 4 · (-5.900, 0.012, 5.400) · holgura 0.0010..0.0010
+Silla Meshy 12 · (-2.000, 0.012, -4.800) · holgura 0.0010..0.0120
+Silueta silla 12 · (-10.250, 0.012, -1.300) · holgura 0.0010..0.0120
+Silla Meshy 18 · (3.800, 0.023, -8.700) · holgura 0.0010..0.0010
+Silueta silla 18 · (-10.250, 0.012, 2.350) · holgura 0.0010..0.0120
+Silla Meshy 22 · (4.100, 0.001, 4.600) · holgura 0.0010..0.0010
+Silueta silla 22 · (-8.950, 0.012, 3.600) · holgura 0.0010..0.0010
+Silla Meshy 20 · (1.000, 0.001, 7.500) · holgura 0.0010..0.0010
+Silueta silla 20 · (-8.950, 0.012, 3.600) · holgura 0.0010..0.0010
+Silla Meshy 15 · (4.500, 0.009, -0.800) · holgura 0.0010..0.0090
+Silueta silla 15 · (-10.250, 0.012, 2.350) · holgura 0.0010..0.0120
+Silla Meshy 17 · (5.000, 0.023, -7.800) · holgura 0.0010..0.0010
+Silueta silla 17 · (-10.250, 0.012, 2.350) · holgura 0.0010..0.0120
+Silla Meshy 08 · (-5.800, 0.012, 3.600) · holgura 0.0010..0.0010
+Silueta silla 8 · (-10.250, 0.012, -2.650) · holgura 0.0010..0.0120
+Silla Meshy 21 · (7.400, 0.001, 5.700) · holgura 0.0010..0.0010
+Silueta silla 21 · (-8.950, 0.012, 3.600) · holgura 0.0010..0.0010
+Silla Meshy 11 · (-5.600, 0.011, -5.100) · holgura 0.0000..0.0110
+Silueta silla 11 · (-10.250, 0.012, -1.300) · holgura 0.0010..0.0120
+Silla Meshy 06 · (-1.400, 0.012, -0.100) · holgura 0.0010..0.0010
+Silueta silla 6 · (-10.250, 0.012, -2.650) · holgura 0.0010..0.0120
+Silla Meshy 14 · (3.200, 0.001, -2.200) · holgura 0.0010..0.0010
+Silueta silla 14 · (-10.250, 0.012, -1.300) · holgura 0.0010..0.0120
+Silla Meshy 13 · (1.800, 0.012, -4.500) · holgura 0.0010..0.0120
+Silueta silla 13 · (-10.250, 0.012, -1.300) · holgura 0.0010..0.0120
+Silla Meshy 19 · (-4.800, 0.012, 5.500) · holgura 0.0010..0.0010
+Silueta silla 19 · (-10.250, 0.012, 2.350) · holgura 0.0010..0.0120
+Silla Meshy 24 · (-0.700, 0.001, -8.800) · holgura -0.0100..0.0000
+Silueta silla 24 · (-8.950, 0.012, 3.600) · holgura 0.0010..0.0010
+Silla Meshy 09 · (-9.600, 0.012, -0.100) · holgura 0.0010..0.0010
+Silueta silla 9 · (-10.250, 0.012, -2.650) · holgura 0.0010..0.0120
+Silla de plástico 2 · (1.000, 0.012, 1.100) · holgura 0.0010..0.0010
+Silueta silla 2 · (-2.500, 0.012, 2.000) · holgura 0.0010..0.0010
+Silla Meshy 16 · (5.800, 0.001, -4.000) · holgura 0.0010..0.0010
+Silueta silla 16 · (-10.250, 0.012, 2.350) · holgura 0.0010..0.0120
+Silla Meshy 07 · (-3.000, 0.012, 3.600) · holgura 0.0010..0.0010
+Silueta silla 7 · (-10.250, 0.012, -2.650) · holgura 0.0010..0.0120

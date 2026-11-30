@@ -1,0 +1,509 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 406125d20c5d4633a2a1cb17f2d5c783, type: 3}
+  m_Name: PantallaInicio
+  m_EditorClassIdentifier: AquiNoPasoNada.Runtime::AquiNoPasoNada.UI.TitlePresentationSettings
+  ambience: {fileID: 8300000, guid: 206295520dc9d96498d35b020c9b26ab, type: 3}
+  hover: {fileID: 8300000, guid: 74477e4737d70094a9537e166bfc4a7e, type: 3}
+  select: {fileID: 8300000, guid: 5dd32822ed9be874d83d64e93e6ce8ef, type: 3}
+  confirm: {fileID: 8300000, guid: 7a1d50991f6fc3f4aa8804426b9a2746, type: 3}
+  worlds:
+  - contract: contrato-01
+    scene: Assets/_Project/Scenes/Hito3_5_LaPedaDelViernes.unity
+    signature: f9cd1899cfcac750ac61d47fb4288ec713ecc747c7d3b2aaf16a9d1e720536b7
+    trash:
+    - contrato-01-residuo-c7e1a09e64f347dcbd3f4200229324ff
+    - contrato-01-residuo-3e842e65b34c4b63bf11491d9a7dcdcd
+    - contrato-01-residuo-13c3eb95875e43878805c4eeb8280702
+    - contrato-01-residuo-9d74d037fd3c408586fc5ddde0374daa
+    - contrato-01-residuo-bbdfca58bd774768a08e19c7a55fc3e3
+    - contrato-01-residuo-7d3409acadf3490cbbfe500a531d27ae
+    - contrato-01-residuo-ce312a1be33a4d21956f197100758d23
+    - contrato-01-residuo-7ad0c7d9ec0847aebd69c58809139271
+    - contrato-01-residuo-8aef874fffb5493a9877570aaaa3231f
+    - contrato-01-residuo-3f997326aeab420599fd7961728bc167
+    - contrato-01-residuo-702ee8c026d04487b702169c9f50e0b8
+    - contrato-01-residuo-9f612a8c68344bd18b8d1b9c7fb073b7
+    - contrato-01-residuo-0d58296b2b6c4676ab8c6096c57866de
+    - contrato-01-residuo-7df05ee6363041f0964b3b33ef3613c3
+    - contrato-01-residuo-72e72b7cae4540dcbd8ab3893d3aa191
+    - contrato-01-residuo-2f73de82980e4bfa932b289e3c07b9c8
+    extras:
+    - usb-tesis
+    - credencial
+    - celular
+    furniture:
+    - silla-1
+    - silla-2
+    stains:
+    - id: beto-mancha-1
+      resolution: 128
+      seed: 3
+      threshold: 0.985
+    - id: beto-mancha-2
+      resolution: 128
+      seed: 4
+      threshold: 0.985
+    - id: beto-mancha-3
+      resolution: 128
+      seed: 5
+      threshold: 0.985
+    - id: beto-mancha-4
+      resolution: 128
+      seed: 6
+      threshold: 0.985
+    - id: beto-mancha-5
+      resolution: 128
+      seed: 7
+      threshold: 0.985
+    - id: beto-mancha-6
+      resolution: 128
+      seed: 8
+      threshold: 0.985
+    - id: beto-mancha-7
+      resolution: 128
+      seed: 9
+      threshold: 0.985
+  - contract: contrato-02
+    scene: Assets/_Project/Scenes/Hito4B_RevisionQuinta.unity
+    signature: 5fd8622afcff80ab204ad17849641c4d330ee928c1d5da6ee9f4b396aa4b252b
+    trash:
+    - contrato-02-residuo-80bfb536731d4bb9a36088c6d410052a
+    - contrato-02-residuo-3517bdbd3ea7430db875869a40814725
+    - contrato-02-residuo-026c9c0b133f41688068f4fb911f37d0
+    - contrato-02-residuo-334498245b434797a10f4ef6d3d5ab9b
+    - contrato-02-residuo-793d0eb8f8df49f39fce948fc7fe298a
+    - contrato-02-residuo-a1dabbc09ea34361a3adf35ec473fc89
+    - contrato-02-residuo-91d3f0fea31d4aa098255165f54f2347
+    - contrato-02-residuo-535f4b96659043e8bd1abc2dbeec8cff
+    - contrato-02-residuo-c98a5f4fadef4757bc8ab6bdef5f76b0
+    - contrato-02-residuo-1c45ab1cab3d40218a447e9094f2091d
+    - contrato-02-residuo-3fef46bcff2e406597783b197a0b6402
+    - contrato-02-residuo-f424f91dcb6545a389e6ba8a2d8ed09a
+    - contrato-02-residuo-08083be2c8ba4908a9d9b8cc3ea66dea
+    - contrato-02-residuo-54fdb03634bd43e3be09b8bb528ef027
+    - contrato-02-residuo-0d398ff6ac6849df9fffe2c1c858ca58
+    - contrato-02-residuo-04a65d0bf0e742f5b0bade395a28f577
+    - contrato-02-residuo-ae4feaf02cc6462e9fd78f6ccdccc375
+    - contrato-02-residuo-52874c36cc3e47da81d80bc3884c1669
+    - contrato-02-residuo-93d526c822af4d24b6f4401e6b92ae39
+    - contrato-02-residuo-f6ae0c8f960f454faad8640995c55025
+    - contrato-02-residuo-e330918806624cfa940d8f79f4f2951f
+    - contrato-02-residuo-09f2ececac2b4ea9ab4e2b43c4c76567
+    - contrato-02-residuo-bb4493a7b237460c8f137563a382ad41
+    - contrato-02-residuo-1f93e7ab4a774eeeb8670f93beed2447
+    - contrato-02-residuo-d7e72a1b94b44c6b94e80b663475d5f5
+    - contrato-02-residuo-4efcf4ff98f740c48e46f44a2862433d
+    - contrato-02-residuo-af1ed8c45cd44719b4a4fee7da5e0226
+    - contrato-02-residuo-c205564ae51d4c0aa3ba9556c759bb78
+    extras:
+    - extra-1
+    - extra-2
+    - extra-3
+    - extra-4
+    - extra-5
+    furniture:
+    - carnita-silla-1
+    - carnita-silla-2
+    - carnita-silla-3
+    - carnita-silla-4
+    - carnita-silla-5
+    - carnita-silla-6
+    - carnita-silla-7
+    - carnita-silla-8
+    - carnita-silla-9
+    - carnita-silla-10
+    - carnita-silla-11
+    - carnita-silla-12
+    - carnita-silla-13
+    - carnita-silla-14
+    - carnita-silla-15
+    - carnita-silla-16
+    - carnita-silla-17
+    - carnita-silla-18
+    - carnita-silla-19
+    - carnita-silla-20
+    - carnita-silla-21
+    - carnita-silla-22
+    - carnita-silla-23
+    - carnita-silla-24
+    stains:
+    - id: carnita-mancha-01
+      resolution: 128
+      seed: 20
+      threshold: 0.985
+    - id: carnita-mancha-02
+      resolution: 128
+      seed: 21
+      threshold: 0.985
+    - id: carnita-mancha-03
+      resolution: 128
+      seed: 22
+      threshold: 0.985
+    - id: carnita-mancha-04
+      resolution: 128
+      seed: 23
+      threshold: 0.985
+    - id: carnita-mancha-05
+      resolution: 128
+      seed: 24
+      threshold: 0.985
+    - id: carnita-mancha-06
+      resolution: 128
+      seed: 25
+      threshold: 0.985
+    - id: carnita-mancha-07
+      resolution: 128
+      seed: 26
+      threshold: 0.985
+    - id: carnita-mancha-08
+      resolution: 128
+      seed: 27
+      threshold: 0.985
+    - id: carnita-mancha-09
+      resolution: 128
+      seed: 28
+      threshold: 0.985
+    - id: carnita-mancha-10
+      resolution: 128
+      seed: 29
+      threshold: 0.985
+    - id: carnita-mancha-11
+      resolution: 128
+      seed: 30
+      threshold: 0.985
+    - id: carnita-mancha-12
+      resolution: 128
+      seed: 31
+      threshold: 0.985
+  - contract: contrato-03
+    scene: Assets/_Project/Scenes/Hito4C_LosXVDeLaDestruccion.unity
+    signature: 342d50ac2cd83bcdbe88d7f066440b23582e234ed495338b98f49683b9006b38
+    trash:
+    - contrato-03-residuo-9cc77b5073914c6da5c04103a218c2e6
+    - contrato-03-residuo-af6e1d7da7434df3a588db4f4486e0c2
+    - contrato-03-residuo-97d1a70e8abe47b2969c30387205df85
+    - contrato-03-residuo-88062a9837ef4b88b206caa451446429
+    - contrato-03-residuo-a57f7293996042da8228c51c20b8e41d
+    - contrato-03-residuo-6a2aaa14040d4bd4a2c9f71f7c4f9649
+    - contrato-03-residuo-69919c87f50346289473b01e02241e85
+    - contrato-03-residuo-489f98a434ad4e9398da682bb0bd2abf
+    - contrato-03-residuo-a4651ca9aa3e414cb9f3f8554236c5b3
+    - contrato-03-residuo-5cad273b074445fe9addfdecc93cac57
+    - contrato-03-residuo-6b7dc5e91c36479b9969c069850ddf5b
+    - contrato-03-residuo-371edaa088ac4ad99c93dbd2515f9f0e
+    - contrato-03-residuo-c29d500751284e5e9ed6b5db1ae21f28
+    - contrato-03-residuo-6513bd71cb6c4f74aaac600c6955bca3
+    - contrato-03-residuo-17286b7703244ba58ce1b2ed255f3cd3
+    - contrato-03-residuo-0c2a711bba6b4d30afecec7210a5a4b7
+    - contrato-03-residuo-c46f28b3fa774afeace3045afc13cec3
+    - contrato-03-residuo-18871b670ba94d9896ecf7186be0b432
+    - contrato-03-residuo-da9c856cb7e1426fa301928398cd6378
+    - contrato-03-residuo-58d96d7eb2bf487f9897ba2a3f2f5b82
+    - contrato-03-residuo-f3dbb12dc9854ffc9c19c7f192410ede
+    - contrato-03-residuo-667eea56e82940a29fd5b921cd2f474c
+    - contrato-03-residuo-916ac264ffbc4cf09369860a7bebc0bc
+    - contrato-03-residuo-91d0d110052441d494eff0dc3f2115cf
+    - contrato-03-residuo-925ac5e4be3548979bc36901b8ed0636
+    - contrato-03-residuo-e2dd49172cb6415980eac955dc31b20e
+    - contrato-03-residuo-4986cdd1c94d4448b024f6cc6137e014
+    - contrato-03-residuo-de402439ce2c4ebf8c87238b638258fe
+    - contrato-03-residuo-979312f8697f4ecabe5a76bad5ce6d4e
+    - contrato-03-residuo-7cd0c302827e4f01ac32fe012b6189b8
+    - contrato-03-residuo-b971c5dde7cc48ac9c43719a9d3a3ffa
+    - contrato-03-residuo-3dcc9b5f64c8461190327953cfb7cd8e
+    - contrato-03-residuo-9d9ccdbc7a224bc68d6c18adf077753e
+    - contrato-03-residuo-cd5e28a782924915b2a2561e9aaaa78b
+    - contrato-03-residuo-1cdfa3cb1207414d8c80bb626bc3476e
+    - contrato-03-residuo-ef315fc540c44d4b91b80c3d0283af3f
+    - contrato-03-residuo-fecffab36ff348d18607ae741d4ed731
+    - contrato-03-residuo-c246e853754444ab8e10bc4c9e017e1f
+    - contrato-03-residuo-db6577463d734fe495f98eed7a0e2917
+    - contrato-03-residuo-faa8852bc9754ec4ac985331c1ccaaa6
+    - contrato-03-residuo-6d7e5dfd244341e2b46200d4fa8a9065
+    - contrato-03-residuo-348874997d0c4d99967c92fd6aa58dcc
+    - contrato-03-residuo-d969653c7e1a43ddaaf854334d06c7cf
+    - contrato-03-residuo-97d41c0f194d49d1911e281d54f05722
+    - contrato-03-residuo-522a82c6489a4883b59d0e030834842f
+    - contrato-03-residuo-6c6df287742c4c48837711082fefb110
+    - contrato-03-residuo-842e945438b5466d857afe1c5ecb560c
+    - contrato-03-residuo-a4330b724eb44b00b35ca03b702d4e7d
+    - contrato-03-residuo-81e3aaed7ed542eca075ce023e2a06d6
+    - contrato-03-residuo-94f33e3d78e14418ad47447487bb1fd6
+    - contrato-03-residuo-486663fbb52448e886d1eff3ef2ac219
+    - contrato-03-residuo-c7b2aa234a3e4645a20f2508fb45261a
+    - contrato-03-residuo-90f28d6cce324190bba51b807d2698b0
+    - contrato-03-residuo-07a86df7a01d4a0ea2068a1b44ad2886
+    - contrato-03-residuo-14ff1cdfd9df4bb8adc3bc28a08da8e3
+    - contrato-03-residuo-d1712f0addd84b6da2af7a1ef0baa149
+    - contrato-03-residuo-0de8720b77c448bd98de07279ba0c2a3
+    - contrato-03-residuo-2436f4775d8146e8936eea4755b97deb
+    - contrato-03-residuo-de53319062224787b3fc6dcc81946852
+    - contrato-03-residuo-441fc8d18cfc49c683940b1198204f98
+    - contrato-03-residuo-2c9f54d03567466cb7498d95d77d9da3
+    - contrato-03-residuo-af7ff94aebea4d6895138091504bdc26
+    - contrato-03-residuo-021320bd27304c11a1511a2839bee1a1
+    - contrato-03-residuo-2a3cb53d1d3747438f1cce6c71c14b85
+    - contrato-03-residuo-7c8ed61abe084021b345e382624ae638
+    - contrato-03-residuo-5a9502ba12c94dd9b85a6b98ab909f62
+    - contrato-03-residuo-28f34196aa7845f681299692e2ec2e26
+    - contrato-03-residuo-1a57e2925e094283837411d277d24b7c
+    - contrato-03-residuo-6f020476a3884f82ac5b2f0f7ee0a4db
+    - contrato-03-residuo-1a5990f856e7479993f2ea312a5e083b
+    - contrato-03-residuo-fedb9b8a7ba44dafa9700b7addf45beb
+    - contrato-03-residuo-dce21cc0e8ff449dbb4bc18777159c69
+    - contrato-03-residuo-79eb852cf62c4c78a0c0c74d2de14c08
+    - contrato-03-residuo-2b67f4d6ccec43c18e0c240417944c12
+    - contrato-03-residuo-a6b3110ddbce42dda7ede7a06e1908cf
+    - contrato-03-residuo-8edf75e6891e4e4c83f403d356f06941
+    - contrato-03-residuo-87aeec2ae49a4a0286990bcba8010535
+    - contrato-03-residuo-30764e926b144befba39a0991eec748a
+    - contrato-03-residuo-fd673407e8e242d290664720e1a4eb9a
+    - contrato-03-residuo-3640720252af40acbb6bcdafc3828ccb
+    - contrato-03-residuo-b657511736f044cea35e9de61d12b44e
+    - contrato-03-residuo-5b5f54b4aca1489484202e30d8274fa5
+    - contrato-03-residuo-e2c82bc48db64be1b7e31c5e0c7b9d6e
+    - contrato-03-residuo-1c5d08b0912441e584432e60ceb233cc
+    - contrato-03-residuo-96349a896fd14a19bccb5c0bbcb988c9
+    - contrato-03-residuo-8f476ac273b8456ba50ff3126074f379
+    - contrato-03-residuo-767499d3a436467caf68ecc64ebc971c
+    - contrato-03-residuo-e89e4d350aad4f5c862fa752d83cd508
+    - contrato-03-residuo-d003f5ce7336497683930c57c14fbaa0
+    - contrato-03-residuo-eaf8209c8bdb4a44b80e93481a7a00d5
+    - contrato-03-residuo-dcb614924b3a42429dc9d3c56371e612
+    - contrato-03-residuo-de842a9aac014f5a84ff98421c0853e4
+    - contrato-03-residuo-a52fb7d20a2142778254ed863a74f081
+    - contrato-03-residuo-d0194ddac49444f4b65c6271830bfe2e
+    - contrato-03-residuo-fde48bad70f047fdb5c0912a8ab1ade8
+    - contrato-03-residuo-b9d3a3534fcc49fdaa85d03582dadd4b
+    - contrato-03-residuo-53e2de12d262412985fc338828713536
+    - contrato-03-residuo-7a63170d699c4563a98ad8e0c8b538d4
+    - contrato-03-residuo-75c45cd7f4d548b88b909dd291bb8f0d
+    - contrato-03-residuo-07b20124de5043a9aee700dfbc878e7e
+    - contrato-03-residuo-4b64d4a9528e42d594f7d191bc410c4b
+    - contrato-03-residuo-e9ee7184238243148addf2a6c03d00f7
+    - contrato-03-residuo-82e68b7a501147018316e5665e625698
+    - contrato-03-residuo-731907608a7a48c09995c6c89a3e757d
+    - contrato-03-residuo-65f76e68a22d446bb5c56260e775a7b0
+    - contrato-03-residuo-889e61d8e174460bb7083c3a892ce9c6
+    - contrato-03-residuo-7608c8b662a44cb1a05de37eafa124f0
+    - contrato-03-residuo-142166afba2e4f68aae76fab5f250270
+    - contrato-03-residuo-8487e27a1730466cb7ff1391c117adaf
+    - contrato-03-residuo-30be386232d84f01a0d72b2b5aad38e3
+    - contrato-03-residuo-37f56f94bbe54287800e571a6448a916
+    - contrato-03-residuo-c51fc872bc31475487da999d1f3bfc38
+    - contrato-03-residuo-3feee07a2043409e8e9889473d2b3d67
+    - contrato-03-residuo-512254dbef644781a9574eb0f4e7ff5c
+    - contrato-03-residuo-a5c10e9b8a6349f693e6b7bdd6d9b71d
+    - contrato-03-residuo-79269f816f734a02ba6f5fb874748af7
+    - contrato-03-residuo-f6c1ebe171fa48b18f43ebdcb289020c
+    - contrato-03-residuo-f5a5d233ea14484e873a1232dcb61399
+    - contrato-03-residuo-412108097fae4820b7c28f1e58adf446
+    - contrato-03-residuo-23ab6245199f4886a4dba229980d4eb8
+    - contrato-03-residuo-88e30a7746314cb1a412e1bff5f33c43
+    - contrato-03-residuo-3b5f07bd22e9493eb9e4dfbbbec3bb4e
+    - contrato-03-residuo-bbaa4ef83b6e453b8af264548dbc56a2
+    - contrato-03-residuo-0a6f33eb7b0f4dfc99e3d3dca85227d4
+    - contrato-03-residuo-659092d1784345138b4b7978fccefabc
+    - contrato-03-residuo-9f182d39550144a091b81487a35de299
+    - contrato-03-residuo-fe9cd6e82c934e79b60454a1a34a6c7f
+    - contrato-03-residuo-e64ca11f5558494ca829ffbca3181d96
+    - contrato-03-residuo-4aa9aeece817480dacea3c667fc19cdf
+    - contrato-03-residuo-9ba64d8dd3204c1db2a145bfc395c94c
+    - contrato-03-residuo-1caffc896ee445e8b6d8c90e27aab9d1
+    - contrato-03-residuo-fa8e3f8e2c2f496580455c3e05238bb2
+    - contrato-03-residuo-86f1b29a845a43df86d3de2dc277b3f9
+    - contrato-03-residuo-d08cb3862d0d4e7cb9cfcb4e3d3f1fab
+    - contrato-03-residuo-68bc32ad1e7b4ba484ef916a11007aac
+    - contrato-03-residuo-5acc0e8c4ccf40b4b346aca303b510fe
+    - contrato-03-residuo-af4e3969daef4cf38be1b68b7c7567a1
+    - contrato-03-residuo-cd843b6ef62b47089fe25b3d6229e21a
+    - contrato-03-residuo-2d1fa93841164c3aa083482e9d3f37fe
+    - contrato-03-residuo-0f8b2166596a47e4b65422afffd4f3a2
+    - contrato-03-residuo-d70bc6a33ce845308b73f5d367516aaa
+    - contrato-03-residuo-5c0774289b6844f3ba38d6beb63441e6
+    - contrato-03-residuo-b497087416ab4b4182819e89ae7f22b9
+    extras:
+    - tiara
+    - zapato
+    - usb-fotografo
+    - microfono
+    - ramo
+    furniture:
+    - xv-silla-01
+    - xv-silla-02
+    - xv-silla-03
+    - xv-silla-04
+    - xv-silla-05
+    - xv-silla-06
+    - xv-silla-07
+    - xv-silla-08
+    - xv-silla-09
+    - xv-silla-10
+    - xv-silla-11
+    - xv-silla-12
+    - xv-silla-13
+    - xv-silla-14
+    - xv-silla-15
+    - xv-silla-16
+    - xv-silla-17
+    - xv-silla-18
+    - xv-silla-19
+    - xv-silla-20
+    - xv-silla-21
+    - xv-silla-22
+    - xv-silla-23
+    - xv-silla-24
+    - xv-silla-25
+    - xv-silla-26
+    - xv-silla-27
+    - xv-silla-28
+    - xv-silla-29
+    - xv-silla-30
+    - xv-silla-31
+    - xv-silla-32
+    - xv-silla-33
+    - xv-silla-34
+    - xv-silla-35
+    - xv-silla-36
+    - xv-silla-37
+    - xv-silla-38
+    - xv-silla-39
+    - xv-silla-40
+    - xv-silla-41
+    - xv-silla-42
+    - xv-silla-43
+    - xv-silla-44
+    - xv-silla-45
+    - xv-silla-46
+    - xv-silla-47
+    - xv-silla-48
+    - xv-silla-49
+    - xv-silla-50
+    - xv-silla-51
+    - xv-silla-52
+    - xv-silla-53
+    - xv-silla-54
+    - xv-silla-55
+    - xv-silla-56
+    - xv-silla-57
+    - xv-silla-58
+    - xv-silla-59
+    - xv-silla-60
+    - xv-silla-61
+    - xv-silla-62
+    - xv-silla-63
+    - xv-silla-64
+    - xv-silla-65
+    - xv-silla-66
+    - xv-silla-67
+    - xv-silla-68
+    - xv-silla-69
+    - xv-silla-70
+    - xv-silla-71
+    - xv-silla-72
+    - xv-silla-73
+    - xv-silla-74
+    - xv-silla-75
+    - xv-silla-76
+    - xv-silla-77
+    - xv-silla-78
+    - xv-silla-79
+    - xv-silla-80
+    - xv-silla-81
+    - xv-silla-82
+    - xv-silla-83
+    - xv-silla-84
+    - xv-silla-85
+    - xv-silla-86
+    - xv-silla-87
+    - xv-silla-88
+    stains:
+    - id: xv-mancha-01
+      resolution: 128
+      seed: 100
+      threshold: 0.985
+    - id: xv-mancha-02
+      resolution: 128
+      seed: 101
+      threshold: 0.985
+    - id: xv-mancha-03
+      resolution: 128
+      seed: 102
+      threshold: 0.985
+    - id: xv-mancha-04
+      resolution: 128
+      seed: 103
+      threshold: 0.985
+    - id: xv-mancha-05
+      resolution: 128
+      seed: 104
+      threshold: 0.985
+    - id: xv-mancha-06
+      resolution: 128
+      seed: 105
+      threshold: 0.985
+    - id: xv-mancha-07
+      resolution: 128
+      seed: 106
+      threshold: 0.985
+    - id: xv-mancha-08
+      resolution: 128
+      seed: 107
+      threshold: 0.985
+    - id: xv-mancha-09
+      resolution: 128
+      seed: 108
+      threshold: 0.985
+    - id: xv-mancha-10
+      resolution: 128
+      seed: 109
+      threshold: 0.985
+    - id: xv-mancha-11
+      resolution: 128
+      seed: 110
+      threshold: 0.985
+    - id: xv-mancha-12
+      resolution: 128
+      seed: 111
+      threshold: 0.985
+    - id: xv-mancha-13
+      resolution: 128
+      seed: 112
+      threshold: 0.985
+    - id: xv-mancha-14
+      resolution: 128
+      seed: 113
+      threshold: 0.985
+    - id: xv-mancha-15
+      resolution: 128
+      seed: 114
+      threshold: 0.985
+    - id: xv-mancha-16
+      resolution: 128
+      seed: 115
+      threshold: 0.985
+    - id: xv-mancha-17
+      resolution: 128
+      seed: 116
+      threshold: 0.985
+    - id: xv-mancha-18
+      resolution: 128
+      seed: 117
+      threshold: 0.985
+    - id: xv-mancha-19
+      resolution: 128
+      seed: 139
+      threshold: 0.985
+  introDuration: 0.7
+  transitionDuration: 0.24
+  credits: "AQU\xCD NO PAS\xD3 NADA\n\nUn proyecto universitario de limpieza en primera persona.\n\nDESARROLLO\nEquipo del proyecto Aqu\xED No Pas\xF3 Nada\n\nRECURSOS\nModelos y materiales proporcionados para el proyecto.\nAmbientaci\xF3n y efectos de men\xFA creados para esta presentaci\xF3n.\nTipograf\xEDa Liberation Sans \xB7 SIL Open Font License.\n\nGracias a quienes prueban el juego y ayudan a poner orden.\n\nT\xFA no viste nada. T\xFA solo limpias."

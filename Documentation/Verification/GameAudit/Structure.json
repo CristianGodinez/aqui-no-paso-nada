@@ -1,0 +1,267 @@
+{
+    "unity": "6000.6.0f1",
+    "persistentPath": "C:/Users/crist/AppData/LocalLow/CodexValidation/AquiNoPasoNada_Auditoria_20261130",
+    "scenes": [
+        {
+            "path": "Assets/_Project/Scenes/PantallaInicio.unity",
+            "objects": 77,
+            "renderers": 57,
+            "colliders": 0,
+            "trash": 0,
+            "stains": 0,
+            "furniture": 0,
+            "triangles": 880761,
+            "issues": [],
+            "duplicateObjectives": [],
+            "spawnObstructions": [],
+            "spawn": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "heavyMeshes": [
+                {
+                    "path": "Assets/_Project/Art/Title/Fondo_649bd75ca80a0b54993f990dc7fdc1d1_5461320835613783329.asset · Fondo_649bd75ca80a0b54993f990dc7fdc1d1_5461320835613783329",
+                    "instances": 3,
+                    "triangles": 374514
+                },
+                {
+                    "path": "Assets/_Project/Art/Title/Fondo_ccdfa113fc2603c4c8aaf144a8921a34_4300000.asset · Fondo_ccdfa113fc2603c4c8aaf144a8921a34_4300000",
+                    "instances": 4,
+                    "triangles": 262448
+                },
+                {
+                    "path": "Assets/_Project/Art/Colonia/Botanas/Modelo.asset · Modelo",
+                    "instances": 2,
+                    "triangles": 64000
+                },
+                {
+                    "path": "Assets/_Project/Art/Colonia/Vocho/Modelo.asset · Modelo",
+                    "instances": 1,
+                    "triangles": 42000
+                },
+                {
+                    "path": "Assets/_Project/Art/GeneratedQuinta/Carbon.asset · Entorno · Carbon",
+                    "instances": 1,
+                    "triangles": 29396
+                },
+                {
+                    "path": "Assets/_Project/Art/Models/Vegetacion/ArbolSombra/Meshy/Meshy_AI_tree_20251011_texture.fbx · Mesh_0",
+                    "instances": 3,
+                    "triangles": 18921
+                },
+                {
+                    "path": "Assets/_Project/Art/Colonia/Lavadero/Modelo.asset · Modelo",
+                    "instances": 1,
+                    "triangles": 16000
+                },
+                {
+                    "path": "Assets/_Project/Art/Colonia/CajaRefrescos/Modelo.asset · Modelo",
+                    "instances": 1,
+                    "triangles": 10818
+                }
+            ]
+        },
+        {
+            "path": "Assets/_Project/Scenes/Hito4A_SinRastro.unity",
+            "objects": 59,
+            "renderers": 0,
+            "colliders": 0,
+            "trash": 0,
+            "stains": 0,
+            "furniture": 0,
+            "triangles": 0,
+            "issues": [],
+            "duplicateObjectives": [],
+            "spawnObstructions": [],
+            "spawn": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "heavyMeshes": []
+        },
+        {
+            "path": "Assets/_Project/Scenes/Hito3_5_LaPedaDelViernes.unity",
+            "objects": 1507,
+            "renderers": 1092,
+            "colliders": 83,
+            "trash": 16,
+            "stains": 7,
+            "furniture": 2,
+            "triangles": 3896318,
+            "issues": [],
+            "duplicateObjectives": [],
+            "spawnObstructions": [],
+            "spawn": {
+                "x": 0.0,
+                "y": 0.05000000074505806,
+                "z": -3.5
+            },
+            "heavyMeshes": [
+                {
+                    "path": "Assets/_Project/Art/Models/Latas/ModeloEspecial/Meshy/Meshy_AI_Crushed_Modelo_Especial_Can_20261116_texture.fbx · Mesh_0",
+                    "instances": 8,
+                    "triangles": 2883808
+                },
+                {
+                    "path": "Assets/_Project/Art/LaDesvelada/Mesh_0_Superficies.asset · La Desvelada · mismas posiciones, normales y UV",
+                    "instances": 4,
+                    "triangles": 783640
+                },
+                {
+                    "path": "Assets/_Project/Art/Colonia/Botanas/Modelo.asset · Modelo",
+                    "instances": 3,
+                    "triangles": 96000
+                },
+                {
+                    "path": "Assets/_Project/Art/Models/Vegetacion/ArbolSombra/Meshy/Meshy_AI_tree_20251011_texture.fbx · Mesh_0",
+                    "instances": 8,
+                    "triangles": 50456
+                },
+                {
+                    "path": "Assets/_Project/Art/Colonia/Vocho/Modelo.asset · Modelo",
+                    "instances": 1,
+                    "triangles": 42000
+                },
+                {
+                    "path": "Assets/_Project/Art/Colonia/Ventilador/Modelo.asset · Modelo",
+                    "instances": 1,
+                    "triangles": 14000
+                },
+                {
+                    "path": "Library/unity default resources · Cylinder",
+                    "instances": 142,
+                    "triangles": 11360
+                },
+                {
+                    "path": "Library/unity default resources · Cube",
+                    "instances": 904,
+                    "triangles": 10848
+                }
+            ]
+        },
+        {
+            "path": "Assets/_Project/Scenes/Hito4B_RevisionQuinta.unity",
+            "objects": 2515,
+            "renderers": 160,
+            "colliders": 401,
+            "trash": 28,
+            "stains": 12,
+            "furniture": 24,
+            "triangles": 5175850,
+            "issues": [],
+            "duplicateObjectives": [],
+            "spawnObstructions": [],
+            "spawn": {
+                "x": 6.400000095367432,
+                "y": 0.03500000014901161,
+                "z": -9.399999618530273
+            },
+            "heavyMeshes": [
+                {
+                    "path": "Assets/_Project/Art/Models/Latas/ModeloEspecial/Meshy/Meshy_AI_Crushed_Modelo_Especial_Can_20261116_texture.fbx · Mesh_0",
+                    "instances": 10,
+                    "triangles": 3604760
+                },
+                {
+                    "path": "Assets/_Project/Art/LaDesvelada/Mesh_0_Superficies.asset · La Desvelada · mismas posiciones, normales y UV",
+                    "instances": 6,
+                    "triangles": 1175460
+                },
+                {
+                    "path": "Assets/_Project/Art/Models/Vegetacion/ArbolSombra/Meshy/Meshy_AI_tree_20251011_texture.fbx · Mesh_0",
+                    "instances": 16,
+                    "triangles": 100912
+                },
+                {
+                    "path": "Assets/_Project/Art/Colonia/Botanas/Modelo.asset · Modelo",
+                    "instances": 3,
+                    "triangles": 96000
+                },
+                {
+                    "path": "Assets/_Project/Art/Colonia/Vocho/Modelo.asset · Modelo",
+                    "instances": 1,
+                    "triangles": 42000
+                },
+                {
+                    "path": "Assets/_Project/Art/Models/Sillas/Meshy/Meshy_AI_White_Plastic_Patio_Chair_20261026_generate.fbx · geometry_0",
+                    "instances": 24,
+                    "triangles": 38784
+                },
+                {
+                    "path": "Assets/_Project/Art/GeneratedQuinta/Carbon.asset · Entorno · Carbon",
+                    "instances": 1,
+                    "triangles": 29396
+                },
+                {
+                    "path": "Assets/_Project/Art/Colonia/Lavadero/Modelo.asset · Modelo",
+                    "instances": 1,
+                    "triangles": 16000
+                }
+            ]
+        },
+        {
+            "path": "Assets/_Project/Scenes/Hito4C_LosXVDeLaDestruccion.unity",
+            "objects": 3994,
+            "renderers": 705,
+            "colliders": 649,
+            "trash": 143,
+            "stains": 19,
+            "furniture": 88,
+            "triangles": 8295435,
+            "issues": [],
+            "duplicateObjectives": [],
+            "spawnObstructions": [],
+            "spawn": {
+                "x": 0.0,
+                "y": 0.03500000014901161,
+                "z": -22.0
+            },
+            "heavyMeshes": [
+                {
+                    "path": "Assets/_Project/Art/Models/Latas/ModeloEspecial/Meshy/Meshy_AI_Crushed_Modelo_Especial_Can_20261116_texture.fbx · Mesh_0",
+                    "instances": 16,
+                    "triangles": 5767616
+                },
+                {
+                    "path": "Assets/_Project/Art/LaDesvelada/Mesh_0_Superficies.asset · La Desvelada · mismas posiciones, normales y UV",
+                    "instances": 9,
+                    "triangles": 1763190
+                },
+                {
+                    "path": "Assets/_Project/Art/LosXV/SillaAcomodable/RosaFiestaXV.asset · RosaFiestaXV",
+                    "instances": 82,
+                    "triangles": 126936
+                },
+                {
+                    "path": "Assets/_Project/Art/Models/Vegetacion/ArbolSombra/Meshy/Meshy_AI_tree_20251011_texture.fbx · Mesh_0",
+                    "instances": 19,
+                    "triangles": 119833
+                },
+                {
+                    "path": "Assets/_Project/Art/Colonia/Botanas/Modelo.asset · Modelo",
+                    "instances": 3,
+                    "triangles": 96000
+                },
+                {
+                    "path": "Assets/_Project/Art/Colonia/Vocho/Modelo.asset · Modelo",
+                    "instances": 2,
+                    "triangles": 84000
+                },
+                {
+                    "path": "Assets/_Project/Art/FiestaRevision/Plato.asset · Plato",
+                    "instances": 80,
+                    "triangles": 69120
+                },
+                {
+                    "path": "Assets/_Project/Art/FiestaRevision/VasoHueco.asset · VasoHueco",
+                    "instances": 80,
+                    "triangles": 51200
+                }
+            ]
+        }
+    ],
+    "duplicateGuids": [],
+    "missingMetadata": []
+}
