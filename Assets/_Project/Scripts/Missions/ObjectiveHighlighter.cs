@@ -43,7 +43,7 @@ namespace AquiNoPasoNada.Missions
             targets=gameObject.scene.GetRootGameObjects().SelectMany(root=>root.GetComponentsInChildren<MonoBehaviour>(true)).OfType<IHighlightObjective>().Select(item=>new ObjectiveHighlightView(item)).ToArray();
             pulse=new HighlightPulse(Duration,ReuseSeconds); marker=ObjectiveHighlightView.CreateMarker();
             MissionHud missionHud=gameObject.scene.GetRootGameObjects().SelectMany(root=>root.GetComponentsInChildren<MissionHud>(true)).SingleOrDefault();
-            if(missionHud!=null) hud=ObjectiveHighlightHud.Create(missionHud.transform,this);
+            if(missionHud!=null) { hud=ObjectiveHighlightHud.Create(missionHud.transform,this); ObjectiveLocatorHud.Create(missionHud.transform,this,viewCamera); }
         }
         public bool TryHighlight()
         {

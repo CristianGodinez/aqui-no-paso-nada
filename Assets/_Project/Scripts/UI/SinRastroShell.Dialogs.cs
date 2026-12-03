@@ -25,13 +25,14 @@ namespace AquiNoPasoNada.UI
             view.Sensitivity=AppUi.Slider("Sensibilidad",page,"Sensibilidad del mouse",190f,.01f,1f);
             view.Master=AppUi.Slider("Volumen general",page,"Volumen general",80f,0f,1f);
             view.Effects=AppUi.Slider("Volumen efectos",page,"Efectos",-30f,0f,1f);
-            view.Music=AppUi.Slider("Volumen música",page,"Música",-140f,0f,1f);
+            view.Music=AppUi.Slider("Volumen música",page,"Música de fondo · 0 para silenciar",-140f,0f,1f);
             view.Fullscreen=AppUi.Toggle("Pantalla completa",page,"Pantalla completa / ventana",new Vector2(-10f,-235f));
             view.Fullscreen.GetComponent<UnityEngine.UI.Image>().color=Cream;
             view.Fullscreen.targetGraphic.color=Green; view.Fullscreen.graphic.color=Yellow;
             DarkText(page);
             view.ApplyOptions=Button("Aplicar opciones",page,"Aplicar y guardar",new Vector2(280f,-300f),new Vector2(430f,60f),true);
             view.BackOptions=Button("Volver de opciones",page,"Volver",new Vector2(-280f,-300f),new Vector2(430f,60f)); view.OptionsPanel.SetActive(false);
+            Button("Silenciar música",page,"Silenciar",new Vector2(690f,-140f),new Vector2(200f,60f)).onClick.AddListener(()=>{view.Music.value=0f;view.ApplyOptions.onClick.Invoke();});
         }
         private static void CreateStart(SinRastroView view,Transform body)
         {

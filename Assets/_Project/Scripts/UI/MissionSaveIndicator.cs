@@ -8,7 +8,7 @@ namespace AquiNoPasoNada.UI
     {
         private MissionCheckpointRuntime checkpoint;
         private TMP_Text label;
-        private float hideAt;
+        private float hideAt,nextNotice;
         public static void Create(Transform canvas,MissionCheckpointRuntime runtime)
         {
             TMP_Text text=AppUi.Text("Indicador de guardado",canvas,string.Empty,new Vector2(630f,-418f),new Vector2(560f,58f),22f,TextAlignmentOptions.Right);
@@ -17,9 +17,11 @@ namespace AquiNoPasoNada.UI
         }
         private void Refresh()
         {
-            label.text=checkpoint.Status; label.color=string.IsNullOrEmpty(checkpoint.Error)?AppUi.Paper:new Color(1f,.64f,.3f); hideAt=Time.unscaledTime+3f;
+            if(!string.IsNullOrEmpty(checkpoint.Error)) { label.text=checkpoint.Error;label.color=new Color(1f,.64f,.3f);return; }
+            if(checkpoint.IsSaving||checkpoint.Status=="Guardando..."||Time.unscaledTime<nextNotice) return;
+            label.text=checkpoint.Status; label.color=AppUi.Paper; hideAt=Time.unscaledTime+1.8f; nextNotice=Time.unscaledTime+15f;
         }
-        private void Update() { if(checkpoint!=null && !checkpoint.IsSaving && string.IsNullOrEmpty(checkpoint.Error) && Time.unscaledTime>hideAt) label.text=string.Empty; }
+        private void Update() { if(checkpoint!=null && string.IsNullOrEmpty(checkpoint.Error) && Time.unscaledTime>hideAt) label.text=string.Empty; }
         private void OnDestroy() { if(checkpoint!=null) checkpoint.Changed-=Refresh; }
     }
 }

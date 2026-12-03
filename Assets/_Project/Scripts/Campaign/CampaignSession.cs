@@ -50,6 +50,7 @@ namespace AquiNoPasoNada.Campaign
             SaveFilePath = path;
             Progress = new CampaignProgress(catalog, new Saving.JsonCampaignStore(path));
             Options=new Saving.GameOptionsService(path);
+            gameObject.AddComponent<Player.BackgroundMusic>();
             SceneManager.sceneLoaded += SceneLoaded;
         }
         public bool StartContract(string id,bool restart=false)

@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="utf-8"?>
+<test-run id="2" testcasecount="13" result="Passed" total="13" passed="13" failed="0" inconclusive="0" skipped="0" asserts="0" engine-version="3.5.0.0" clr-version="4.0.30319.42000" start-time="2026-12-03 09:55:59Z" end-time="2026-12-03 09:57:11Z" duration="72.7491283">
+  <test-suite type="TestSuite" id="1000" name="AquiNoPasoNada" fullname="AquiNoPasoNada" runstate="Runnable" testcasecount="188" result="Passed" start-time="2026-12-03 09:55:59Z" end-time="2026-12-03 09:57:11Z" duration="72.749128" total="13" passed="13" failed="0" inconclusive="0" skipped="0" asserts="0">
+    <properties>
+      <property name="platform" value="EditMode" />
+    </properties>
+    <test-suite type="Assembly" id="1244" name="AquiNoPasoNada.EditModeTests.dll" fullname="C:/Proyectos/AquiNoPasoNada/Logs/Hito4CVerification/Library/ScriptAssemblies/AquiNoPasoNada.EditModeTests.dll" runstate="Runnable" testcasecount="188" result="Passed" start-time="2026-12-03 09:55:59Z" end-time="2026-12-03 09:57:11Z" duration="72.708651" total="13" passed="13" failed="0" inconclusive="0" skipped="0" asserts="0">
+      <properties>
+        <property name="_PID" value="40980" />
+        <property name="_APPDOMAIN" value="Unity Child Domain" />
+        <property name="platform" value="EditMode" />
+        <property name="EditorOnly" value="True" />
+      </properties>
+      <test-suite type="TestSuite" id="1245" name="AquiNoPasoNada" fullname="AquiNoPasoNada" runstate="Runnable" testcasecount="188" result="Passed" start-time="2026-12-03 09:55:59Z" end-time="2026-12-03 09:57:11Z" duration="72.700673" total="13" passed="13" failed="0" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <test-suite type="TestSuite" id="1246" name="Tests" fullname="AquiNoPasoNada.Tests" runstate="Runnable" testcasecount="188" result="Passed" start-time="2026-12-03 09:55:59Z" end-time="2026-12-03 09:57:11Z" duration="72.694514" total="13" passed="13" failed="0" inconclusive="0" skipped="0" asserts="0">
+          <properties />
+          <test-suite type="TestFixture" id="1144" name="PlaytestRevisionTests" fullname="AquiNoPasoNada.Tests.PlaytestRevisionTests" classname="AquiNoPasoNada.Tests.PlaytestRevisionTests" runstate="Runnable" testcasecount="3" result="Passed" start-time="2026-12-03 09:55:59Z" end-time="2026-12-03 09:56:41Z" duration="42.182212" total="3" passed="3" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-case id="1146" name="AllSalonTrashHasVisibleArtAndCanBeReachedWithoutUpgrades" fullname="AquiNoPasoNada.Tests.PlaytestRevisionTests.AllSalonTrashHasVisibleArtAndCanBeReachedWithoutUpgrades" methodname="AllSalonTrashHasVisibleArtAndCanBeReachedWithoutUpgrades" classname="AquiNoPasoNada.Tests.PlaytestRevisionTests" runstate="Runnable" seed="347365758" result="Passed" start-time="2026-12-03 09:55:59Z" end-time="2026-12-03 09:56:00Z" duration="1.541741" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1147" name="ConcurrentProgressDefersNextWriteInsteadOfSavingEveryFrame" fullname="AquiNoPasoNada.Tests.PlaytestRevisionTests.ConcurrentProgressDefersNextWriteInsteadOfSavingEveryFrame" methodname="ConcurrentProgressDefersNextWriteInsteadOfSavingEveryFrame" classname="AquiNoPasoNada.Tests.PlaytestRevisionTests" runstate="Runnable" seed="2099750267" result="Passed" start-time="2026-12-03 09:56:00Z" end-time="2026-12-03 09:56:00Z" duration="0.010081" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1145" name="MusicIsStreamedAndOriginalSourceIsPreserved" fullname="AquiNoPasoNada.Tests.PlaytestRevisionTests.MusicIsStreamedAndOriginalSourceIsPreserved" methodname="MusicIsStreamedAndOriginalSourceIsPreserved" classname="AquiNoPasoNada.Tests.PlaytestRevisionTests" runstate="Runnable" seed="1047770900" result="Passed" start-time="2026-12-03 09:56:00Z" end-time="2026-12-03 09:56:41Z" duration="40.596971" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+          </test-suite>
+          <test-suite type="TestFixture" id="1228" name="XvChaosTests" fullname="AquiNoPasoNada.Tests.XvChaosTests" classname="AquiNoPasoNada.Tests.XvChaosTests" runstate="Runnable" testcasecount="6" result="Passed" start-time="2026-12-03 09:56:41Z" end-time="2026-12-03 09:56:57Z" duration="16.585914" total="6" passed="6" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-case id="1233" name="AddedStainTintsPreserveTheApprovedTransparentShader" fullname="AquiNoPasoNada.Tests.XvChaosTests.AddedStainTintsPreserveTheApprovedTransparentShader" methodname="AddedStainTintsPreserveTheApprovedTransparentShader" classname="AquiNoPasoNada.Tests.XvChaosTests" runstate="Runnable" seed="1496769949" result="Passed" start-time="2026-12-03 09:56:41Z" end-time="2026-12-03 09:56:42Z" duration="0.602680" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1234" name="DressingCanBeAppliedAgainWithoutDuplicatingOrRewritingScene" fullname="AquiNoPasoNada.Tests.XvChaosTests.DressingCanBeAppliedAgainWithoutDuplicatingOrRewritingScene" methodname="DressingCanBeAppliedAgainWithoutDuplicatingOrRewritingScene" classname="AquiNoPasoNada.Tests.XvChaosTests" runstate="Runnable" seed="982509327" result="Passed" start-time="2026-12-03 09:56:42Z" end-time="2026-12-03 09:56:52Z" duration="10.641214" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1229" name="EveryDisorderedChairIsAnActualObjectiveWithAUniqueDestination" fullname="AquiNoPasoNada.Tests.XvChaosTests.EveryDisorderedChairIsAnActualObjectiveWithAUniqueDestination" methodname="EveryDisorderedChairIsAnActualObjectiveWithAUniqueDestination" classname="AquiNoPasoNada.Tests.XvChaosTests" runstate="Runnable" seed="1370702413" result="Passed" start-time="2026-12-03 09:56:52Z" end-time="2026-12-03 09:56:53Z" duration="0.526092" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1231" name="EveryLooseDecorationBelongsToACollectibleAndStaticBatchesHaveNoGhostCopies" fullname="AquiNoPasoNada.Tests.XvChaosTests.EveryLooseDecorationBelongsToACollectibleAndStaticBatchesHaveNoGhostCopies" methodname="EveryLooseDecorationBelongsToACollectibleAndStaticBatchesHaveNoGhostCopies" classname="AquiNoPasoNada.Tests.XvChaosTests" runstate="Runnable" seed="1761651290" result="Passed" start-time="2026-12-03 09:56:53Z" end-time="2026-12-03 09:56:56Z" duration="3.420776" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1230" name="ExtraDebrisBelongsToExistingTrashAndAddsNoCollidersOrObjectives" fullname="AquiNoPasoNada.Tests.XvChaosTests.ExtraDebrisBelongsToExistingTrashAndAddsNoCollidersOrObjectives" methodname="ExtraDebrisBelongsToExistingTrashAndAddsNoCollidersOrObjectives" classname="AquiNoPasoNada.Tests.XvChaosTests" runstate="Runnable" seed="311331828" result="Passed" start-time="2026-12-03 09:56:56Z" end-time="2026-12-03 09:56:57Z" duration="0.507633" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1232" name="FixedGeometryLeavesEveryChairDestinationClear" fullname="AquiNoPasoNada.Tests.XvChaosTests.FixedGeometryLeavesEveryChairDestinationClear" methodname="FixedGeometryLeavesEveryChairDestinationClear" classname="AquiNoPasoNada.Tests.XvChaosTests" runstate="Runnable" seed="992162994" result="Passed" start-time="2026-12-03 09:56:57Z" end-time="2026-12-03 09:56:57Z" duration="0.576595" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+          </test-suite>
+          <test-suite type="TestFixture" id="1239" name="XvSceneTests" fullname="AquiNoPasoNada.Tests.XvSceneTests" classname="AquiNoPasoNada.Tests.XvSceneTests" runstate="Runnable" testcasecount="4" result="Passed" start-time="2026-12-03 09:56:57Z" end-time="2026-12-03 09:57:11Z" duration="13.881879" total="4" passed="4" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-case id="1242" name="AllTargetsRemainReachableAfterEveryChairIsPutInItsPlace" fullname="AquiNoPasoNada.Tests.XvSceneTests.AllTargetsRemainReachableAfterEveryChairIsPutInItsPlace" methodname="AllTargetsRemainReachableAfterEveryChairIsPutInItsPlace" classname="AquiNoPasoNada.Tests.XvSceneTests" runstate="Runnable" seed="1163186384" result="Passed" start-time="2026-12-03 09:56:57Z" end-time="2026-12-03 09:56:58Z" duration="0.816965" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1240" name="ExactTargetsAndBanquetModelsBelongToTheOfficialThirdContract" fullname="AquiNoPasoNada.Tests.XvSceneTests.ExactTargetsAndBanquetModelsBelongToTheOfficialThirdContract" methodname="ExactTargetsAndBanquetModelsBelongToTheOfficialThirdContract" classname="AquiNoPasoNada.Tests.XvSceneTests" runstate="Runnable" seed="1014963890" result="Passed" start-time="2026-12-03 09:56:58Z" end-time="2026-12-03 09:56:59Z" duration="1.054258" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1241" name="FullSizeHallHasSixConnectedZonesAndContinuousExterior" fullname="AquiNoPasoNada.Tests.XvSceneTests.FullSizeHallHasSixConnectedZonesAndContinuousExterior" methodname="FullSizeHallHasSixConnectedZonesAndContinuousExterior" classname="AquiNoPasoNada.Tests.XvSceneTests" runstate="Runnable" seed="1224052785" result="Passed" start-time="2026-12-03 09:56:59Z" end-time="2026-12-03 09:57:00Z" duration="1.002286" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1243" name="OpeningGeneratorAgainDoesNotOverwriteExistingSceneOrFurniture" fullname="AquiNoPasoNada.Tests.XvSceneTests.OpeningGeneratorAgainDoesNotOverwriteExistingSceneOrFurniture" methodname="OpeningGeneratorAgainDoesNotOverwriteExistingSceneOrFurniture" classname="AquiNoPasoNada.Tests.XvSceneTests" runstate="Runnable" seed="1149981198" result="Passed" start-time="2026-12-03 09:57:00Z" end-time="2026-12-03 09:57:11Z" duration="10.973789" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <output><![CDATA[Saving results to: C:/Users/crist/AppData/LocalLow/DefaultCompany/AquiNoPasoNada\TestResults.xml
+]]></output>
+            </test-case>
+          </test-suite>
+        </test-suite>
+      </test-suite>
+    </test-suite>
+  </test-suite>
+</test-run>

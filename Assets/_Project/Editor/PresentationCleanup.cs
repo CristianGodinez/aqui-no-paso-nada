@@ -105,6 +105,7 @@ namespace AquiNoPasoNada.Editor
                 PrefabUtility.RecordPrefabInstancePropertyModifications(visual.transform);
             }
             RemoveApartmentBackdropColliders();
+            PlaytestArtAssets.RestoreCollectiblePosters();
             var changed = new HashSet<string>();
             foreach (var pair in affected)
             foreach (Material material in pair.Value)

@@ -96,7 +96,7 @@ namespace AquiNoPasoNada.Saving
             LastWriteMilliseconds=outcome.milliseconds; Error=outcome.success?string.Empty:outcome.error;
             Status=outcome.success?"Partida guardada":outcome.error;
             nextAuto=Time.timeAsDouble+(outcome.success?autosaveInterval:10f);
-            if(outcome.success && capturedRevision==revision) importantDue=double.PositiveInfinity;
+            if(outcome.success) importantDue=capturedRevision==revision?double.PositiveInfinity:Time.timeAsDouble+1.5d;
             else if(!outcome.success) importantDue=Time.timeAsDouble+10d;
             if(notify) Changed?.Invoke();
         }

@@ -53,8 +53,8 @@ namespace AquiNoPasoNada.UI
             Place(cleaning.ProgressFill.parent as RectTransform,new Vector2(.5f,.5f),new Vector2(.5f,.5f),new Vector2(-20f,0f),new Vector2(180f,5f));
             cleaning.ProgressFill.GetComponent<Image>().color=Accent; Style(cleaning.ProgressText,18f,Paper,TextAlignmentOptions.Center);
             Place(cleaning.ProgressText.rectTransform,new Vector2(1f,.5f),new Vector2(1f,.5f),new Vector2(-5f,0f),new Vector2(48f,25f));
-            Place((RectTransform)view.NotificationPanel.transform,new Vector2(1f,1f),new Vector2(1f,1f),new Vector2(-28f,-24f),new Vector2(440f,154f)); view.NotificationPanel.GetComponent<Image>().color=Green;
-            Style(view.NotificationText,21f,Paper); Place(view.NotificationText.rectTransform,new Vector2(.5f,.5f),new Vector2(.5f,.5f),Vector2.zero,new Vector2(406f,130f));
+            Place((RectTransform)view.NotificationPanel.transform,new Vector2(.5f,0f),new Vector2(.5f,0f),new Vector2(0f,140f),new Vector2(900f,154f)); view.NotificationPanel.GetComponent<Image>().color=Green;
+            Style(view.NotificationText,26f,Paper,TextAlignmentOptions.Center); Place(view.NotificationText.rectTransform,new Vector2(.5f,.5f),new Vector2(.5f,.5f),Vector2.zero,new Vector2(852f,130f));
             Place((RectTransform)view.TutorialPanel.transform,new Vector2(.5f,0f),new Vector2(.5f,0f),new Vector2(0f,28f),new Vector2(690f,62f)); view.TutorialPanel.GetComponent<Image>().color=Green;
             Style(view.TutorialText,20f,Paper,TextAlignmentOptions.Center); Place(view.TutorialText.rectTransform,new Vector2(.5f,.5f),new Vector2(.5f,.5f),Vector2.zero,new Vector2(660f,54f));
             view.DestinationText.gameObject.SetActive(false);

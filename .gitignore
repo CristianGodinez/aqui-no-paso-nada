@@ -48,3 +48,10 @@ Documentation/Verification/GameAudit/*
 !Documentation/Verification/GameAudit/*.json
 !Documentation/Verification/GameAudit/*.xml
 !Documentation/Verification/GameAudit/*.txt
+
+!Documentation/Verification/PlaytestFixes/
+Documentation/Verification/PlaytestFixes/*
+!Documentation/Verification/PlaytestFixes/*.json
+!Documentation/Verification/PlaytestFixes/*.xml
+!Documentation/Verification/PlaytestFixes/*.txt
+!Documentation/Verification/PlaytestFixes/*.png

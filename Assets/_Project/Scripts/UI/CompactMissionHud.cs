@@ -33,7 +33,7 @@ namespace AquiNoPasoNada.UI
         public void Message()
         {
             view.NotificationText.ForceMeshUpdate(true); float height=Mathf.Clamp(view.NotificationText.preferredHeight+26f,74f,220f);
-            ((RectTransform)view.NotificationPanel.transform).sizeDelta=new Vector2(440f,height); view.NotificationText.rectTransform.sizeDelta=new Vector2(406f,height-26f);
+            ((RectTransform)view.NotificationPanel.transform).sizeDelta=new Vector2(900f,height); view.NotificationText.rectTransform.sizeDelta=new Vector2(852f,height-26f);
         }
         public static string Tutorial(string text)
         {

@@ -1,0 +1,67 @@
+{
+  "musicSourceMatchesUploadedWav": true,
+  "baselineFiles": 1664,
+  "changedFiles": [
+    "Assets/_Project/Editor/PlaytestTrashAudit.cs",
+    "Assets/_Project/Editor/PresentationCleanup.cs",
+    "Assets/_Project/Scenes/Hito4C_LosXVDeLaDestruccion.unity",
+    "Assets/_Project/Scripts/TitleBuildSmoke.cs",
+    "Assets/_Project/Scripts/Campaign/CampaignSession.cs",
+    "Assets/_Project/Scripts/Missions/ObjectiveHighlighter.cs",
+    "Assets/_Project/Scripts/Saving/MissionCheckpointRuntime.cs",
+    "Assets/_Project/Scripts/UI/CompactHudLayout.cs",
+    "Assets/_Project/Scripts/UI/CompactMissionHud.cs",
+    "Assets/_Project/Scripts/UI/MissionSaveIndicator.cs",
+    "Assets/_Project/Scripts/UI/SinRastroShell.Dialogs.cs",
+    "ProjectSettings/ProjectSettings.asset"
+  ],
+  "newFiles": [
+    "Assets/_Project/Art/FiestaRevision/PapelPlegado.asset",
+    "Assets/_Project/Art/FiestaRevision/PapelPlegado.asset.meta",
+    "Assets/_Project/Art/FiestaRevision/PapelUsado.mat",
+    "Assets/_Project/Art/FiestaRevision/PapelUsado.mat.meta",
+    "Assets/_Project/Editor/PlaytestArtAssets.cs",
+    "Assets/_Project/Editor/PlaytestArtAssets.cs.meta",
+    "Assets/_Project/Editor/PlaytestTrashAudit.cs.meta",
+    "Assets/_Project/Prefabs/Party/CartelUsado_Visual.prefab",
+    "Assets/_Project/Prefabs/Party/CartelUsado_Visual.prefab.meta",
+    "Assets/_Project/Resources/Audio.meta",
+    "Assets/_Project/Resources/Audio/FlowerbedFields.wav",
+    "Assets/_Project/Resources/Audio/FlowerbedFields.wav.meta",
+    "Assets/_Project/Scripts/Player/BackgroundMusic.cs",
+    "Assets/_Project/Scripts/Player/BackgroundMusic.cs.meta",
+    "Assets/_Project/Scripts/UI/ObjectiveLocatorHud.cs",
+    "Assets/_Project/Scripts/UI/ObjectiveLocatorHud.cs.meta",
+    "Assets/_Project/Tests/Editor/PlaytestRevisionTests.cs",
+    "Assets/_Project/Tests/Editor/PlaytestRevisionTests.cs.meta",
+    "Assets/_Project/Tests/PlayMode/PlaytestRevisionPlayTests.cs",
+    "Assets/_Project/Tests/PlayMode/PlaytestRevisionPlayTests.cs.meta"
+  ],
+  "originalMetadataPreserved": true,
+  "historicalScenesAndSourceModelsPreserved": true,
+  "packagesEconomyToolsPreserved": true,
+  "productVersion": "0.1.1",
+  "noCSharpComments": true,
+  "sceneChecks": [
+    {
+      "scene": "Hito3_5_LaPedaDelViernes.unity",
+      "removedOriginalObjects": 0,
+      "verifiedObjectiveComponents": 24,
+      "originalRootTransformsAndGameplayFieldsPreserved": true
+    },
+    {
+      "scene": "Hito4B_RevisionQuinta.unity",
+      "removedOriginalObjects": 0,
+      "verifiedObjectiveComponents": 49,
+      "originalRootTransformsAndGameplayFieldsPreserved": true
+    },
+    {
+      "scene": "Hito4C_LosXVDeLaDestruccion.unity",
+      "removedOriginalObjects": 0,
+      "verifiedObjectiveComponents": 167,
+      "originalRootTransformsAndGameplayFieldsPreserved": true
+    }
+  ],
+  "productionAssetsEqualTestedCopy": true,
+  "verificationCopyProductIsIsolated": true
+}

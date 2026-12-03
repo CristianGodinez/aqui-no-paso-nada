@@ -64,6 +64,8 @@ namespace AquiNoPasoNada
             Require(existing?File.ReadAllText(path)==company:!File.Exists(path),"Jugar debe conservar la empresa.");
             string contract=existing?"contrato-02":"contrato-01"; Require(session.StartContract(contract),session.LastError); yield return new WaitForSecondsRealtime(1f); yield return null;
             Require(session.ActiveMission!=null && session.ActiveMission.IsReady,"La misión debe estar lista.");
+            var background=session.GetComponentInChildren<BackgroundMusic>().GetComponentInChildren<AudioSource>();
+            Require(background.clip!=null&&background.isPlaying&&background.volume<=BackgroundMusic.BackgroundVolume,"Música de fondo única y baja en Windows.");
             var mission=FindAnyObjectByType<MissionManager>(); var player=FindAnyObjectByType<FirstPersonController>(); player.enabled=false; mission.Activity.SetCaptureState(new Captured());
             Require(mission.Trash.Items[0].Interact(),"Recogida para checkpoint."); Require(session.SaveCurrentMission(),session.LastError);
             var pause=mission.GetComponent<MissionPauseController>(); pause.Open(); Require(Time.timeScale==0f && AudioListener.pause,"Pausa en misión."); pause.Resume();

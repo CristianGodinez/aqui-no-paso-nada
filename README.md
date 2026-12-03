@@ -6,13 +6,13 @@ Juego universitario de limpieza en primera persona ambientado en fiestas mexican
 
 ## Jugar en Windows
 
-1. Descarga [**AquiNoPasoNada-Windows-x64.zip**](https://github.com/CristianGodinez/aqui-no-paso-nada/releases/download/v0.1.0/AquiNoPasoNada-Windows-x64.zip).
+1. Descarga [**AquiNoPasoNada-Windows-x64.zip**](https://github.com/CristianGodinez/aqui-no-paso-nada/releases/download/v0.1.1/AquiNoPasoNada-Windows-x64.zip).
 2. Extrae **todo el ZIP** en una carpeta.
 3. Abre **AquiNoPasoNada.exe**. No necesitas Unity.
 
 Conserva el ejecutable junto a `AquiNoPasoNada_Data`, `UnityPlayer.dll` y las demás carpetas incluidas. Ejecutarlo dentro del ZIP o copiar únicamente el `.exe` no funciona.
 
-La primera descarga se publica como [versión de prueba para amigos](https://github.com/CristianGodinez/aqui-no-paso-nada/releases/tag/v0.1.0).
+La descarga actual se publica como [versión de prueba para amigos](https://github.com/CristianGodinez/aqui-no-paso-nada/releases/tag/v0.1.1).
 
 ## Abrir el proyecto en Unity
 
@@ -59,10 +59,13 @@ Completa las tareas obligatorias para terminar y cobrar. Los extras son opcional
 
 Cada misión conserva su checkpoint. Dinero, mejoras y opciones se guardan fuera del proyecto; en Windows, bajo `%USERPROFILE%/AppData/LocalLow/DefaultCompany/AquiNoPasoNada`. No se incluyen partidas personales en GitHub ni en la descarga.
 
+En **Opciones**, el control Música permite bajar el fondo o silenciarlo. Si quedan uno o dos objetivos de una categoría, **R** muestra también su dirección y distancia.
+
 ## Estado de la revisión
 
 La auditoría del 30 de noviembre de 2026 dejó **404 casos comprobados y 7 omisiones documentadas**, con verificación de desarrollo Windows para perfiles nuevos y existentes. Esto no equivale a garantizar ausencia absoluta de errores ni el mismo rendimiento en todos los equipos.
 
+- [Correcciones de la prueba del 3 de diciembre: música y últimos residuos](Documentation/CorreccionesPruebaCompanero.md)
 - [Informe de auditoría](Documentation/AuditoriaFinal.md)
 - [Resultados y procedencia de cada caso](Documentation/Verification/GameAudit/AuditResults.json)
 - [Historial de revisiones](Documentation/HistorialDePruebas.md)

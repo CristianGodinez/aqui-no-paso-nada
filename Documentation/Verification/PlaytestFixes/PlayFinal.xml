@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<test-run id="2" testcasecount="2" result="Passed" total="2" passed="2" failed="0" inconclusive="0" skipped="0" asserts="0" engine-version="3.5.0.0" clr-version="4.0.30319.42000" start-time="2026-12-03 10:06:33Z" end-time="2026-12-03 10:06:50Z" duration="17.6203514">
+  <test-suite type="TestSuite" id="1303" name="AquiNoPasoNada" fullname="AquiNoPasoNada" runstate="Runnable" testcasecount="250" result="Passed" start-time="2026-12-03 10:06:33Z" end-time="2026-12-03 10:06:50Z" duration="17.620351" total="2" passed="2" failed="0" inconclusive="0" skipped="0" asserts="0">
+    <properties>
+      <property name="platform" value="PlayMode" />
+    </properties>
+    <test-suite type="Assembly" id="1600" name="AquiNoPasoNada.PlayModeTests.dll" fullname="C:/Proyectos/AquiNoPasoNada/Logs/Hito4CVerification/Library/ScriptAssemblies/AquiNoPasoNada.PlayModeTests.dll" runstate="Runnable" testcasecount="250" result="Passed" start-time="2026-12-03 10:06:33Z" end-time="2026-12-03 10:06:50Z" duration="17.588574" total="2" passed="2" failed="0" inconclusive="0" skipped="0" asserts="0">
+      <properties>
+        <property name="_PID" value="36200" />
+        <property name="_APPDOMAIN" value="Unity Child Domain" />
+        <property name="platform" value="PlayMode" />
+        <property name="EditorOnly" value="False" />
+      </properties>
+      <test-suite type="TestSuite" id="1601" name="AquiNoPasoNada" fullname="AquiNoPasoNada" runstate="Runnable" testcasecount="250" result="Passed" start-time="2026-12-03 10:06:33Z" end-time="2026-12-03 10:06:50Z" duration="17.559256" total="2" passed="2" failed="0" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <test-suite type="TestSuite" id="1602" name="Tests" fullname="AquiNoPasoNada.Tests" runstate="Runnable" testcasecount="250" result="Passed" start-time="2026-12-03 10:06:33Z" end-time="2026-12-03 10:06:50Z" duration="17.548168" total="2" passed="2" failed="0" inconclusive="0" skipped="0" asserts="0">
+          <properties />
+          <test-suite type="TestFixture" id="1560" name="PlaytestRevisionPlayTests" fullname="AquiNoPasoNada.Tests.PlaytestRevisionPlayTests" classname="AquiNoPasoNada.Tests.PlaytestRevisionPlayTests" runstate="Runnable" testcasecount="2" result="Passed" start-time="2026-12-03 10:06:33Z" end-time="2026-12-03 10:06:50Z" duration="17.534993" total="2" passed="2" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-case id="1562" name="EverySalonTrashIsVisibleAndPickedWithEIncludingLastTwoPosters" fullname="AquiNoPasoNada.Tests.PlaytestRevisionPlayTests.EverySalonTrashIsVisibleAndPickedWithEIncludingLastTwoPosters" methodname="EverySalonTrashIsVisibleAndPickedWithEIncludingLastTwoPosters" classname="AquiNoPasoNada.Tests.PlaytestRevisionPlayTests" runstate="Runnable" seed="1132392134" result="Passed" start-time="2026-12-03 10:06:33Z" end-time="2026-12-03 10:06:45Z" duration="12.163966" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <output><![CDATA[There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+]]></output>
+            </test-case>
+            <test-case id="1561" name="LowMusicOptionsMutePauseAndReloadKeepOnePersistentSource" fullname="AquiNoPasoNada.Tests.PlaytestRevisionPlayTests.LowMusicOptionsMutePauseAndReloadKeepOnePersistentSource" methodname="LowMusicOptionsMutePauseAndReloadKeepOnePersistentSource" classname="AquiNoPasoNada.Tests.PlaytestRevisionPlayTests" runstate="Runnable" seed="834762220" result="Passed" start-time="2026-12-03 10:06:45Z" end-time="2026-12-03 10:06:50Z" duration="5.330372" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <output><![CDATA[There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+Saving results to: C:/Users/crist/AppData/LocalLow/DefaultCompany/AquiNoPasoNada\TestResults.xml
+]]></output>
+            </test-case>
+          </test-suite>
+        </test-suite>
+      </test-suite>
+    </test-suite>
+  </test-suite>
+</test-run>

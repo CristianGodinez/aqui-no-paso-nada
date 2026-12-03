@@ -1,0 +1,8 @@
+PASS: Windows inicia en título; Jugar; SinRastro; checkpoint; pausa; Continuar; recogida restaurada; saldo y mejoras; opciones recargadas; cursor; renderizado de cámara y Canvas; salida solicitada por el botón real.
+Resolución: 1280x720
+Renderizado y lectura GPU en ventana oculta, 12 muestras, no FPS del ejecutable visible.
+Media ms: 37.7671916666667
+Mediana ms: 35.6682
+Máximo ms: 59.1917
+La salida debe confirmarse con el código de terminación del proceso.
+Music source verified; process exit: 0.
