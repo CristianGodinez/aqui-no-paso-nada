@@ -1,0 +1,22 @@
+{
+  "version": "0.1.1",
+  "commit": "51a6893de54023992c22abf40d9dd99b49f6c9b3",
+  "repository": "https://github.com/CristianGodinez/aqui-no-paso-nada",
+  "release": "https://github.com/CristianGodinez/aqui-no-paso-nada/releases/tag/v0.1.1",
+  "assets": [
+    {
+      "name": "AquiNoPasoNada-Windows-x64.zip",
+      "size": 122398246,
+      "sha256": "b8f687158690cf42ae8ba58c242425fbf2c3fd9286748bfee592dc2f0c448884",
+      "url": "https://github.com/CristianGodinez/aqui-no-paso-nada/releases/download/v0.1.1/AquiNoPasoNada-Windows-x64.zip",
+      "serverDigest": "sha256:b8f687158690cf42ae8ba58c242425fbf2c3fd9286748bfee592dc2f0c448884"
+    },
+    {
+      "name": "SHA256SUMS.txt",
+      "size": 98,
+      "sha256": "af1c4757d4bac083c2f8ed7e833867a1c1d4dea3d76ceb8e7675e47d32da437b",
+      "url": "https://github.com/CristianGodinez/aqui-no-paso-nada/releases/download/v0.1.1/SHA256SUMS.txt",
+      "serverDigest": "sha256:af1c4757d4bac083c2f8ed7e833867a1c1d4dea3d76ceb8e7675e47d32da437b"
+    }
+  ]
+}
